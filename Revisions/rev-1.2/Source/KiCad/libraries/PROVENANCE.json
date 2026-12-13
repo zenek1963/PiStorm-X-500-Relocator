@@ -1,0 +1,192 @@
+{
+  "footprint_library": "PiStormX500_Local",
+  "revision": "1.2",
+  "date": "2026-11-24",
+  "source_pcb_sha256": "65c1f9f0ea709a11ee4cfc8e3e59baeefa89f8e71837c017d3d3e3aede870252",
+  "candidate_pcb_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "candidate_schematic_sha256": "6d1727e261ebb5bb8c53fa92826d43297d9c6c78662788617162a61e4f93b11f",
+  "footprint_count": 24,
+  "footprints": [
+    {
+      "reference": "C4",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C4_C_0805_2012Metric",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "9e1f28444156be958720db02e1aa93cb8ecaf3be01bf23b8e25acc6d108ab8fe"
+    },
+    {
+      "reference": "J2",
+      "original_id": "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical",
+      "local_id": "PiStormX500_Local:J2_PinSocket_2x20_P2.54mm_Vertical",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "85bf75a5c43698648911b251eb8cd5c80527221abc193f5d922c1c7375ed0907"
+    },
+    {
+      "reference": "J3",
+      "original_id": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "local_id": "PiStormX500_Local:J3_PinHeader_1x06_P2.54mm_Vertical",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "f48906e895526e366f9216db2006ef28c57c8d0b08611549972cce1ae9a5cb51"
+    },
+    {
+      "reference": "H2",
+      "original_id": "MountingHole:MountingHole_2.5mm",
+      "local_id": "PiStormX500_Local:H2_MountingHole_2.5mm",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "cbfe4569b3aa7ced50d3345b675c886d7c6ec848c7a7c720a2b978d93d3502d0"
+    },
+    {
+      "reference": "H1",
+      "original_id": "MountingHole:MountingHole_2.5mm",
+      "local_id": "PiStormX500_Local:H1_MountingHole_2.5mm",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "226a9892ab6e246fe478cead39b14694028e7a45b16a7ba22b46d3b9887d84c8"
+    },
+    {
+      "reference": "J1",
+      "original_id": "Sassa:DIP-64_W22.86mm_BigPads1.4",
+      "local_id": "PiStormX500_Local:J1_DIP-64_W22.86mm_BigPads1.4",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "0f61d86176954f4c49dc63a48da9bd9316c703b22921686dea62943778ea82de"
+    },
+    {
+      "reference": "C3",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C3_C_0805_2012Metric",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "ce71863e0b17f50e4a72b024644ec22cd58cc47643edb0b8ea2a3d570c6c58b0"
+    },
+    {
+      "reference": "C7",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C7_C_0805_2012Metric",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "9935250c5774bbe2fd7c7636fc795068f1569947af55d3f98faaede16b3ea710"
+    },
+    {
+      "reference": "C8",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C8_C_0805_2012Metric",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "477d145041108f2323eb47d705635bd6f50cfb480ac524aa603d5ed9a3d277a9"
+    },
+    {
+      "reference": "C6",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C6_C_0805_2012Metric",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "ffff987e468bbbb66d73e1bceca94605e0187a465b11ba0d4747e5b82e3efdf1"
+    },
+    {
+      "reference": "FID1",
+      "original_id": "Sassa:PIC_PistormX_43x10mm",
+      "local_id": "PiStormX500_Local:FID1_PIC_PistormX_43x10mm",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "079d8bcd960344fe577dc52b415d3f5fc3832dbba695d294af366c027911bdc5"
+    },
+    {
+      "reference": "C9",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C9_C_0805_2012Metric",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "a5493c8e2864a817aba74ce561c5c2c0fd8bc678ea545cadf5f1d07694cfc220"
+    },
+    {
+      "reference": "J4",
+      "original_id": "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical",
+      "local_id": "PiStormX500_Local:J4_PinHeader_1x01_P2.54mm_Vertical",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "5d26da09b63754d102755e5430bde4339ff14281c6031dc898c97621cad2de1d"
+    },
+    {
+      "reference": "C10",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C10_C_0805_2012Metric",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "b73e340afd215f7e8d3b0c39279f9fa78cc25db2fa836e8c0402a23afb0f94ef"
+    },
+    {
+      "reference": "U4",
+      "original_id": "Package_SO:TSOP-I-48_18.4x12mm_P0.5mm",
+      "local_id": "PiStormX500_Local:U4_TSOP-I-48_18.4x12mm_P0.5mm",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "34fb3399c666f414598e39e7d5e6139de9f4d9c155b282ec4d4197eeb684c71e"
+    },
+    {
+      "reference": "C5",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C5_C_0805_2012Metric",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "846bf772dabbd00d36362d37fb3e82601336997420ff56cabd44810c91af1a15"
+    },
+    {
+      "reference": "R1",
+      "original_id": "Resistor_SMD:R_0805_2012Metric",
+      "local_id": "PiStormX500_Local:R1_R_0805_2012Metric",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "bbf12446b32d5d372a476a92f37ffe0a845340fbcb11086c53c8a82d65837865"
+    },
+    {
+      "reference": "U1",
+      "original_id": "Package_QFP:TQFP-100_14x14mm_P0.5mm",
+      "local_id": "PiStormX500_Local:U1_TQFP-100_14x14mm_P0.5mm",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "6fda4cc26a7538048812febaac58e2e65f16cac8ca615c2566b50b82b4031505"
+    },
+    {
+      "reference": "C1",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C1_C_0805_2012Metric",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "958751d0f959cb5a5cc6a417ffde46a96612661d158a5a7d1b39ac85afc0f71e"
+    },
+    {
+      "reference": "U2",
+      "original_id": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+      "local_id": "PiStormX500_Local:U2_SOT-223-3_TabPin2",
+      "origin": "KiCad 9 stock footprint; local visible references and pin-1 markings",
+      "sha256": "e769324bfe032d79a05c0a6ea59d105ad9c5a52be74df35b88ab9ac619a7d5dc"
+    },
+    {
+      "reference": "C2",
+      "original_id": "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A",
+      "local_id": "PiStormX500_Local:C2_CP_EIA-3216-18_Kemet-A",
+      "origin": "KiCad 9 stock footprint; polarized tantalum Case A, positive pad 1; local reference and polarity markings",
+      "sha256": "a3c8afb9a57d339edb91b30a4fe8ccfcfa5d55ac9ed80c253fea6a963f25c610"
+    },
+    {
+      "reference": "FID2",
+      "original_id": "Sassa:CC_BY_NC_SA_square_silkscreen",
+      "local_id": "PiStormX500_Local:FID2_CC_BY_NC_SA_square_silkscreen",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "29a59cc624485e59389e7fb319b066efe43210ea6549d780f2ce98ea083532fe"
+    },
+    {
+      "reference": "R2",
+      "original_id": "Resistor_SMD:R_0805_2012Metric",
+      "local_id": "PiStormX500_Local:R2_R_0805_2012Metric",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "2e5ffa6ba27a5e13d3b37f8d8987e8effacc561fb63a871e1fc7f3d00b003fc3"
+    },
+    {
+      "reference": "JP2",
+      "original_id": "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "local_id": "PiStormX500_Local:JP2_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "origin": "Unmodified footprint from verified A500 RELOCATOR REV1.1 source",
+      "sha256": "357dbf7eb996f1c08d78bf3287eeb2e00605d6ea4b3600323acc7e6a008a03ab"
+    }
+  ],
+  "removed_references": [
+    "U3"
+  ],
+  "changed_footprint_references": [
+    "U2",
+    "C2"
+  ],
+  "all_other_footprints_unchanged": true,
+  "schematic_footprint_references_match_pcb": true,
+  "native_DRC_schematic_parity_issues": 0,
+  "assembly_flags_modified": false,
+  "electrical_change": "The former two alternative regulators are replaced by one AMS1117-3.3; C2 becomes 22uF 10V polarized tantalum. All unrelated pin net memberships preserved.",
+  "silkscreen_update": "REV1.2 both faces; U2 reference and pin1 both faces; C2 positive marker on assembly B side, opposite-side C2 (B) reference; U3 removed."
+}

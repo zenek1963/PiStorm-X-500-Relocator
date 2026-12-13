@@ -1,0 +1,24 @@
+{
+  "frozen_pcb_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "final_schematic_sha256": "6d1727e261ebb5bb8c53fa92826d43297d9c6c78662788617162a61e4f93b11f",
+  "project_sha256": "3c870d83aec6eba38cbcc3b3a2ba4197be2aea245da2edcdcc522f726c1dbc94",
+  "drc_report_sha256": "896fbf2ee01a07463c40dc257e061db76f16713d771514cdae576c761bbd52e8",
+  "drc_command": [
+    "kicad-cli",
+    "pcb",
+    "drc",
+    "--severity-all",
+    "--all-track-errors",
+    "--schematic-parity",
+    "--exit-code-violations",
+    "--format",
+    "json",
+    "--output",
+    "final_drc.json",
+    "PistormX500_Relocator.kicad_pcb"
+  ],
+  "drc_exit_code": 0,
+  "board_owner": "ams_a500",
+  "native_files_byte_identical_to_owner": true,
+  "schematic_paper": "A3; native net memberships and symbol positions retained"
+}

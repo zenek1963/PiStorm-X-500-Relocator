@@ -1,0 +1,10 @@
+PISTORM X 500 RELOKATOR — BETA REV.1.2 · AMS1117
+Manufacturing notes, 2026-11-26
+
+FR-4, 2 copper layers, finished board thickness 1.6 mm, ENIG.
+Copper: 1 oz on both sides.
+Routed single PCB; use the supplied Gerber X2 layers and separate PTH/NPTH drill files as one complete set.
+
+CAM REVIEW REQUIRED BEFORE FABRICATION: All 64 plated-through J1 CPU pads are 2.4 x 1.6 mm with a 1.4 mm finished hole. Nominal minimum annular ring is 0.10 mm, below the published 0.18 mm minimum for 2-layer / 1 oz PTH pads. Please confirm whether this exact geometry can be accepted. Do not change the hole size, pad geometry or connector position without approval.
+
+These notes document an open review point; they do not represent acceptance by the fabricator.

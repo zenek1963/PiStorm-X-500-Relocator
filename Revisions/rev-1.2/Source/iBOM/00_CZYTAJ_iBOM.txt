@@ -1,0 +1,18 @@
+PISTORM X 500 RELOCATOR — iBOM
+Wersja PCB: BETA REV.1.2 · AMS1117
+Opisówka i podgląd iBOM odświeżone: 30.11.2026
+
+Otwórz PistormX500_Relokator_REV1_2_iBOM.html w przeglądarce.
+Plik działa samodzielnie offline, bez KiCad i serwera.
+Wybierz wiersz, aby podświetlić element. Przełączniki pokazują górę i spód.
+Zebrane służy do przygotowania części; Sprawdzone do kontroli montażu.
+Dla zworek sprawdź stan podany w kolumnie Montaż i instrukcjach projektu.
+Value/Footprint pochodzą z PCB. Część/BOM, Montaż i Uwagi zachowano
+dokładnie z poprzedniej wersji POLA_BOM.json.
+
+Odtworzono iBOM natywnym generatorem InteractiveHtmlBom v2.12.0.
+Sprawdzono zgodność wszystkich pól BOM, referencji, padów, ścieżek,
+stref i sieci dostępnych w iBOM z poprzednim wydaniem.
+BOM/CPL CSV zachowano bajtowo. Generator nie zmieniał plików PCB.
+PCB SHA256: f4e353083c1db6c79ee793b5e102323c3ab2cf17cdc36cba6441d804b5da5e7f
+Szczegóły kontroli: GENERATION_REPORT.json.

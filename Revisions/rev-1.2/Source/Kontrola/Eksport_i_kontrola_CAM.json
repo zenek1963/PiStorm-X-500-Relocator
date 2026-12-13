@@ -1,0 +1,124 @@
+{
+  "board": "A500",
+  "source_sha256": {
+    "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/KiCad/PistormX500_Relocator.kicad_pcb": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+    "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/KiCad/PistormX500_Relocator.kicad_sch": "6d1727e261ebb5bb8c53fa92826d43297d9c6c78662788617162a61e4f93b11f",
+    "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/KiCad/PistormX500_Relocator.kicad_pro": "3c870d83aec6eba38cbcc3b3a2ba4197be2aea245da2edcdcc522f726c1dbc94"
+  },
+  "commands": [
+    {
+      "label": "Gerber export",
+      "command": [
+        "kicad-cli",
+        "pcb",
+        "export",
+        "gerbers",
+        "--output",
+        "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/",
+        "--layers",
+        "F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts",
+        "--subtract-soldermask",
+        "--precision",
+        "6",
+        "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/KiCad/PistormX500_Relocator.kicad_pcb"
+      ],
+      "started_utc": "2026-11-24T15:00:07.979314+00:00",
+      "returncode": 0,
+      "stdout": "Plotted to '/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-F_Cu.gtl'.\nPlotted to '/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-B_Cu.gbl'.\nPlotted to '/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-F_Silkscreen.gto'.\nPlotted to '/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-B_Silkscreen.gbo'.\nPlotted to '/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-F_Mask.gts'.\nPlotted to '/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-B_Mask.gbs'.\nPlotted to '/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-Edge_Cuts.gm1'.\n",
+      "stderr": ""
+    },
+    {
+      "label": "Drill export",
+      "command": [
+        "kicad-cli",
+        "pcb",
+        "export",
+        "drill",
+        "--output",
+        "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Kontrola/tmp_drill_export/",
+        "--format",
+        "excellon",
+        "--drill-origin",
+        "absolute",
+        "--excellon-zeros-format",
+        "decimal",
+        "--excellon-oval-format",
+        "route",
+        "--excellon-units",
+        "mm",
+        "--excellon-separate-th",
+        "--generate-map",
+        "--map-format",
+        "svg",
+        "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/KiCad/PistormX500_Relocator.kicad_pcb"
+      ],
+      "started_utc": "2026-11-24T15:00:08.738474+00:00",
+      "returncode": 0,
+      "stdout": "Created file '/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Kontrola/tmp_drill_export/PistormX500_Relocator-PTH.drl'\nCreated file '/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Kontrola/tmp_drill_export/PistormX500_Relocator-NPTH.drl'\nCreated file '/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Kontrola/tmp_drill_export/PistormX500_Relocator-PTH-drl_map.svg'.\nCreated file '/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Kontrola/tmp_drill_export/PistormX500_Relocator-NPTH-drl_map.svg'.\nDone.\n",
+      "stderr": ""
+    },
+    {
+      "label": "Independent CAM audit",
+      "command": [
+        "/usr/bin/python3",
+        "/workspace/scratch/d28ac902aa50/pistormx500_relocator/correction_mount/cam/audit_corrected_cam.py",
+        "--board",
+        "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/KiCad/PistormX500_Relocator.kicad_pcb",
+        "--cam-dir",
+        "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber",
+        "--expected-board-sha256",
+        "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+        "--mechanical-spec",
+        "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Mechanika/A500_REV1_1_Mechanika_zamrozona.json",
+        "--output",
+        "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Kontrola/Zgodnosc_CAM_z_PCB.json"
+      ],
+      "started_utc": "2026-11-24T15:00:09.337372+00:00",
+      "returncode": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"report\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Kontrola/Zgodnosc_CAM_z_PCB.json\",\n  \"actual_counts\": {\n    \"footprints\": 24,\n    \"tracks_total\": 2409,\n    \"tracks_F_Cu\": 1064,\n    \"tracks_B_Cu\": 1345,\n    \"vias\": 99,\n    \"PTH_holes\": 210,\n    \"NPTH_holes\": 2,\n    \"holes_total\": 212,\n    \"outline_segments\": 7,\n    \"fabrication_files\": 9\n  },\n  \"failed_checks\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "Exact Gerber preview",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/workspace/scratch/d28ac902aa50/pistormx500_relocator/correction_mount/cam/render_corrected_cam.py",
+        "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber",
+        "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Podglad",
+        "--summary",
+        "--title",
+        "PiStorm X A500 Relocator | BETA REV.1.2 AMS1117",
+        "--summary-name",
+        "PiStormX500_Relocator_BETA_REV1_2_AMS1117_Podglad.png"
+      ],
+      "started_utc": "2026-11-24T15:00:10.043790+00:00",
+      "returncode": 0,
+      "stdout": "{\n  \"source\": \"Actual exported Gerber and Excellon files; no PCB geometry invented.\",\n  \"native_centerline_bounds_mm\": [\n    [\n      153.035,\n      -159.695\n    ],\n    [\n      243.205,\n      -94.695\n    ]\n  ],\n  \"native_dimensions_mm\": [\n    90.17000000000002,\n    65.0\n  ],\n  \"portrait_dimensions_mm\": [\n    65.0,\n    90.17000000000002\n  ],\n  \"outline_edges\": 7,\n  \"closed_contours\": 1,\n  \"edges_per_contour\": [\n    7\n  ],\n  \"all_outline_edges_consumed_exactly_once\": true,\n  \"fill_rule\": \"evenodd\",\n  \"native_pixels\": [\n    3200,\n    2328\n  ],\n  \"portrait_pixels\": [\n    2328,\n    3200\n  ],\n  \"top_orientation\": \"Actual A500 frame: native top rotated counterclockwise 90 degrees; CPU1 bottom-right.\",\n  \"bottom_orientation\": \"Actual A500 bottom view: native bottom mirrored horizontally, then rotated clockwise 90 degrees; CPU1 bottom-left.\",\n  \"actual_A500_mounting_verification\": {\n    \"source\": \"X2 ref/pad attributes of exported F.Cu Gerber\",\n    \"checks\": {\n      \"CPU_pin1_bottom_right\": true,\n      \"CPU_pin64_bottom_left\": true,\n      \"GPIO_pin1_upper_left\": true,\n      \"GPIO_at_CPU_top_end\": true,\n      \"GPIO_extends_right_of_CPU\": true\n    },\n    \"anchors\": {\n      \"J2.1\": {\n        \"cam_xy_mm\": [\n          240.975,\n          -103.065\n        ],\n        \"installed_top_axes_without_origin_mm\": [\n          103.065,\n          -240.975\n        ]\n      },\n      \"J2.2\": {\n        \"cam_xy_mm\": [\n          238.435,\n          -103.065\n        ],\n        \"installed_top_axes_without_origin_mm\": [\n          103.065,\n          -238.435\n        ]\n      },\n      \"J2.39\": {\n        \"cam_xy_mm\": [\n          240.975,\n          -151.325\n        ],\n        \"installed_top_axes_without_origin_mm\": [\n          151.325,\n          -240.975\n        ]\n      },\n      \"J2.40\": {\n        \"cam_xy_mm\": [\n          238.435,\n          -151.325\n        ],\n        \"installed_top_axes_without_origin_mm\": [\n          151.325,\n          -238.435\n        ]\n      },\n      \"J1.1\": {\n        \"cam_xy_mm\": [\n          154.94,\n          -124.46\n        ],\n        \"installed_top_axes_without_origin_mm\": [\n          124.46,\n          -154.94\n        ]\n      },\n      \"J1.32\": {\n        \"cam_xy_mm\": [\n          233.68,\n          -124.46\n        ],\n        \"installed_top_axes_without_origin_mm\": [\n          124.46,\n          -233.68\n        ]\n      },\n      \"J1.33\": {\n        \"cam_xy_mm\": [\n          233.68,\n          -101.6\n        ],\n        \"installed_top_axes_without_origin_mm\": [\n          101.6,\n          -233.68\n        ]\n      },\n      \"J1.64\": {\n        \"cam_xy_mm\": [\n          154.94,\n          -101.6\n        ],\n        \"installed_top_axes_without_origin_mm\": [\n          101.6,\n          -154.94\n        ]\n      }\n    },\n    \"bottom_view\": \"Horizontal mirror of these installed top axes; CPU1 therefore bottom-left.\"\n  },\n  \"sources\": {\n    \"F.Cu\": {\n      \"file\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-F_Cu.gtl\",\n      \"sha256\": \"47b39bfb89e801d3190529c2dc6dcb10198afb0a96a17af7e542bc6648fc3ab5\"\n    },\n    \"B.Cu\": {\n      \"file\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-B_Cu.gbl\",\n      \"sha256\": \"9f16553faec8c79d5c300137932e5d9683cbff8f1013a6980041431744143bd7\"\n    },\n    \"F.Mask\": {\n      \"file\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-F_Mask.gts\",\n      \"sha256\": \"ddedab6be7c23a9db974b43e962d90576a3b7e74b4e13a800ee7121f737f4a9e\"\n    },\n    \"B.Mask\": {\n      \"file\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-B_Mask.gbs\",\n      \"sha256\": \"3dcc6b4a748d3cb3b6f3f390f0a7c07f3530b87a04de09c2b330a4b3c329f0c8\"\n    },\n    \"F.SilkS\": {\n      \"file\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-F_Silkscreen.gto\",\n      \"sha256\": \"6576ca984d682638d4ba1551aff136d9e7b3d993c1ff4850fddd6003b3b28b8f\"\n    },\n    \"B.SilkS\": {\n      \"file\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-B_Silkscreen.gbo\",\n      \"sha256\": \"d9e924bd72ac172ebed93398260e07e19d0daf17d9c6b061e2ba4cf3dac2044b\"\n    },\n    \"Edge.Cuts\": {\n      \"file\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-Edge_Cuts.gm1\",\n      \"sha256\": \"56bcd75b374925e682ba4c127c7c4d554d655a0694c69ce46fa9019ac750eb95\"\n    },\n    \"PTH\": {\n      \"file\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-PTH.drl\",\n      \"sha256\": \"76b5a870e132fcdfdaa112d1de9794c08825b091f6d6f1407a645f383460eba6\"\n    },\n    \"NPTH\": {\n      \"file\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-NPTH.drl\",\n      \"sha256\": \"c719381d2c1b28d77f7efe78df6ef5320016d5945f31995667ffc1ca527c3cc1\"\n    }\n  },\n  \"output\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Podglad\",\n  \"summary\": \"/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Podglad/PiStormX500_Relocator_BETA_REV1_2_AMS1117_Podglad.png\",\n  \"cam_inputs_unchanged_by_render\": true\n}\n",
+      "stderr": "/workspace/scratch/d28ac902aa50/pistormx500_relocator/agents/mechanics/render_dependencies/gerbonara/excellon.py:576: SyntaxWarning: /workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-PTH.drl:18 \"G90\": G90 header statement found after end of header\n  warnings.warn(f'{self.filename}:{self.lineno} \"{self.line}\": {msg}', SyntaxWarning)\n/workspace/scratch/d28ac902aa50/pistormx500_relocator/agents/mechanics/render_dependencies/gerbonara/excellon.py:576: SyntaxWarning: /workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-NPTH.drl:12 \"G90\": G90 header statement found after end of header\n  warnings.warn(f'{self.filename}:{self.lineno} \"{self.line}\": {msg}', SyntaxWarning)\n"
+    }
+  ],
+  "checks": {
+    "frozen_native_files_preserved": true,
+    "exactly_nine_cam_files": true,
+    "cam_bytes_preserved_during_preview": true
+  },
+  "cam_sha256": {
+    "PistormX500_Relocator-F_Cu.gtl": "47b39bfb89e801d3190529c2dc6dcb10198afb0a96a17af7e542bc6648fc3ab5",
+    "PistormX500_Relocator-NPTH.drl": "c719381d2c1b28d77f7efe78df6ef5320016d5945f31995667ffc1ca527c3cc1",
+    "PistormX500_Relocator-B_Mask.gbs": "3dcc6b4a748d3cb3b6f3f390f0a7c07f3530b87a04de09c2b330a4b3c329f0c8",
+    "PistormX500_Relocator-F_Mask.gts": "ddedab6be7c23a9db974b43e962d90576a3b7e74b4e13a800ee7121f737f4a9e",
+    "PistormX500_Relocator-PTH.drl": "76b5a870e132fcdfdaa112d1de9794c08825b091f6d6f1407a645f383460eba6",
+    "PistormX500_Relocator-B_Cu.gbl": "9f16553faec8c79d5c300137932e5d9683cbff8f1013a6980041431744143bd7",
+    "PistormX500_Relocator-B_Silkscreen.gbo": "d9e924bd72ac172ebed93398260e07e19d0daf17d9c6b061e2ba4cf3dac2044b",
+    "PistormX500_Relocator-F_Silkscreen.gto": "6576ca984d682638d4ba1551aff136d9e7b3d993c1ff4850fddd6003b3b28b8f",
+    "PistormX500_Relocator-Edge_Cuts.gm1": "56bcd75b374925e682ba4c127c7c4d554d655a0694c69ce46fa9019ac750eb95"
+  },
+  "preview_sha256": {
+    "gerber_bottom.png": "13d6147582c02ac17b3f39ec83610fd884f1dfecaf43208e5bdc5572a0fe94b8",
+    "gerber_top.png": "23cfb2897de79e523fdec8a92943e753b22d29aac71d7d5de36617c9cf4345de",
+    "outline_mask.svg": "2d373d6419d052ebf3bdaf4b34b81efc611b9f2904e681158d3b94c5c5e981bf",
+    "PiStormX500_Relocator_BETA_REV1_2_AMS1117_Podglad.png": "2d673b3f9784bcb90ca8099a8a65bb71898afb45f68fe73dacc175dc568d1fac",
+    "cam_render_metadata.json": "f9a8c642376b907e6c40ab4af7ee7e12f58086d49ba42325d1cda106fa8576d2"
+  },
+  "passed": true
+}

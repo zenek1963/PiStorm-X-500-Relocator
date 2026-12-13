@@ -1,0 +1,22 @@
+{
+  "PiStormX500_Relocator_BETA_REV1_2_AMS1117_BOM_1PCB.csv": {
+    "bytes": 7179,
+    "sha256": "d4c764d03d6a0b83cac034c2c995595ce00fcfad538277543f025c0e48477409"
+  },
+  "PiStormX600_BETA_REV1_1_AMS1117_BOM_1PCB.csv": {
+    "bytes": 5239,
+    "sha256": "ea5761d54995b6448b87329ae9aa65362e6ca64135e7842685c94c1b3376e14f"
+  },
+  "PiStormX500_Relocator_BETA_REV1_2_AMS1117_BOM.xlsx": {
+    "bytes": 15087,
+    "sha256": "3e6c2e0ebfa09acc692cac08366768d131dbf704325aa3e124a58414bf034867"
+  },
+  "AMS1117_NOTA_PROJEKTOWA.txt": {
+    "bytes": 4193,
+    "sha256": "059f5a0d893ae0aa1b2beef7bc20f763db4fa6a32a9b340e925937077ab87e8b"
+  },
+  "PiStormX600_BETA_REV1_1_AMS1117_BOM.xlsx": {
+    "bytes": 11707,
+    "sha256": "ee1085ac416b67a45415b7df71565a4c2a3a81178d17827de47994ab352ec7c9"
+  }
+}

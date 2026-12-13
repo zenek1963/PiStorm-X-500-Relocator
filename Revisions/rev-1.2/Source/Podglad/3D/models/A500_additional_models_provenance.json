@@ -1,0 +1,14 @@
+[
+  {
+    "path": "Package_SO.3dshapes/TSOP-I-48_18.4x12mm_P0.5mm.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_SO.3dshapes/TSOP-I-48_18.4x12mm_P0.5mm.wrl",
+    "bytes": 362878,
+    "sha256": "b32308968ffd4e0f1977f9dbfbae4265f538e8c4b56d8e82ca2478104c3d4b55"
+  },
+  {
+    "path": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.wrl",
+    "bytes": 49877,
+    "sha256": "948f0fac31be6678900268969b124c7b1083633da2cd0068604780e562484a86"
+  }
+]

@@ -1,0 +1,23 @@
+PISTORM X 500 RELOKATOR — BETA REV.1.2 · AMS1117
+WARSTWY MIEDZI: 2
+GRUBOŚĆ PCB: 1.600 mm
+WYMIARY OBRYSU: 90.170000 × 65.000000 mm
+
+Kolejność miedzi od góry:
+F.Cu: PistormX500_Relocator-F_Cu.gbr — Copper, L1, Top
+B.Cu: PistormX500_Relocator-B_Cu.gbr — Copper, L2, Bot
+F.Mask: PistormX500_Relocator-F_Mask.gbr — Soldermask, Top
+B.Mask: PistormX500_Relocator-B_Mask.gbr — Soldermask, Bot
+F.Silkscreen: PistormX500_Relocator-F_Silkscreen.gbr — Legend, Top
+B.Silkscreen: PistormX500_Relocator-B_Silkscreen.gbr — Legend, Bot
+Edge.Cuts: PistormX500_Relocator-Edge_Cuts.gbr — Profile, NP
+Plated: PistormX500_Relocator-PTH.drl — Plated, 1, 2, PTH
+NonPlated: PistormX500_Relocator-NPTH.drl — NonPlated, 1, 2, NPTH
+
+GERBER.zip: tylko warstwy PCB oraz oddzielne wiercenia PTH i NPTH.
+STENCIL.zip: F.Paste, B.Paste i Edge.Cuts; szablon/montaż jako osobny wybór.
+Szablon obejmuje pełne otwarcia padów, także złączy; zakres CPL C/R/U jest osobnym wyborem montażu.
+Współrzędne Gerber i Excellon są absolutne, w mm; bez dodatkowego offsetu.
+Status technologiczny JLC i ewentualne warunki podają raporty całego pakietu.
+Poprawny eksport CAM nie oznacza automatycznej kwalifikacji DFM ani testu sprzętowego.
+PCB SHA256: 9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5

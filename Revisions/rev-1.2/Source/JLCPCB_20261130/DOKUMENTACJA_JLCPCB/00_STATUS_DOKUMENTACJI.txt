@@ -1,0 +1,6 @@
+Dokumentacja technologii i wymiarów pochodzi z wydania 26.11.2026.
+Podane tam źródłowe SHA i raporty opisują bazę sprzed aktualizacji opisówki.
+Geometria elektryczna, mechanika, warstwy miedzi i parametry PCB nie zmieniły się.
+Aktualny PCB SHA256: f4e353083c1db6c79ee793b5e102323c3ab2cf17cdc36cba6441d804b5da5e7f
+PCB bazowy SHA256: 9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5
+Bieżący zakres aktualizacji i porównania: ../KONTROLA/OPISOWKA_UPDATE_20261130.json.

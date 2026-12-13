@@ -1,0 +1,538 @@
+{
+  "source": "/workspace/scratch/d28ac902aa50/pistormx500_relocator/release_REV1_1/BOM/PiStormX500_Relocator_BETA_REV1_0_BOM.xlsx",
+  "sourceSha256": "c26729e2b1b81f5392c522d82ae272f0148e72dc3e81d32f7145702f8f0d6393",
+  "tests": [
+    {
+      "boards": 1,
+      "spares": [
+        2,
+        3,
+        4
+      ],
+      "actual": [
+        2,
+        4,
+        5
+      ],
+      "expected": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "boards": 5,
+      "spares": [
+        2,
+        3,
+        4
+      ],
+      "actual": [
+        2,
+        8,
+        9
+      ],
+      "expected": [
+        2,
+        8,
+        9
+      ]
+    },
+    {
+      "boards": 0,
+      "spares": [
+        2,
+        3,
+        4
+      ],
+      "actual": [
+        2,
+        3,
+        4
+      ],
+      "expected": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "boards": null,
+      "spares": [
+        2,
+        3,
+        4
+      ],
+      "actual": [
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę"
+      ],
+      "expected": [
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "sheet": "Zamówienie",
+      "address": "A2",
+      "before": {
+        "value": "PiStormX500 Relocator BETA REV.1.0 — części do zamówienia",
+        "formula": ""
+      },
+      "after": {
+        "value": "PiStormX500 Relocator BETA REV.1.2 — BOM (AMS1117)",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "C4",
+      "before": {
+        "value": "Wybór stabilizatora",
+        "formula": ""
+      },
+      "after": {
+        "value": null,
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "D4",
+      "before": {
+        "value": "U2",
+        "formula": ""
+      },
+      "after": {
+        "value": null,
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "A6",
+      "before": {
+        "value": "RAM: 2 MB. Żółte pola: liczba płytek, wybór LDO oraz zapas / dodatki na całe zamówienie.",
+        "formula": ""
+      },
+      "after": {
+        "value": "RAM: 2 MB. Żółte pola: liczba płytek oraz zapas / dodatki na całe zamówienie.",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "B13",
+      "before": {
+        "value": "SPX3819M5-L-3-3/TR\nLDO 3,3 V",
+        "formula": ""
+      },
+      "after": {
+        "value": "AMS1117-3.3\nLDO — własny zapas",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "C13",
+      "before": {
+        "value": "SOT-23-5",
+        "formula": ""
+      },
+      "after": {
+        "value": "SOT-223\n3,3 V",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "F13",
+      "before": {
+        "value": 1,
+        "formula": "=IF($B$4=\"\",\"Podaj liczbę\",IF(AND($D$4<>\"U2\",$D$4<>\"U3\"),\"Wybierz LDO\",IF($D$4=A13,D13*$B$4+E13,0)))"
+      },
+      "after": {
+        "value": 0,
+        "formula": "=IF($B$4=\"\",\"Podaj liczbę\",E13)"
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "A14",
+      "before": {
+        "value": "U3",
+        "formula": ""
+      },
+      "after": {
+        "value": "C1",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "B14",
+      "before": {
+        "value": "XC6206P332MR-G\nLDO 3,3 V, alternatywa",
+        "formula": ""
+      },
+      "after": {
+        "value": "10 µF, ceramiczny\nMPN według specyfikacji",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "C14",
+      "before": {
+        "value": "SOT-23 (3 wyprowadzenia)",
+        "formula": ""
+      },
+      "after": {
+        "value": "0805 / 2012\n16 V, X7R, ±10%",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "F14",
+      "before": {
+        "value": 0,
+        "formula": "=IF($B$4=\"\",\"Podaj liczbę\",IF(AND($D$4<>\"U2\",$D$4<>\"U3\"),\"Wybierz LDO\",IF($D$4=A14,D14*$B$4+E14,0)))"
+      },
+      "after": {
+        "value": 1,
+        "formula": "=IF($B$4=\"\",\"Podaj liczbę\",D14*$B$4+E14)"
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "A15",
+      "before": {
+        "value": "C1, C2",
+        "formula": ""
+      },
+      "after": {
+        "value": "C2",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "B15",
+      "before": {
+        "value": "10 µF, np. Murata\nGRM21BR61C106KE15L",
+        "formula": ""
+      },
+      "after": {
+        "value": "22 µF, tantal MnO₂\nnp. T491A226K010AT",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "C15",
+      "before": {
+        "value": "0805 / 2012\n16 V, X5R, ±10%",
+        "formula": ""
+      },
+      "after": {
+        "value": "Case A / 3216-18\n10 V, ±10%",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "D15",
+      "before": {
+        "value": 2,
+        "formula": ""
+      },
+      "after": {
+        "value": 1,
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "F15",
+      "before": {
+        "value": 2,
+        "formula": "=IF($B$4=\"\",\"Podaj liczbę\",D15*$B$4+E15)"
+      },
+      "after": {
+        "value": 1,
+        "formula": "=IF($B$4=\"\",\"Podaj liczbę\",D15*$B$4+E15)"
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "B22",
+      "before": {
+        "value": "PCB PiStormX500 Relocator\nBETA REV.1.0 po DRC",
+        "formula": ""
+      },
+      "after": {
+        "value": "PCB PiStormX500 Relocator\nBETA REV.1.2 — AMS1117",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "A26",
+      "before": {
+        "value": "U2 i U3 to alternatywy. Arkusz dolicza tylko wybrany regulator. Montuj jeden z nich.",
+        "formula": ""
+      },
+      "after": {
+        "value": "U2: pobierz 1 szt./PCB z własnego zapasu. Dodatkowy zakup wpisz w kolumnie „Zapas”.",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "A32",
+      "before": {
+        "value": "Przykładowy zapas: +2 szt. 10 µF, +2 szt. 100 nF i +2 szt. 10 kΩ. Wpisz go w żółte pola.",
+        "formula": ""
+      },
+      "after": {
+        "value": "Zapas wpisuj osobno dla C1 10 µF, C2 22 µF, C3–C10 100 nF oraz R1/R2 10 kΩ.",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "A4",
+      "before": {
+        "value": "A500 Beta Relocator DIP64. Elektronika jak w bazowej A500. Dystanse i śruby: zakładka „Mocowanie”.",
+        "formula": ""
+      },
+      "after": {
+        "value": "A500 Beta Relocator REV.1.2 z AMS1117. Dystanse i śruby: zakładka „Mocowanie”.",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "A5",
+      "before": {
+        "value": "MPN kondensatorów i parametry rezystorów są przykładami zakupowymi; projekt podaje wartości i obudowy.",
+        "formula": ""
+      },
+      "after": {
+        "value": "C1: 10 µF / 16 V / X7R; C2: 22 µF / 10 V / MnO₂. Pozostałe przykłady MPN jak w BOM bazowym.",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "B10",
+      "before": {
+        "value": "SPX3819M5-L-3-3/TR",
+        "formula": ""
+      },
+      "after": {
+        "value": "AMS1117-3.3\nSOT-223, własny zapas",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C10",
+      "before": {
+        "value": "Montuj U2 albo U3, na B.Cu. Wariant /TR jest aktualnym oznaczeniem zamówieniowym. Pin 1 IN, 2 GND, 3 EN, 4 BYP (niepodłączony), 5 OUT. Oba regulatory mają wspólne wyjście +3,3 V.",
+        "formula": ""
+      },
+      "after": {
+        "value": "AMS1117-3.3, SOT-223, 1 szt./PCB z własnego zapasu. Pin 1 GND; pin 2 i tab +3,3 V; pin 3 +5 V. Footprint SOT-223-3_TabPin2. Domyślny zakup 0 szt.; dodatkowy zakup wpisz w kolumnie „Zapas”.",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "E10",
+      "before": {
+        "value": "www.maxlinear.com — dokumentacja",
+        "formula": "=HYPERLINK(\"https://www.maxlinear.com/product/power-management/power-conversion/ldos-and-regulators/linear-regulators-ldos/spx3819?purchasing=1\",\"www.maxlinear.com — dokumentacja\")"
+      },
+      "after": {
+        "value": "AMS — dokumentacja AMS1117 (PDF)",
+        "formula": "=HYPERLINK(\"https://datasheet.lcsc.com/datasheet/pdf/e6935943fc6b1bbf350a1a0f3e90dc4a.pdf?productCode=C6186\",\"AMS — dokumentacja AMS1117 (PDF)\")"
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "A11",
+      "before": {
+        "value": "U3",
+        "formula": ""
+      },
+      "after": {
+        "value": "C1",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "B11",
+      "before": {
+        "value": "XC6206P332MR-G",
+        "formula": ""
+      },
+      "after": {
+        "value": "10 µF / 16 V, X7R\n0805, ±10%",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C11",
+      "before": {
+        "value": "Alternatywa U2, na B.Cu. Pin 1 GND, 2 OUT, 3 IN. W arkuszu wybierz U3 zamiast U2, jeżeli kupujesz ten wariant. Nie montuj obu stabilizatorów.",
+        "formula": ""
+      },
+      "after": {
+        "value": "10 µF / 16 V, X7R, ±10%, 0805. Kondensator wejściowy między +5 V i GND. Dobierz MPN spełniający tę specyfikację i sprawdź pojemność efektywną przy 5 V. W BOM pozostawiono jawne wymagania, bez przypisywania niezweryfikowanego MPN.",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "E11",
+      "before": {
+        "value": "product.torexsemi.com — dokumentacja",
+        "formula": "=HYPERLINK(\"https://product.torexsemi.com/en/series/xc6206\",\"product.torexsemi.com — dokumentacja\")"
+      },
+      "after": {
+        "value": "Specyfikacja rewizji AMS1117; C1 w schemacie i PCB",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "A12",
+      "before": {
+        "value": "C1, C2",
+        "formula": ""
+      },
+      "after": {
+        "value": "C2",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "B12",
+      "before": {
+        "value": "GRM21BR61C106KE15L",
+        "formula": ""
+      },
+      "after": {
+        "value": "22 µF / 10 V MnO₂\nnp. T491A226K010AT",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C12",
+      "before": {
+        "value": "Oba na B.Cu: C1 odsprzęga +5 V, C2 +3,3 V. Projekt określa 10 µF i 0805. 16 V, X5R, ±10% to przykład zakupowy. Dopuszczalny odpowiednik 10 µF 0805 X5R/X7R o odpowiednich parametrach i pojemności efektywnej.",
+        "formula": ""
+      },
+      "after": {
+        "value": "22 µF / 10 V, tantal MnO₂, ±10%, Case A / 3216-18. Kondensator wyjściowy: plus do +3,3 V, minus do GND. Nie zastępuj samym MLCC lub polimerem bez weryfikacji stabilności z posiadanym układem. KEMET podano jako przykład.",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "E12",
+      "before": {
+        "value": "ds.murata.com — dokumentacja",
+        "formula": "=HYPERLINK(\"https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM21BR61C106KE15L%22%5D&partnumbers=%5B%22GRM21BR61C106KE15%22%5D\",\"ds.murata.com — dokumentacja\")"
+      },
+      "after": {
+        "value": "KEMET — T491A226K010AT (PDF)",
+        "formula": "=HYPERLINK(\"https://www.tme.eu/Document/50decdc74b79a59ad846c4a75f6fd46d/Datasheet-T491A226K010AT.pdf\",\"KEMET — T491A226K010AT (PDF)\")"
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "B19",
+      "before": {
+        "value": "PiStormX500 Relocator BETA REV.1.0, Gerber po poprawkach DRC",
+        "formula": ""
+      },
+      "after": {
+        "value": "PiStormX500 Relocator BETA REV.1.2, AMS1117",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C19",
+      "before": {
+        "value": "Zamawiaj z PiStormX500_Relocator_BETA_REV1_0_Gerber.zip. Wymiary po osi obrysu: 65,000 × 90,170 mm. J1 ma pady 2,4 × 1,6 mm i otwory Ø1,4 mm: pierścień PTH w wąskiej osi wynosi 0,10 mm. Przed płatnością wykonawca musi potwierdzić tę technologię i gotowy otwór Ø1,4 mm (ewentualnie ofertę zaawansowaną). Dobierz styki do gotowych otworów. Minimalna liczba produkowanych PCB zależy od wykonawcy.",
+        "formula": ""
+      },
+      "after": {
+        "value": "Zamawiaj Gerbery z bieżącej paczki PiStormX500 Relocator BETA REV.1.2 AMS1117. Wymiary po osi obrysu: 65,000 × 90,170 mm. J1 ma pady 2,4 × 1,6 mm i otwory Ø1,4 mm: pierścień PTH w wąskiej osi wynosi 0,10 mm. Przed płatnością wykonawca musi potwierdzić tę technologię i gotowy otwór Ø1,4 mm (ewentualnie ofertę zaawansowaną). Dobierz styki do gotowych otworów. Minimalna liczba produkowanych PCB zależy od wykonawcy.",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "E19",
+      "before": {
+        "value": "PiStormX500_Relocator_BETA_REV1_0_Gerber.zip; finalny projekt KiCad; raport DRC i kontrola CAM",
+        "formula": ""
+      },
+      "after": {
+        "value": "PiStormX500 Relocator BETA REV.1.2 AMS1117; finalny projekt KiCad, raport DRC i kontrola CAM",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C23",
+      "before": {
+        "value": "B.Cu: U1, U2 albo U3, C1, C2, C5, R1, R2 i JP2. F.Cu: U4, C3, C4, C6–C10 i złącza. Przed lutowaniem upewnij się, którą stronę pokazuje podgląd. Pozycje U3/JP2 mogą różnić się od źródła po poprawkach DRC; użyj finalnego projektu.",
+        "formula": ""
+      },
+      "after": {
+        "value": "B.Cu: U1, U2, C1, C2, C5, R1, R2 i JP2. F.Cu: U4, C3, C4, C6–C10 i złącza. Przed lutowaniem sprawdź stronę PCB w finalnym projekcie REV.1.2. C2 jest spolaryzowany, a szeroki tab U2 ma potencjał +3,3 V.",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "A30",
+      "before": {
+        "value": "Źródło projektu: archiwum „Pistorm X.zip”, wariant Beta/PistormX 500 DIP, po poprawkach DRC.",
+        "formula": ""
+      },
+      "after": {
+        "value": "Baza: BOM A500 Relocator REV.1.0 z paczki REV.1.1; aktualizacja zasilania do REV.1.2 AMS1117.",
+        "formula": ""
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "A31",
+      "before": {
+        "value": "25 footprintów PCB. Jeden LDO, 10 kondensatorów, 2 rezystory; J1 liczony jako 64 osobne styki.",
+        "formula": ""
+      },
+      "after": {
+        "value": "24 footprinty PCB. Jeden LDO, 10 kondensatorów, 2 rezystory; J1 liczony jako 64 osobne styki.",
+        "formula": ""
+      }
+    }
+  ],
+  "formulaErrors": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "obsoleteRegulators": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+}

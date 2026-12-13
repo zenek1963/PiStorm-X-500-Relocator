@@ -1,0 +1,7 @@
+RAPORTY HISTORYCZNE — WYDANIE 26.11.2026
+Pliki w tym katalogu zachowano bajtowo z poprzedniej paczki JLCPCB.
+Dotyczą wcześniejszego SHA źródła i opisówki. Nie stanowią ponownie
+wykonanej pełnej kwalifikacji DFM dla wydania 30.11.2026.
+Parametry technologiczne i uwagi o geometrii nadal obowiązują, ponieważ
+miedź, maski, pasta, wiercenia i obrys są bajtowo identyczne.
+Nowy raport: ../OPISOWKA_UPDATE_20261130.json.

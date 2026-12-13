@@ -1,0 +1,46 @@
+PISTORM X 500 RELOKATOR — BETA REV.1.2 · AMS1117
+PLIKI PCBA DLA JLCPCB — 2026-11-26
+
+STATUS: format BOM/CPL i zgodność z PCB sprawdzone. Zestaw do importu i sprawdzenia dopasowania części; dobór brakujących MPN/kodów, dostępność oraz orientacje katalogowe JLC nie zostały ostatecznie zatwierdzone. Ten status nie jest kwalifikacją gotowej, działającej elektroniki.
+
+DO IMPORTU
+BOM_JLCPCB_SMT.csv + CPL_JLCPCB_SMT.csv, zawsze jako para. BOM: Comment, Designator, Footprint, LCSC Part #, Quantity. CPL: Designator, Mid X, Mid Y, Rotation, Layer. CSV UTF-8, separator przecinek, kropka dziesiętna, liczby bez dopisanych jednostek. Ilości oznaczają montaż na 1 PCB. Jeden wiersz na oznaczenie zachowuje dokładny natywny footprint.
+
+15 pozycji SMT: 8 Top + 7 Bottom.
+Refs: C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, R1, R2, U1, U2, U4.
+11 pozycji ma potwierdzony dokładny kod katalogowy. Puste kody: C1, R1, R2, U2. Puste pole oznacza brak ukończonego doboru, a nie polecenie pominięcia części.
+
+WSPÓŁRZĘDNE I ROTACJE
+Eksport KiCad 9.0.2, jednostki mm. Początek absolutny: X=KiCad X, Y=−KiCad Y. Ten sam układ co Gerbery i wiercenia; wartości Y mogą być ujemne. Top i Bottom są razem. X dla Bottom nie jest negowany. Kąty pochodzą z natywnego eksportu KiCad i zostały tylko przeliczone modulo 360 (np. −90 -> 270), bez zmiany fizycznej orientacji. Nie zastosowano zgadywanych korekt 90/180 stopni dla biblioteki JLC. Środki C/R/U sprawdzono względem środka obrysu Fab każdego footprintu; każda pozycja zgadza się z natywnym eksportem.
+
+W JLC preview należy zweryfikować orientacje wybranego rzeczywistego elementu względem padów, oznaczeń i KONTROLA_ORIENTACJI.csv. Szczególnie C2 tantalowy oraz U1/U2/U4/U9 odpowiednio do projektu. Dla Bottom nadal używany jest wspólny układ współrzędnych widoku Top. Znacznik czerwonej kropki w preview JLC nie jest zawsze pinem 1. Polaryzacja C2: pad 1 (+) do +3,3 V; AMS1117: pin 1 GND, pin 2/tab OUT +3,3 V, pin 3 IN +5 V. W 1K2 C2 jest innym, niepolaryzowanym footprintem 0805; nie wolno przenosić tu interpretacji tantalowego C2 z pozostałych wariantów.
+
+ZAKRES OBSADY
+Domyślny zestaw automatu obejmuje C/R/U. Złącza THT, części opcjonalne i mechaniczne znajdują się w MONTAZ_RECZNY_I_OPCJONALNY.csv; nie wolno importować tego pliku jako zamiennika BOM SMT. OBSADA_PELNA_REFERENCJA.csv zachowuje wszystkie fizyczne pozycje footprintów, również wymagające montażu ręcznego. Wartość Native PCB Value jest jawnie oddzielona od części przeznaczonej do montażu. Dane native anchor dla złączy są odniesieniem CAD, nie zatwierdzonym środkiem chwytu.
+
+U4 w natywnym PCB ma Value CY62177ESL-55ZXI. Do montażu wariantu 2 MB zachowano CY62167ELL-45ZXI z zatwierdzonego wcześniejszego BOM. Nie zmieniono PCB ani pinów. U2 AMS1117-3.3: montaż 1 szt./PCB pomimo źródłowego zakupu 0 szt. z uwagi na własny zapas. Dostarczenie własnych części do JLC lub montaż ręczny wymaga ustalenia przed zamówieniem.
+
+Kody potwierdzono w publicznym katalogu JLCPCB lub LCSC, co nie potwierdza aktualnej ilości w magazynie, ceny ani konkretnego procesu JLC PCBA. Gdzie brak pełnego MPN producenta, pozostawiono kod pusty. Dokładne źródła i statusy są w DOBOR_CZESCI_STATUS.csv. W 500/600/relokatorze zachowano przykłady KEMET podane we wcześniejszym BOM; nie zmieniono ich na przypadkowe zamienniki.
+
+REFERENCJA/ zawiera surowy eksport KiCad z punktami odniesienia footprintów i danymi także niebędącymi częściami. Ten eksport NIE jest plikiem do importu JLC. Pola lutowane, otwory i grafiki zachowano w osobnym rejestrze elementów PCB.
+
+ŹRÓDŁO PCB
+PistormX500_Relocator.kicad_pcb
+SHA-256: 9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5
+Pliki natywne nie zostały zmienione. Weryfikacja nie obejmuje kompilacji wsadów CPLD, testu elektrycznego prototypu ani zatwierdzenia zamówienia w JLCPCB. Raport produkcji PCB/CAM jest oddzielny.
+
+DOKUMENTACJA FORMATU (sprawdzona 2026-11-26)
+JLCPCB BOM i CPL z KiCad (metoda eksportu natywnego)
+https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad
+
+JLCPCB wymagania CPL: mm, Top/Bottom, kat dodatni CCW
+https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly
+
+JLCPCB spojnosc BOM/CPL i obie strony w jednym pliku
+https://jlcpcb.com/help/article/advice-for-bom-and-cpl-files-preparation
+
+JLCPCB roznica orientacji zerowej bibliotek i kontrola polaryzacji
+https://jlcpcb.com/help/article/pcb-assembly-faqs-part-2
+
+KiCad 9.0 PCB Editor: pozycje, origin i opcjonalne odwracanie X Bottom
+https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html

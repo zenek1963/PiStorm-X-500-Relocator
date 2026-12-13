@@ -1,0 +1,38 @@
+{
+  "pcb": "pistorm_ams1117_shared/release/A500_REV1_2/KiCad/PistormX500_Relocator.kicad_pcb",
+  "frame": "As installed in A500: CPU1 bottom-right, GPIO bar top-right",
+  "passed": true,
+  "checks": {
+    "J1_pad_numbers": true,
+    "J1_positions": true,
+    "J1_net_map": true,
+    "J2_pad_numbers": true,
+    "J2_positions": true,
+    "J2_net_map": true,
+    "J2_F_Cu": true,
+    "J2_rotation_0": true,
+    "H1_position": true,
+    "H1_drill": true,
+    "H1_NPTH": true,
+    "H1_unconnected": true,
+    "H2_position": true,
+    "H2_drill": true,
+    "H2_NPTH": true,
+    "H2_unconnected": true,
+    "mount_hole_pitch58": true,
+    "outline_exact": true
+  },
+  "details": {
+    "J1": {
+      "wrong_positions": [],
+      "wrong_nets": []
+    },
+    "J2": {
+      "wrong_positions": [],
+      "wrong_nets": []
+    },
+    "outline_missing": [],
+    "outline_extra": []
+  },
+  "limits": "No height/enclosure clearance guarantee; no timing/firmware proof; separate native DRC/CAM required."
+}

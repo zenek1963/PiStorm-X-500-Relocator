@@ -1,0 +1,289 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1620" viewBox="-15 -22 110 135">
+<title>PiStorm X A500 Relocator REV1.2 — mechanika w pozycji montażu</title>
+<desc>Strona F.Cu, RAM od góry. CPU pin 1 na dole po prawej, GPIO pin 1 u góry po lewej. Geometria REV1.1 zachowana w REV1.2. Wszystkie współrzędne z zamrożonego planu mechanicznego REV1.1.</desc>
+<metadata>Source: A500_REV1_1_Mechanika_zamrozona.json; SHA-256: 97cbc0abf428370b9f0d8b82f632e65efee15610736d0747713dd44d941c0833</metadata>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#173d4a}</style>
+<rect x="-15" y="-22" width="110" height="135" fill="#f7fafc"/>
+<defs><marker id="dim" markerWidth="1.6" markerHeight="1.6" refX=".8" refY=".8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L1.6 .8L0 1.6z" fill="#476c7a"/></marker></defs>
+<text x="-10" y="-16.3" font-size="2.75" text-anchor="start" font-weight="700" style="fill:#173d4a" >PiStorm X A500 Relocator — mechanika REV1.2</text>
+<text x="-10" y="-11.8" font-size="1.65" text-anchor="start" font-weight="400" style="fill:#173d4a" >Rzeczywista pozycja montażu w Amidze 500 • widok z góry, strona F.Cu / RAM</text>
+<path d="M0 -7.5L0 -0.6" fill="none" stroke="#99afb8" stroke-width="0.1"/>
+<path d="M65 -7.5L65 -0.6" fill="none" stroke="#99afb8" stroke-width="0.1"/>
+<path d="M0 -6L65 -6" fill="none" stroke="#476c7a" stroke-width="0.16" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="32.5" y="-7.5" font-size="1.65" text-anchor="middle" font-weight="400" style="fill:#173d4a" >65,00 mm — szerokość całkowita</text>
+<path d="M3.5 -3.2L3.5 3.5" fill="none" stroke="#99afb8" stroke-width="0.1" stroke-dasharray=".4 .3"/>
+<path d="M61.5 -3.2L61.5 3.5" fill="none" stroke="#99afb8" stroke-width="0.1" stroke-dasharray=".4 .3"/>
+<path d="M3.5 -1.9L61.5 -1.9" fill="none" stroke="#476c7a" stroke-width="0.16" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="32.5" y="-3.25" font-size="1.65" text-anchor="middle" font-weight="400" style="fill:#173d4a" >58,00 mm — osie otworów</text>
+<polygon points="0,0 65,0 65,7.62 61.29,7.62 49.29,19.62 49.29,90.17 0,90.17" fill="#e5f0e7" stroke="#28654e" stroke-width=".30"/>
+<rect x="5" y="7.62" width="34.29" height="82.55" fill="none" stroke="#92a69b" stroke-width=".18" stroke-dasharray=".8 .55"/>
+<path d="M49.29 7.62H61.29L49.29 19.62Z" fill="#cfdfce" stroke="none"/>
+<path d="M49.29 7.62L49.29 19.62" fill="none" stroke="#6e9576" stroke-width="0.15" stroke-dasharray=".5 .4"/>
+<path d="M49.29 7.62L61.29 7.62" fill="none" stroke="#6e9576" stroke-width="0.15" stroke-dasharray=".5 .4"/>
+<rect x="5.575" y="8.195" width="25.52" height="81.39999999999999" fill="none" stroke="#536f5e" stroke-width=".18"/>
+<path d="M16.805 89.595A1.53 1.53 0 0 1 19.865000000000002 89.595" fill="none" stroke="#536f5e" stroke-width=".18"/>
+<rect x="28.965" y="87.065" width="1.6" height="2.4" fill="#d9b15c" stroke="#b32236" stroke-width=".3"/>
+<circle cx="29.765" cy="88.265" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="85.725" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="85.725" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="83.185" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="83.185" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="80.645" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="80.645" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="78.105" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="78.105" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="75.565" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="75.565" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="73.025" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="73.025" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="70.485" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="70.485" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="67.945" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="67.945" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="65.405" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="65.405" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="62.865" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="62.865" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="60.325" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="60.325" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="57.785" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="57.785" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="55.245" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="55.245" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="52.705" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="52.705" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="50.165" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="50.165" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="47.625" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="47.625" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="45.085" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="45.085" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="42.545" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="42.545" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="40.005" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="40.005" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="37.465" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="37.465" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="34.925" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="34.925" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="32.385" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="32.385" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="29.845" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="29.845" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="27.305" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="27.305" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="24.765" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="24.765" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="22.225" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="22.225" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="19.685" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="19.685" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="17.145" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="17.145" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="14.605" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="14.605" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="12.065" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="12.065" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="9.525" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="9.525" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="9.525" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="9.525" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="12.065" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="12.065" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="14.605" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="14.605" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="17.145" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="17.145" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="19.685" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="19.685" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="22.225" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="22.225" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="24.765" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="24.765" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="27.305" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="27.305" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="29.845" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="29.845" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="32.385" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="32.385" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="34.925" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="34.925" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="37.465" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="37.465" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="40.005" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="40.005" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="42.545" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="42.545" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="45.085" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="45.085" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="47.625" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="47.625" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="50.165" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="50.165" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="52.705" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="52.705" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="55.245" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="55.245" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="57.785" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="57.785" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="60.325" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="60.325" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="62.865" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="62.865" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="65.405" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="65.405" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="67.945" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="67.945" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="70.485" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="70.485" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="73.025" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="73.025" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="75.565" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="75.565" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="78.105" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="78.105" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="80.645" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="80.645" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="83.185" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="83.185" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="85.725" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="85.725" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="88.265" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="88.265" r=".7" fill="#fbfcfd"/>
+<text x="9.905000000000001" y="9.975" font-size="1.35" text-anchor="middle" font-weight="400" style="fill:#173d4a" >33</text>
+<text x="26.765" y="9.975" font-size="1.35" text-anchor="middle" font-weight="400" style="fill:#173d4a" >32</text>
+<text x="9.905000000000001" y="88.715" font-size="1.35" text-anchor="middle" font-weight="400" style="fill:#173d4a" >64</text>
+<text x="26.765" y="88.815" font-size="1.65" text-anchor="middle" font-weight="700" style="fill:#b32236" >1</text>
+<text x="18.335" y="23" font-size="1.8" text-anchor="middle" font-weight="400" style="fill:#597566" >Obrys BETY</text>
+<text x="18.335" y="27" font-size="1.4" text-anchor="middle" font-weight="400" style="fill:#597566" >linia przerywana</text>
+<text x="18.335" y="40" font-size="2.1" text-anchor="middle" font-weight="700" style="fill:#173d4a" >DIP64 / 68000</text>
+<text x="18.335" y="45" font-size="1.7" text-anchor="middle" font-weight="400" style="fill:#173d4a" >64 piny bez zmian</text>
+<text x="18.335" y="50" font-size="1.55" text-anchor="middle" font-weight="400" style="fill:#173d4a" >numery i sygnały</text>
+<text x="18.335" y="63" font-size="2.5" text-anchor="middle" font-weight="700" style="fill:#173d4a" >RAM</text>
+<text x="18.335" y="67" font-size="1.65" text-anchor="middle" font-weight="400" style="fill:#173d4a" >ta strona: F.Cu</text>
+<text x="18.335" y="72" font-size="1.55" text-anchor="middle" font-weight="400" style="fill:#173d4a" >CPLD na spodzie</text>
+<rect x="7.52" y="1.38" width="1.7" height="1.7" fill="#d9b15c" stroke="#b32236" stroke-width=".22"/>
+<circle cx="8.37" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="8.37" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="8.37" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="10.91" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="10.91" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="10.91" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="10.91" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="13.45" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="13.45" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="13.45" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="13.45" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="15.99" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="15.99" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="15.99" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="15.99" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="18.53" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="18.53" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="18.53" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="18.53" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="21.07" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="21.07" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="21.07" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="21.07" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="23.61" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="23.61" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="23.61" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="23.61" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="26.15" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="26.15" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="26.15" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="26.15" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="28.69" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="28.69" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="28.69" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="28.69" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="31.23" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="31.23" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="31.23" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="31.23" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="33.77" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="33.77" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="33.77" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="33.77" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="36.31" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="36.31" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="36.31" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="36.31" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="38.85" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="38.85" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="38.85" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="38.85" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="41.39" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="41.39" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="41.39" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="41.39" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="43.93" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="43.93" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="43.93" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="43.93" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="46.47" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="46.47" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="46.47" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="46.47" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="49.01" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="49.01" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="49.01" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="49.01" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="51.55" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="51.55" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="51.55" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="51.55" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="54.09" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="54.09" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="54.09" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="54.09" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="56.63" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="56.63" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="56.63" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="56.63" cy="4.77" r=".5" fill="#fbfcfd"/>
+<text x="8.37" y="0.8500000000000001" font-size="1.15" text-anchor="middle" font-weight="700" style="fill:#b32236" >1</text>
+<text x="8.37" y="6.77" font-size="1.15" text-anchor="middle" font-weight="700" style="fill:#173d4a" >2</text>
+<text x="56.63" y="0.8500000000000001" font-size="1.15" text-anchor="middle" font-weight="700" style="fill:#173d4a" >39</text>
+<text x="56.63" y="6.77" font-size="1.15" text-anchor="middle" font-weight="700" style="fill:#173d4a" >40</text>
+<circle cx="3.5" cy="3.5" r="3.1" fill="none" stroke="#aa7d3b" stroke-width=".13" stroke-dasharray=".45 .3"/>
+<circle cx="3.5" cy="3.5" r="1.375" fill="#fbfcfd" stroke="#426c59" stroke-width=".15"/>
+<text x="3.5" y="7.15" font-size="1.1" text-anchor="middle" font-weight="400" style="fill:#173d4a" >H1</text>
+<circle cx="61.5" cy="3.5" r="3.1" fill="none" stroke="#aa7d3b" stroke-width=".13" stroke-dasharray=".45 .3"/>
+<circle cx="61.5" cy="3.5" r="1.375" fill="#fbfcfd" stroke="#426c59" stroke-width=".15"/>
+<text x="61.5" y="7.15" font-size="1.1" text-anchor="middle" font-weight="400" style="fill:#173d4a" >H2</text>
+<path d="M-7 0L-0.6 0" fill="none" stroke="#99afb8" stroke-width="0.1"/>
+<path d="M-7 90.17L-0.6 90.17" fill="none" stroke="#99afb8" stroke-width="0.1"/>
+<path d="M-5.5 0L-5.5 90.17" fill="none" stroke="#476c7a" stroke-width="0.16" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="-7.5" y="45.085" font-size="1.65" text-anchor="middle" font-weight="400" style="fill:#173d4a" transform="rotate(-90 -7.5 45.085)">90,17 mm</text>
+<path d="M0 90.77L0 94.1" fill="none" stroke="#99afb8" stroke-width="0.1"/>
+<path d="M5 90.77L5 94.1" fill="none" stroke="#99afb8" stroke-width="0.1"/>
+<path d="M39.29 90.77L39.29 94.1" fill="none" stroke="#99afb8" stroke-width="0.1"/>
+<path d="M49.29 90.77L49.29 94.1" fill="none" stroke="#99afb8" stroke-width="0.1"/>
+<path d="M0 92.1L5 92.1" fill="none" stroke="#476c7a" stroke-width="0.16" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="2.5" y="95.1" font-size="1.65" text-anchor="middle" font-weight="400" style="fill:#173d4a" >+5 mm</text>
+<path d="M39.29 92.1L49.29 92.1" fill="none" stroke="#476c7a" stroke-width="0.16" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="44.29" y="95.1" font-size="1.65" text-anchor="middle" font-weight="400" style="fill:#173d4a" >+10 mm</text>
+<path d="M0 96.0L0 99.1" fill="none" stroke="#99afb8" stroke-width="0.1"/>
+<path d="M49.29 96.0L49.29 99.1" fill="none" stroke="#99afb8" stroke-width="0.1"/>
+<path d="M0 98L49.29 98" fill="none" stroke="#476c7a" stroke-width="0.16" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="24.645" y="101.1" font-size="1.65" text-anchor="middle" font-weight="400" style="fill:#173d4a" >49,29 mm — szerokość korpusu</text>
+<path d="M54.8 14.0L57.4 20.4" fill="none" stroke="#517465" stroke-width="0.16"/>
+<text x="55" y="24.3" font-size="1.75" text-anchor="start" font-weight="700" style="fill:#173d4a" >WZMOCNIENIE</text>
+<text x="55" y="27.9" font-size="1.85" text-anchor="start" font-weight="400" style="fill:#173d4a" >12 × 12 mm</text>
+<text x="55" y="36.3" font-size="1.75" text-anchor="start" font-weight="700" style="fill:#173d4a" >BELKA GPIO</text>
+<text x="55" y="39.9" font-size="1.7" text-anchor="start" font-weight="400" style="fill:#173d4a" >65,00 × 7,62 mm</text>
+<text x="55" y="43.5" font-size="1.6" text-anchor="start" font-weight="400" style="fill:#b32236" >Pin 1 u góry po lewej</text>
+<text x="55" y="52.0" font-size="1.7" text-anchor="start" font-weight="700" style="fill:#173d4a" >MOCOWANIE MALINY</text>
+<text x="55" y="55.6" font-size="1.7" text-anchor="start" font-weight="400" style="fill:#173d4a" >2 × Ø2,75 mm NPTH</text>
+<text x="55" y="59.2" font-size="1.6" text-anchor="start" font-weight="400" style="fill:#173d4a" >Śruby M2,5 • rozstaw 58 mm</text>
+<text x="55" y="62.8" font-size="1.5" text-anchor="start" font-weight="400" style="fill:#173d4a" >Rezerwa Ø6,2 mm wokół osi</text>
+<text x="55" y="71.4" font-size="1.65" text-anchor="start" font-weight="700" style="fill:#173d4a" >POSZERZENIE KORPUSU</text>
+<text x="55" y="75.0" font-size="1.5" text-anchor="start" font-weight="400" style="fill:#173d4a" >+5 mm z lewej / +10 mm z prawej</text>
+<text x="55" y="78.6" font-size="1.5" text-anchor="start" font-weight="400" style="fill:#173d4a" >względem oryginalnej BETY</text>
+<path d="M31.065 88.265L53.4 88.265" fill="none" stroke="#b32236" stroke-width="0.2"/>
+<text x="55" y="87.6" font-size="2.05" text-anchor="start" font-weight="700" style="fill:#b32236" >CPU PIN 1</text>
+<text x="55" y="91.0" font-size="1.65" text-anchor="start" font-weight="400" style="fill:#b32236" >dół–prawo • D4</text>
+<text x="-10" y="106" font-size="1.45" text-anchor="start" font-weight="400" style="fill:#173d4a" >Wymiary w mm. Złącze rozszerzeń A500 po lewej, ROM/Agnus po prawej — jak na zdjęciach.</text>
+<text x="-10" y="110" font-size="1.45" text-anchor="start" font-weight="400" style="fill:#173d4a" >Schemat mechaniczny bez ścieżek. Wysokość gniazda i dystanse trzeba sprawdzić na sprzęcie.</text>
+</svg>

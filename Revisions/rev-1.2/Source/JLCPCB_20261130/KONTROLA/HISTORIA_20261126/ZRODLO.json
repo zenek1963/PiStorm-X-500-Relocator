@@ -1,0 +1,17 @@
+{
+  "id": "500_relocator",
+  "title": "PISTORM X 500 RELOKATOR",
+  "revision": "BETA REV.1.2 · AMS1117",
+  "pcb": "/workspace/scratch/4ef0d624887b/pistorm_ibom/sources/500_relocator/KiCad/PistormX500_Relocator.kicad_pcb",
+  "pcb_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "notes": "/workspace/scratch/4ef0d624887b/pistorm_ibom/audit/fieldmaps/500_relocator.json",
+  "archive": "/workspace/scratch/4ef0d624887b/PiStormX500_Relocator_BETA_REV1_2_AMS1117_Projekt.zip",
+  "archive_sha256": "cedc304526739c83c557c0d7a25cb8dada1374efee216cc0a2cff31eba5e96fb",
+  "archive_bytes": 19518209,
+  "library_file_id": "libfile_fde3_f-496a44cdb99c81918e0ecfc7eca9e973_4f0919e89a808191bfe88ae51b30e2f6",
+  "library_file_version": "3",
+  "source_archive_snapshot": "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/input_archives/PiStormX500_Relocator_BETA_REV1_2_AMS1117_Projekt.zip",
+  "native_pcb_archive_member": "KiCad/PistormX500_Relocator.kicad_pcb",
+  "sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "status": "CURRENT_LIBRARY_VERSION_AND_PCB_VERIFIED"
+}

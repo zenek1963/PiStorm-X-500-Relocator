@@ -1,0 +1,5 @@
+PISTORM X 500 RELOCATOR — finalna opisówka, 30.11.2026
+
+Natywny podgląd KiCad z aktualnego pliku PCB. Kopia *_3D_ONLY służy do oglądania; zachowuje elementy, pady, połączenia, obrys i nadruki źródła. Zmieniono wyłącznie przypisania modeli oraz prezentacyjną czarną maskę i złote wykończenie.
+Modele standardowe KiCad oraz wcześniejsze poglądowe modele złączy pozostają w models/. Wysokości złączy i dystansów nie są zatwierdzane przez tę wizualizację.
+Modele AMS1117 w 500 i 500 RELOCATOR mają obudowę SOT-223. Raspberry Pi i dystanse pozostają poza widokiem montażu PCB, jak w poprzednich podglądach.

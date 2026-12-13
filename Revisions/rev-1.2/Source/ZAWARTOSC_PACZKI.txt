@@ -1,0 +1,41 @@
+PISTORM X 500 RELOCATOR — OPISÓWKA KOŃCOWA — 30.11.2026
+REV. 1.2
+
+WPROWADZONE ZMIANY
+Usunięto z przodu dodatkowe U2, 1 i C2(B). Usunięto napisy A500 TOP - RAM SIDE oraz BOTTOM - CPLD.
+Na przodzie: logo RETROZEN, nazwa modelu, rewizja i WWW.RETROZEN.PL.
+Na tyle wspólne podziękowania:
+Special thanks to:
+Falco — creator of PiStorm X
+Claude Schwarz — creator of PiStorm
+Michal Schulz — creator of Emu68
+Pozostałe potrzebne oznaczenia elementów, pinów i kierunku montażu zachowano.
+Usunięto wcześniejszą nadrukowaną identyfikację i odnośniki GitHub. Dokumenty autorów i licencje w archiwum pozostają zachowane.
+
+AKTUALNE PLIKI
+KiCad/PistormX500_Relocator.kicad_pcb — główne, edytowalne PCB.
+JLCPCB_20261130/00_START.html — wybór PCB / szablonu / BOM i CPL do JLCPCB.
+Gerber/ — główne warstwy produkcyjne z nową opisówką.
+iBOM/ — aktualny interaktywny wykaz elementów.
+Podglad/2D/ — podgląd opisówki przód i tył, PNG i SVG.
+Podglad/3D/ — widoki z częściami i przenośna scena do podglądu.
+Opisowka_20261130/ — szczegółowy zapis aktualizacji i podglądy.
+Historia/ — poprzednie podglądy oraz paczka JLCPCB_20261126, wyłącznie historyczne.
+
+KONTROLA ZMIANY
+Porównano natywne dane PCB z poprzednim źródłem. Sieci, pady, ścieżki, przelotki,
+strefy, warstwy, położenie elementów, obrys i wiercenia są niezmienione.
+W produkcyjnym ZIP Gerber zmieniono dokładnie dwie warstwy: F.Silkscreen i B.Silkscreen.
+Pozostałe wkłady Gerber, pliki wierceń, BOM, CPL i szablony są bajtowo identyczne.
+Podglądy i iBOM wygenerowano z tej samej wersji końcowego PCB.
+
+ZACHOWANE UWAGI TECHNICZNE
+W poprzednim raporcie DRC: 0 naruszeń. Zachowano wcześniejsze uwagi JLC dotyczące kwalifikacji CAM.
+Końcowa akceptacja opisówki nie zastępuje wcześniejszej kwalifikacji elektrycznej,
+mechanicznej ani produkcyjnej. Starsze raporty opisują stan bazowy; kontrola tej
+aktualizacji dotyczy opisówki oraz zachowania wcześniejszych danych.
+Nazwy niektórych plików zawierają dawne oznaczenia 1K2, BETA lub SLIM — pozostawiono
+je dla ciągłości projektu; bieżąca nazwa nadrukowana na PCB jest podana powyżej.
+
+SHA-256 źródłowego PCB po aktualizacji:
+f4e353083c1db6c79ee793b5e102323c3ab2cf17cdc36cba6441d804b5da5e7f

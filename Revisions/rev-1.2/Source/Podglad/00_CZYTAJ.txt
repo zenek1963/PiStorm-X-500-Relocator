@@ -1,0 +1,7 @@
+Aktualne podglądy — 30.11.2026
+
+2D/ — dokładny widok obu warstw opisowych z obrysem PCB i polami lutowniczymi.
+3D/ — widoki TOP/BOTTOM z częściami oraz przenośna scena KiCad.
+Scena *3D_ONLY.kicad_pcb służy wyłącznie do oglądania.
+Źródło produkcyjne: ../KiCad/PistormX500_Relocator.kicad_pcb
+Poprzednie podglądy zachowano w ../Historia/.

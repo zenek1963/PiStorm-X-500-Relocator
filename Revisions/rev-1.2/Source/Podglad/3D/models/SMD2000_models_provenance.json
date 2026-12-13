@@ -1,0 +1,56 @@
+[
+  {
+    "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+    "bytes": 18015,
+    "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+  },
+  {
+    "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+    "bytes": 43618,
+    "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+  },
+  {
+    "path": "Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step",
+    "bytes": 171701,
+    "sha256": "eb8dd8439d7308bedc45f035fb97ba75c9c8db4ae2913256dfb99050e00be2f0"
+  },
+  {
+    "path": "Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x20_P2.54mm_Vertical.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x20_P2.54mm_Vertical.wrl",
+    "bytes": 355477,
+    "sha256": "f962eac1ed2e8bd4f18f794110047455cbd8056419cbd2b9a94e09a8bdc60158"
+  },
+  {
+    "path": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+    "bytes": 75616,
+    "sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41"
+  },
+  {
+    "path": "Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+    "bytes": 127494,
+    "sha256": "0660db668a3a32b983ec7b1527316a990bb26bea8773d43e2522b7f80d0f4a1f"
+  },
+  {
+    "path": "Package_QFP.3dshapes/TQFP-100_14x14mm_P0.5mm.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_QFP.3dshapes/TQFP-100_14x14mm_P0.5mm.wrl",
+    "bytes": 686326,
+    "sha256": "90c80aa0b6c92e78150c007ad67241a85932133b7f705b8e5a7f85b6f0a11d7f"
+  },
+  {
+    "path": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.wrl",
+    "bytes": 41225,
+    "sha256": "5991e49d5b3fdf2a5f9af5679340b2c6489f3d29a40318262c9a9331df69777e"
+  },
+  {
+    "path": "Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+    "bytes": 14831,
+    "sha256": "8ba82403df18104f827f786ef794d9852912dc437e77b62258dc3e6ffe33c5f6"
+  }
+]

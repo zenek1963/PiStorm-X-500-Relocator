@@ -1,0 +1,170 @@
+{
+  "project": "relocator",
+  "title": "PISTORM X 500 RELOCATOR",
+  "revision": "BETA REV.1.2 · AMS1117",
+  "date": "2026-11-30",
+  "status": "Wymaga akceptacji CAM JLCPCB",
+  "source_pcb_sha256": "f4e353083c1db6c79ee793b5e102323c3ab2cf17cdc36cba6441d804b5da5e7f",
+  "baseline_source_pcb_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "silkscreen_update_passed": true,
+  "new_full_dfm_qualification": false,
+  "historical_cam_status": true,
+  "files": {
+    "00_CZYTAJ_PRZED_ZAMOWIENIEM.txt": {
+      "bytes": 3763,
+      "sha256": "b39e3ee9e5049bb93cb99891f37ea41954e929a9d346186d4fe7ac9241ab8194"
+    },
+    "00_START.html": {
+      "bytes": 4825,
+      "sha256": "e53384c6754ea801be4dff522533f18e4c49a2d091c296bbcdd88325d4e12e97"
+    },
+    "DOKUMENTACJA_JLCPCB/00_STATUS_DOKUMENTACJI.txt": {
+      "bytes": 494,
+      "sha256": "20aa43ca458a9c84c56736696fabf942e3062426e5d0c4ad1d1d04fc67ac7bbf"
+    },
+    "DOKUMENTACJA_JLCPCB/JLCPCB_ORDER_CARDS.json": {
+      "bytes": 27485,
+      "sha256": "701a3376bb64d0bf0e6fd00766e3cb5d0d231d70d661df57623b1e80def97338"
+    },
+    "DOKUMENTACJA_JLCPCB/JLCPCB_USTAWIENIA_I_UWAGI_PL.txt": {
+      "bytes": 8845,
+      "sha256": "def8f178a98244d650c6e432da6c81ab5d5a31a598619351ff2b557521829a87"
+    },
+    "DOKUMENTACJA_JLCPCB/NATIVE_DIMENSIONS.json": {
+      "bytes": 1149212,
+      "sha256": "b1dd1e59e73da2a0e024a56a783832dbd5972b58de0f649de0725a69a8125888"
+    },
+    "DOKUMENTACJA_JLCPCB/SOURCES.txt": {
+      "bytes": 2371,
+      "sha256": "5cef91e2ffdc2f4b519415a3cafaffdac3e3e8306196069775ad12bed67322cd"
+    },
+    "KONTROLA/HISTORIA_20261126/00_STATUS_HISTORYCZNY.txt": {
+      "bytes": 431,
+      "sha256": "2f369353839183d9b66df8315a792439dc4bc74df3771a93bfd18f995a31108f"
+    },
+    "KONTROLA/HISTORIA_20261126/CAM_AUDIT.json": {
+      "bytes": 131993,
+      "sha256": "25e0fa8c6e7de342f981dd805829c538b9a0d8821a78db57a0a2df908d67901a"
+    },
+    "KONTROLA/HISTORIA_20261126/CAM_EXPORT_REPORT.json": {
+      "bytes": 9315,
+      "sha256": "ec3332861221d8a0d92dba9fa0c8e86fc2b0f48908d216a15a3788e9a31a4601"
+    },
+    "KONTROLA/HISTORIA_20261126/CAM_SOURCE_SPEC.json": {
+      "bytes": 3901,
+      "sha256": "d5745f9e0258171b3d1c84f02d5bed5028434916363efcbadc83dd6012408e57"
+    },
+    "KONTROLA/HISTORIA_20261126/DRC.json": {
+      "bytes": 287,
+      "sha256": "e883df9207f73eee9a1fb6dc6b56afea1acb10de7b6691d1af5e9699e9feab2a"
+    },
+    "KONTROLA/HISTORIA_20261126/PCBA_ALL_PROJECTS_MANIFEST.json": {
+      "bytes": 19345,
+      "sha256": "9b3e6c9dec53c53ff975086fb2984b4dd0b94dea7f228f9ae39eb431a05c1e83"
+    },
+    "KONTROLA/HISTORIA_20261126/PCBA_VALIDATION_REPORT.json": {
+      "bytes": 1300,
+      "sha256": "1e5ba7f808531ceb5147853c3ba15ac80392bb965f9ee81876c141b5552b4b36"
+    },
+    "KONTROLA/HISTORIA_20261126/SOURCE_AND_DRC.json": {
+      "bytes": 5021,
+      "sha256": "c0520cbe8540e681d76c3df43e5c002237a928422e74c62fd225a7078c125baa"
+    },
+    "KONTROLA/HISTORIA_20261126/STENCIL_AUDIT.json": {
+      "bytes": 1667,
+      "sha256": "ab49e226cd10b327c2e45f894aa21c48683bb7b6ad1b2f69fcc4639973246f27"
+    },
+    "KONTROLA/HISTORIA_20261126/ZRODLO.json": {
+      "bytes": 1122,
+      "sha256": "db5bb3c9b86f7a960ef41ddeeaa08b4515959b852eb17edc2551f91e591164dd"
+    },
+    "KONTROLA/Mapy_wiercen/PistormX500_Relocator-NPTH-drl_map.svg": {
+      "bytes": 24612,
+      "sha256": "0ef4715db0b35d5b032bc0c39c26c14cd0444d2bb41fa268fd3477681dbe59e8"
+    },
+    "KONTROLA/Mapy_wiercen/PistormX500_Relocator-PTH-drl_map.svg": {
+      "bytes": 87051,
+      "sha256": "2c64edb47dfdec60f7f5a5b3b325264d32ccf8ee73854527c30c96ca5e923195"
+    },
+    "KONTROLA/Mapy_wiercen/PistormX500_Relocator-job.gbrjob": {
+      "bytes": 2551,
+      "sha256": "cd239948e302ab4388d2ca878e6651f0c56b3495c1c98aa1256b4d3b19392077"
+    },
+    "KONTROLA/Mapy_wiercen/STENCIL_PistormX500_Relocator-job.gbrjob": {
+      "bytes": 2013,
+      "sha256": "99f953aa3258fd7e3f28a5a5e13f498bfd6aa0dde2c955613597f6dc408c4897"
+    },
+    "KONTROLA/OPISOWKA_UPDATE_20261130.json": {
+      "bytes": 16024,
+      "sha256": "343202878f9ce8e9652a44a2e338efd029e279b4b27dc6c6a5ebf59492cec232"
+    },
+    "PCB/PistormX500_Relokator_Gerber.zip": {
+      "bytes": 204631,
+      "sha256": "a2ab1a09c856c1d1349dd29d0252e8ec281fbb5a93a911bfc1e22f80158eb83e"
+    },
+    "PCBA/BOM_JLCPCB_SMT.csv": {
+      "bytes": 1504,
+      "sha256": "add5c3128837cfdd4b60d2c00206331ca8c304a066bac31b9721335386db1733"
+    },
+    "PCBA/CPL_JLCPCB_SMT.csv": {
+      "bytes": 631,
+      "sha256": "b91855a47659bdf41a1af9c34efde3609b6cb3f88396ff308dabf40e8f7ffaa1"
+    },
+    "PCBA/DOBOR_CZESCI_STATUS.csv": {
+      "bytes": 4450,
+      "sha256": "12ad51407de621f7ebd4ef530f58ac79d74873e8d1c8d9174756e34309827db2"
+    },
+    "PCBA/KONTROLA_ORIENTACJI.csv": {
+      "bytes": 1742,
+      "sha256": "572561a8c166b1590905dba7508327068d7044e05fd73a80f652f3f74a1c1bca"
+    },
+    "PCBA/MONTAZ_RECZNY_I_OPCJONALNY.csv": {
+      "bytes": 2661,
+      "sha256": "a77b80e9cf36c1e97ca1d893cd1cd1fdcd7ccbf629c4bec891a615fcf9d435ee"
+    },
+    "PCBA/OBSADA_PELNA_REFERENCJA.csv": {
+      "bytes": 10862,
+      "sha256": "1a46c56552cc09fe04e346cc00382211953458c293aa91fec8ae502393306511"
+    },
+    "PCBA/PCBA_CZYTAJ_PL.txt": {
+      "bytes": 4657,
+      "sha256": "086534dc63e0648b7b40260537abe3e3b9ed7febaf2de3d21cf6cdf1792891cd"
+    },
+    "PCBA/PCBA_MANIFEST.json": {
+      "bytes": 3599,
+      "sha256": "ec8a65b6471c13761e8b65b03eb5079137542bad0ea6c93faf2ce16e50cb17e7"
+    },
+    "PCBA/REFERENCJA/ELEMENTY_PCB_BEZ_MONTAZU.csv": {
+      "bytes": 995,
+      "sha256": "0a40387a41790e7daade3947ab6fa1a18838cc0df52dc10dc07cb0dbace1f50d"
+    },
+    "PCBA/REFERENCJA/NATIVE_ASSEMBLY_DATA.json": {
+      "bytes": 108386,
+      "sha256": "c601b0057ce3f9ab18dcbbac3c14fdd8635dd234ab974948cd9a4f2f6e97bde8"
+    },
+    "PCBA/REFERENCJA/NATIVE_KICAD_POS_ANCHORS_NOT_FOR_IMPORT.csv": {
+      "bytes": 1725,
+      "sha256": "6b3ba3dc3959ead9a7306736e1ace3c791bb3707c844793f104d3c0b45704298"
+    },
+    "PCBA/SHA256SUMS_PCBA.txt": {
+      "bytes": 711,
+      "sha256": "c4711440dc6d6d1949ae2f48cc6057b3a807cb1699cd3ba98e3d7127e5e41584"
+    },
+    "PODGLAD_iBOM.html": {
+      "bytes": 1120119,
+      "sha256": "f37f6e2811a85a2d6ab8fa5b34a530404ac1ef8bf7a8909223e1aa72284675e4"
+    },
+    "SZABLON/PistormX500_Relokator_Paste.zip": {
+      "bytes": 2980,
+      "sha256": "2381f55174bbb65dc4ffa1373e20aad38825ffdd594e162623dcfff874854688"
+    },
+    "UWAGI_DLA_CAM_EN.txt": {
+      "bytes": 748,
+      "sha256": "8e57418ee43dcac3ea3273c714560fadc0428e375fd5e8b41195796beace8067"
+    },
+    "WARSTWY_I_WYMIARY.txt": {
+      "bytes": 1308,
+      "sha256": "45c61f5c51d8fdf8d42f66785d856ce9456ff6ba44b5945280ec2677bce792c9"
+    }
+  }
+}

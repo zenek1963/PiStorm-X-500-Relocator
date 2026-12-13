@@ -1,0 +1,22 @@
+[
+  {
+    "file": "CPLD_A500_oryginal/pistormx500.ucf",
+    "sha256": "81d717ca3e369d0c758f5631ed4225e9a34deb1bea7c6d807fc79ed5d04ab47c",
+    "same_as_previous": true
+  },
+  {
+    "file": "CPLD_A500_oryginal/pistormx500.v",
+    "sha256": "8717efe1a9fb3bf954c22c3eb62afd837d64dc60b226aede933fe7f55674670a",
+    "same_as_previous": true
+  },
+  {
+    "file": "CPLD_A500_oryginal/ram_autoconfig.v",
+    "sha256": "ad6a1fea56ce4e1036c2a1dab11b447dfc960207a46b196a408f0740c957c2c7",
+    "same_as_previous": true
+  },
+  {
+    "file": "CPLD_A500_oryginal/ram_ranger-maprom.v",
+    "sha256": "4dcba3f147097def6d5fede41d95ed57d32defc3b7e7786241e77c545a288399",
+    "same_as_previous": true
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "source_pcb_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "source_pcb_unchanged": true,
+  "cleanup_applied": false,
+  "scope": "Full-board stencil, including connector pads. Default C/R/U CPL assembly scope is a separate subset; J2 connector assembly requires separate qualification.",
+  "layers": {
+    "F.Paste": {
+      "filename": "PistormX500_Relocator-F_Paste.gbr",
+      "sha256": "00d03f153c74e7740570eca70133dbbec41c94228d69aa2c8d233782a3c678bb",
+      "expected_native_pad_openings": 62,
+      "flash_count": 62,
+      "other_object_count": 0,
+      "native_pad_reference_and_position_match": true,
+      "full_native_pad_flash_geometry_preserved": true,
+      "flash_geometry_sha256": "68f49b4815e700af6b8afa275dcf518da6170ada46d0c703b02802cedd155015",
+      "no_artwork_outside_board_bounds": true,
+      "metric": true,
+      "original_coordinates": true,
+      "paste_function_correct": true,
+      "passed": true
+    },
+    "B.Paste": {
+      "filename": "PistormX500_Relocator-B_Paste.gbr",
+      "sha256": "5abc516501e391eea2e006c53c0c51de8a078b35872604c0a65fddf4f46cd449",
+      "expected_native_pad_openings": 114,
+      "flash_count": 114,
+      "other_object_count": 0,
+      "native_pad_reference_and_position_match": true,
+      "full_native_pad_flash_geometry_preserved": true,
+      "flash_geometry_sha256": "fd9c4dd82dfbb0eeda8ac8e60fedb28986048d35682971bbabe743edac67912c",
+      "no_artwork_outside_board_bounds": true,
+      "metric": true,
+      "original_coordinates": true,
+      "paste_function_correct": true,
+      "passed": true
+    }
+  },
+  "removed_off_board_artwork": [],
+  "passed": true
+}

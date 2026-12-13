@@ -1,0 +1,3 @@
+Ten katalog zawiera poprzednie kompletne wydanie dla odtworzenia historii zmian.
+Aktualne pliki produkcyjne AMS1117 znajdują się w nadrzędnych katalogach KiCad i Gerber.
+Nie mieszaj Gerberów i BOM z różnych rewizji.

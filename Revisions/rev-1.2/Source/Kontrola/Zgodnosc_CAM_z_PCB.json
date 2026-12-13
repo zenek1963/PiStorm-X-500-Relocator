@@ -1,0 +1,5259 @@
+{
+  "audit_utc": "2026-11-24T15:00:09.569228+00:00",
+  "auditor": "Gerbonara independent parser compared with read-only pcbnew board geometry",
+  "gerbonara_version": "1.6.3",
+  "kicad_version": "9.0.2",
+  "board": "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/KiCad/PistormX500_Relocator.kicad_pcb",
+  "cam_directory": "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber",
+  "expected_board_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "mechanical_spec": "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Mechanika/A500_REV1_1_Mechanika_zamrozona.json",
+  "mechanical_spec_sha256": "97cbc0abf428370b9f0d8b82f632e65efee15610736d0747713dd44d941c0833",
+  "mounting_frame": {
+    "installed_u_right_mm": "native_y - 94.695",
+    "installed_v_down_mm": "243.205 - native_x",
+    "inverse_native_x": "243.205 - installed_v",
+    "inverse_native_y": "94.695 + installed_u"
+  },
+  "board_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "coordinate_mapping": {
+    "cam_x": "PCB_x",
+    "cam_y": "-PCB_y",
+    "gerber_precision_mm": 1e-06,
+    "drill_precision_mm": 0.001,
+    "drill_coordinate_tolerance_mm_per_axis": 0.000500001,
+    "pcb_auxiliary_origin_mm": [
+      0.0,
+      0.0
+    ]
+  },
+  "required_files": [
+    "PistormX500_Relocator-B_Cu.gbl",
+    "PistormX500_Relocator-B_Mask.gbs",
+    "PistormX500_Relocator-B_Silkscreen.gbo",
+    "PistormX500_Relocator-Edge_Cuts.gm1",
+    "PistormX500_Relocator-F_Cu.gtl",
+    "PistormX500_Relocator-F_Mask.gts",
+    "PistormX500_Relocator-F_Silkscreen.gto",
+    "PistormX500_Relocator-NPTH.drl",
+    "PistormX500_Relocator-PTH.drl"
+  ],
+  "missing_files": [],
+  "unexpected_files": [],
+  "files": {
+    "PistormX500_Relocator-F_Cu.gtl": {
+      "sha256": "47b39bfb89e801d3190529c2dc6dcb10198afb0a96a17af7e542bc6648fc3ab5",
+      "bytes": 304279,
+      "parsed_objects": 1346,
+      "object_types": {
+        "Flash": 272,
+        "Line": 1064,
+        "Region": 10
+      },
+      "expected_file_function": [
+        "Copper",
+        "L1",
+        "Top"
+      ],
+      "all_objects_metric": true,
+      "file_attributes": {
+        ".GenerationSoftware": [
+          "KiCad",
+          "Pcbnew",
+          "9.0.2+dfsg-1"
+        ],
+        ".CreationDate": [
+          "2026-11-24T16:00:08+01:00"
+        ],
+        ".ProjectId": [
+          "PistormX500_Relocator",
+          "50697374-6f72-46d5-9835-30305f52656c",
+          "1.2"
+        ],
+        ".SameCoordinates": [
+          "Original"
+        ],
+        ".FileFunction": [
+          "Copper",
+          "L1",
+          "Top"
+        ],
+        ".FilePolarity": [
+          "Positive"
+        ]
+      },
+      "function_matches": true,
+      "project_matches": true,
+      "original_coordinates_attribute": true,
+      "bounding_box_cam_mm": [
+        [
+          153.3355,
+          -159.3945
+        ],
+        [
+          242.9045,
+          -94.9955
+        ]
+      ],
+      "within_A500_board_outline_bounding_box": true
+    },
+    "PistormX500_Relocator-B_Cu.gbl": {
+      "sha256": "9f16553faec8c79d5c300137932e5d9683cbff8f1013a6980041431744143bd7",
+      "bytes": 320773,
+      "parsed_objects": 1682,
+      "object_types": {
+        "Flash": 326,
+        "Line": 1345,
+        "Region": 11
+      },
+      "expected_file_function": [
+        "Copper",
+        "L2",
+        "Bot"
+      ],
+      "all_objects_metric": true,
+      "file_attributes": {
+        ".GenerationSoftware": [
+          "KiCad",
+          "Pcbnew",
+          "9.0.2+dfsg-1"
+        ],
+        ".CreationDate": [
+          "2026-11-24T16:00:08+01:00"
+        ],
+        ".ProjectId": [
+          "PistormX500_Relocator",
+          "50697374-6f72-46d5-9835-30305f52656c",
+          "1.2"
+        ],
+        ".SameCoordinates": [
+          "Original"
+        ],
+        ".FileFunction": [
+          "Copper",
+          "L2",
+          "Bot"
+        ],
+        ".FilePolarity": [
+          "Positive"
+        ]
+      },
+      "function_matches": true,
+      "project_matches": true,
+      "original_coordinates_attribute": true,
+      "bounding_box_cam_mm": [
+        [
+          153.3355,
+          -159.3945
+        ],
+        [
+          242.9045,
+          -94.9955
+        ]
+      ],
+      "within_A500_board_outline_bounding_box": true
+    },
+    "PistormX500_Relocator-F_Mask.gts": {
+      "sha256": "ddedab6be7c23a9db974b43e962d90576a3b7e74b4e13a800ee7121f737f4a9e",
+      "bytes": 6441,
+      "parsed_objects": 175,
+      "object_types": {
+        "Flash": 175
+      },
+      "expected_file_function": [
+        "Soldermask",
+        "Top"
+      ],
+      "all_objects_metric": true,
+      "file_attributes": {
+        ".GenerationSoftware": [
+          "KiCad",
+          "Pcbnew",
+          "9.0.2+dfsg-1"
+        ],
+        ".CreationDate": [
+          "2026-11-24T16:00:08+01:00"
+        ],
+        ".ProjectId": [
+          "PistormX500_Relocator",
+          "50697374-6f72-46d5-9835-30305f52656c",
+          "1.2"
+        ],
+        ".SameCoordinates": [
+          "Original"
+        ],
+        ".FileFunction": [
+          "Soldermask",
+          "Top"
+        ],
+        ".FilePolarity": [
+          "Negative"
+        ]
+      },
+      "function_matches": true,
+      "project_matches": true,
+      "original_coordinates_attribute": true,
+      "bounding_box_cam_mm": [
+        [
+          154.14,
+          -157.57
+        ],
+        [
+          241.825,
+          -96.82
+        ]
+      ],
+      "within_A500_board_outline_bounding_box": true
+    },
+    "PistormX500_Relocator-B_Mask.gbs": {
+      "sha256": "3dcc6b4a748d3cb3b6f3f390f0a7c07f3530b87a04de09c2b330a4b3c329f0c8",
+      "bytes": 9318,
+      "parsed_objects": 229,
+      "object_types": {
+        "Flash": 229
+      },
+      "expected_file_function": [
+        "Soldermask",
+        "Bot"
+      ],
+      "all_objects_metric": true,
+      "file_attributes": {
+        ".GenerationSoftware": [
+          "KiCad",
+          "Pcbnew",
+          "9.0.2+dfsg-1"
+        ],
+        ".CreationDate": [
+          "2026-11-24T16:00:08+01:00"
+        ],
+        ".ProjectId": [
+          "PistormX500_Relocator",
+          "50697374-6f72-46d5-9835-30305f52656c",
+          "1.2"
+        ],
+        ".SameCoordinates": [
+          "Original"
+        ],
+        ".FileFunction": [
+          "Soldermask",
+          "Bot"
+        ],
+        ".FilePolarity": [
+          "Negative"
+        ]
+      },
+      "function_matches": true,
+      "project_matches": true,
+      "original_coordinates_attribute": true,
+      "bounding_box_cam_mm": [
+        [
+          154.14,
+          -157.57
+        ],
+        [
+          241.825,
+          -96.82
+        ]
+      ],
+      "within_A500_board_outline_bounding_box": true
+    },
+    "PistormX500_Relocator-F_Silkscreen.gto": {
+      "sha256": "6576ca984d682638d4ba1551aff136d9e7b3d993c1ff4850fddd6003b3b28b8f",
+      "bytes": 204667,
+      "parsed_objects": 3966,
+      "object_types": {
+        "Line": 3736,
+        "Arc": 1,
+        "Region": 54,
+        "Flash": 175
+      },
+      "expected_file_function": [
+        "Legend",
+        "Top"
+      ],
+      "all_objects_metric": true,
+      "file_attributes": {
+        ".GenerationSoftware": [
+          "KiCad",
+          "Pcbnew",
+          "9.0.2+dfsg-1"
+        ],
+        ".CreationDate": [
+          "2026-11-24T16:00:08+01:00"
+        ],
+        ".ProjectId": [
+          "PistormX500_Relocator",
+          "50697374-6f72-46d5-9835-30305f52656c",
+          "1.2"
+        ],
+        ".SameCoordinates": [
+          "Original"
+        ],
+        ".FileFunction": [
+          "Legend",
+          "Top"
+        ],
+        ".FilePolarity": [
+          "Positive"
+        ]
+      },
+      "function_matches": true,
+      "project_matches": true,
+      "original_coordinates_attribute": true,
+      "bounding_box_cam_mm": [
+        [
+          153.49,
+          -157.57
+        ],
+        [
+          242.701144,
+          -96.82
+        ]
+      ],
+      "within_A500_board_outline_bounding_box": true
+    },
+    "PistormX500_Relocator-B_Silkscreen.gbo": {
+      "sha256": "d9e924bd72ac172ebed93398260e07e19d0daf17d9c6b061e2ba4cf3dac2044b",
+      "bytes": 183978,
+      "parsed_objects": 3576,
+      "object_types": {
+        "Line": 3327,
+        "Region": 18,
+        "Arc": 2,
+        "Flash": 229
+      },
+      "expected_file_function": [
+        "Legend",
+        "Bot"
+      ],
+      "all_objects_metric": true,
+      "file_attributes": {
+        ".GenerationSoftware": [
+          "KiCad",
+          "Pcbnew",
+          "9.0.2+dfsg-1"
+        ],
+        ".CreationDate": [
+          "2026-11-24T16:00:08+01:00"
+        ],
+        ".ProjectId": [
+          "PistormX500_Relocator",
+          "50697374-6f72-46d5-9835-30305f52656c",
+          "1.2"
+        ],
+        ".SameCoordinates": [
+          "Original"
+        ],
+        ".FileFunction": [
+          "Legend",
+          "Bot"
+        ],
+        ".FilePolarity": [
+          "Positive"
+        ]
+      },
+      "function_matches": true,
+      "project_matches": true,
+      "original_coordinates_attribute": true,
+      "bounding_box_cam_mm": [
+        [
+          153.632142,
+          -157.57
+        ],
+        [
+          242.701144,
+          -96.82
+        ]
+      ],
+      "within_A500_board_outline_bounding_box": true
+    },
+    "PistormX500_Relocator-Edge_Cuts.gm1": {
+      "sha256": "56bcd75b374925e682ba4c127c7c4d554d655a0694c69ce46fa9019ac750eb95",
+      "bytes": 867,
+      "parsed_objects": 7,
+      "object_types": {
+        "Line": 7
+      },
+      "expected_file_function": [
+        "Profile",
+        "NP"
+      ],
+      "all_objects_metric": true,
+      "file_attributes": {
+        ".GenerationSoftware": [
+          "KiCad",
+          "Pcbnew",
+          "9.0.2+dfsg-1"
+        ],
+        ".CreationDate": [
+          "2026-11-24T16:00:08+01:00"
+        ],
+        ".ProjectId": [
+          "PistormX500_Relocator",
+          "50697374-6f72-46d5-9835-30305f52656c",
+          "1.2"
+        ],
+        ".SameCoordinates": [
+          "Original"
+        ],
+        ".FileFunction": [
+          "Profile",
+          "NP"
+        ]
+      },
+      "function_matches": true,
+      "project_matches": true,
+      "original_coordinates_attribute": true,
+      "bounding_box_cam_mm": [
+        [
+          153.01,
+          -159.72
+        ],
+        [
+          243.23000000000002,
+          -94.66999999999999
+        ]
+      ]
+    },
+    "PistormX500_Relocator-PTH.drl": {
+      "sha256": "76b5a870e132fcdfdaa112d1de9794c08825b091f6d6f1407a645f383460eba6",
+      "bytes": 3963,
+      "parsed_objects": 210,
+      "object_types": {
+        "Flash": 210
+      },
+      "expected_file_function": [
+        "Plated",
+        "1",
+        "2",
+        "PTH"
+      ],
+      "all_objects_metric": true,
+      "actual_file_function": [
+        "Plated",
+        "1",
+        "2",
+        "PTH"
+      ],
+      "function_matches": true,
+      "absolute_metric_header": true
+    },
+    "PistormX500_Relocator-NPTH.drl": {
+      "sha256": "c719381d2c1b28d77f7efe78df6ef5320016d5945f31995667ffc1ca527c3cc1",
+      "bytes": 382,
+      "parsed_objects": 2,
+      "object_types": {
+        "Flash": 2
+      },
+      "expected_file_function": [
+        "NonPlated",
+        "1",
+        "2",
+        "NPTH"
+      ],
+      "all_objects_metric": true,
+      "actual_file_function": [
+        "NonPlated",
+        "1",
+        "2",
+        "NPTH"
+      ],
+      "function_matches": true,
+      "absolute_metric_header": true
+    }
+  },
+  "parser_warnings": [
+    {
+      "file": "PistormX500_Relocator-PTH.drl",
+      "category": "SyntaxWarning",
+      "message": "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-PTH.drl:18 \"G90\": G90 header statement found after end of header"
+    },
+    {
+      "file": "PistormX500_Relocator-NPTH.drl",
+      "category": "SyntaxWarning",
+      "message": "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Gerber/PistormX500_Relocator-NPTH.drl:12 \"G90\": G90 header statement found after end of header"
+    }
+  ],
+  "checks": {
+    "frozen_board_hash_matches": true,
+    "exactly_nine_required_cam_files": true,
+    "two_copper_layers": true,
+    "original_absolute_origin": true,
+    "all_file_functions_match": true,
+    "all_parsed_objects_metric": true,
+    "all_gerber_project_ids_are_A500": true,
+    "all_gerber_original_coordinates": true,
+    "both_drills_absolute_metric": true,
+    "no_A600_identifiers": true,
+    "no_unrecognized_parser_warnings": true,
+    "only_straight_tracks_and_through_vias": true,
+    "F.Cu_all_track_segments_match": true,
+    "F.Cu_conductor_apertures_valid": true,
+    "F.Cu_all_via_pads_match": true,
+    "F.Cu_component_pad_positions_and_nets_match": true,
+    "B.Cu_all_track_segments_match": true,
+    "B.Cu_conductor_apertures_valid": true,
+    "B.Cu_all_via_pads_match": true,
+    "B.Cu_component_pad_positions_and_nets_match": true,
+    "PTH_all_positions_and_diameters_match": true,
+    "NPTH_all_positions_and_diameters_match": true,
+    "outline_only_straight_segments": true,
+    "outline_segments_widths_and_origin_match": true,
+    "outline_is_frozen_REV1_1_closed_L": true,
+    "all_artwork_within_outline_bounding_box": true,
+    "cam_inputs_unchanged_by_audit": true,
+    "mechanical_spec_unchanged_by_audit": true,
+    "board_input_unchanged_by_audit": true
+  },
+  "foreign_A600_identifier_files": [],
+  "parser_warning_note": "Gerbonara warns that KiCad places G90 after the Excellon header terminator; both drills declare absolute coordinates. Every parsed hole is independently matched to the board below.",
+  "tracks": {
+    "F.Cu": {
+      "passed": true,
+      "expected_count": 1064,
+      "actual_count": 1064,
+      "expected_canonical_sha256": "b87e9f21754019905f696f365613d47307b3c50dd43b491a169e3f99674133d9",
+      "actual_canonical_sha256": "b87e9f21754019905f696f365613d47307b3c50dd43b491a169e3f99674133d9",
+      "missing": [],
+      "extra": [],
+      "checks": "All endpoints, widths and X2 net names; endpoint order ignored; exact comparison at Gerber1 nm precision."
+    },
+    "B.Cu": {
+      "passed": true,
+      "expected_count": 1345,
+      "actual_count": 1345,
+      "expected_canonical_sha256": "15395806e0295ad6e80f8f20752f4c8265f25349dcfb4f86310448597f4c318b",
+      "actual_canonical_sha256": "15395806e0295ad6e80f8f20752f4c8265f25349dcfb4f86310448597f4c318b",
+      "missing": [],
+      "extra": [],
+      "checks": "All endpoints, widths and X2 net names; endpoint order ignored; exact comparison at Gerber1 nm precision."
+    }
+  },
+  "via_copper": {
+    "F.Cu": {
+      "passed": true,
+      "expected_count": 99,
+      "actual_count": 99,
+      "expected_canonical_sha256": "d2216604104cf8d7c03727b5ae74e3a78f7598043b88e737496ec9f2c625c7ef",
+      "actual_canonical_sha256": "d2216604104cf8d7c03727b5ae74e3a78f7598043b88e737496ec9f2c625c7ef",
+      "missing": [],
+      "extra": []
+    },
+    "B.Cu": {
+      "passed": true,
+      "expected_count": 99,
+      "actual_count": 99,
+      "expected_canonical_sha256": "d2216604104cf8d7c03727b5ae74e3a78f7598043b88e737496ec9f2c625c7ef",
+      "actual_canonical_sha256": "d2216604104cf8d7c03727b5ae74e3a78f7598043b88e737496ec9f2c625c7ef",
+      "missing": [],
+      "extra": []
+    }
+  },
+  "component_pad_positions": {
+    "F.Cu": {
+      "passed": true,
+      "expected_count": 173,
+      "actual_count": 173,
+      "expected_canonical_sha256": "554e4748463fe39a093a50c31e6aa90eed84c8fd20cf5ca536e3e0c83ae72a1e",
+      "actual_canonical_sha256": "554e4748463fe39a093a50c31e6aa90eed84c8fd20cf5ca536e3e0c83ae72a1e",
+      "missing": [],
+      "extra": []
+    },
+    "B.Cu": {
+      "passed": true,
+      "expected_count": 227,
+      "actual_count": 227,
+      "expected_canonical_sha256": "55e1685d3d3e95178207a8b3c0bfba949927ca5be05bbc672948be6372b02b64",
+      "actual_canonical_sha256": "55e1685d3d3e95178207a8b3c0bfba949927ca5be05bbc672948be6372b02b64",
+      "missing": [],
+      "extra": []
+    }
+  },
+  "drill": {
+    "PTH": {
+      "expected_count": 210,
+      "actual_count": 210,
+      "matched_count": 210,
+      "missing": [],
+      "extra": [],
+      "ambiguous": [],
+      "diameter_histogram_mm": {
+        "0.300": 32,
+        "0.400": 67,
+        "1.000": 47,
+        "1.400": 64
+      },
+      "max_coordinate_error_mm": 0.0005000000000165983,
+      "max_position_error_mm": 0.0007071067811798752,
+      "all_holes": [
+        {
+          "source": "via",
+          "uuid": "06fb9ae2-dc58-4262-a884-bc50b0f7ca6e",
+          "net": "GND",
+          "pcb_xy_mm": [
+            168.91,
+            127.0
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            168.91,
+            -127.0
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "1eb8b082-17e4-4d09-b0c6-0b13f05947ff",
+          "net": "GND",
+          "pcb_xy_mm": [
+            235.85,
+            123.45
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            235.85,
+            -123.45
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "2b47729b-6d65-4bde-b450-00a07a85db81",
+          "net": "GND",
+          "pcb_xy_mm": [
+            224.8,
+            104.15
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            224.8,
+            -104.15
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "40336e54-5c0f-466c-b9e7-42075e9b62db",
+          "net": "GND",
+          "pcb_xy_mm": [
+            232.0,
+            126.55
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            232.0,
+            -126.55
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "571517b3-d0b1-43c2-8912-e5b7fdd5efb9",
+          "net": "GND",
+          "pcb_xy_mm": [
+            229.225,
+            119.15
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            229.225,
+            -119.15
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "66703739-2181-4756-9c24-690628b1e0c9",
+          "net": "GND",
+          "pcb_xy_mm": [
+            232.41,
+            127.0
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            232.41,
+            -127.0
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "6cb8da36-6f70-4ee1-92d8-abc07889386d",
+          "net": "GND",
+          "pcb_xy_mm": [
+            193.04,
+            121.9835
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            193.04,
+            -121.983
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            -0.0005000000000023874
+          ],
+          "position_error_mm": 0.0005000000000023874
+        },
+        {
+          "source": "via",
+          "uuid": "87fe97a2-8b3a-4d0b-a2ca-4174210caa09",
+          "net": "GND",
+          "pcb_xy_mm": [
+            188.595,
+            116.459
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            188.595,
+            -116.459
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "a5b88b62-8bb4-44de-8828-1f1a49e10b7e",
+          "net": "GND",
+          "pcb_xy_mm": [
+            183.515,
+            106.458535
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            183.515,
+            -106.459
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0004650000000054888
+          ],
+          "position_error_mm": 0.0004650000000054888
+        },
+        {
+          "source": "via",
+          "uuid": "bc511c77-fcb7-4aa4-9f4a-bd45f6957c3d",
+          "net": "GND",
+          "pcb_xy_mm": [
+            186.69,
+            120.65
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            186.69,
+            -120.65
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "c75c988f-ec9b-4121-a68e-1b8b7df5071d",
+          "net": "GND",
+          "pcb_xy_mm": [
+            231.375,
+            121.3
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            231.375,
+            -121.3
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "cacc2701-9036-4863-87da-e803cb5ad8b1",
+          "net": "GND",
+          "pcb_xy_mm": [
+            170.18,
+            116.84
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            170.18,
+            -116.84
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "dc16ead1-3ce2-4262-9f46-8988399c94bd",
+          "net": "GND",
+          "pcb_xy_mm": [
+            207.645,
+            104.14
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            207.645,
+            -104.14
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "e775126c-2171-4319-b9b2-4de4bfc0fb29",
+          "net": "GND",
+          "pcb_xy_mm": [
+            237.175,
+            127.225
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            237.175,
+            -127.225
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "ed843620-4016-49ba-83b4-20587154ba50",
+          "net": "GND",
+          "pcb_xy_mm": [
+            158.445,
+            108.28
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            158.445,
+            -108.28
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "f154cb6d-64ed-472d-9a7c-6a2b9a08ae44",
+          "net": "GND",
+          "pcb_xy_mm": [
+            166.37,
+            120.65
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            166.37,
+            -120.65
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "fa812e12-dbfa-44ca-8c4b-8d36c41a9171",
+          "net": "GND",
+          "pcb_xy_mm": [
+            222.25,
+            120.65
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            222.25,
+            -120.65
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "36b010ec-813e-4e48-b5f0-19dc4588ad4b",
+          "net": "+5V",
+          "pcb_xy_mm": [
+            224.79,
+            122.555
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            224.79,
+            -122.555
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "5329b007-ffd3-4671-a6a1-a172facbf6cc",
+          "net": "+5V",
+          "pcb_xy_mm": [
+            204.47,
+            122.809
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            204.47,
+            -122.809
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "b8b3b347-4e85-45de-aa15-10fc5927e26f",
+          "net": "+5V",
+          "pcb_xy_mm": [
+            158.75,
+            113.5905
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            158.75,
+            -113.59
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            -0.0005000000000023874
+          ],
+          "position_error_mm": 0.0005000000000023874
+        },
+        {
+          "source": "via",
+          "uuid": "ba2cc5fc-06cc-423d-8717-94f88acf8638",
+          "net": "+5V",
+          "pcb_xy_mm": [
+            224.155,
+            111.125
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            224.155,
+            -111.125
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "f5f0f9ba-0c69-419c-9f2c-5d6c68cd8473",
+          "net": "+5V",
+          "pcb_xy_mm": [
+            158.75,
+            120.65
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            158.75,
+            -120.65
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "f82eb6b3-7ec4-48b9-8273-d49d58c704c3",
+          "net": "+5V",
+          "pcb_xy_mm": [
+            231.14,
+            104.14
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            231.14,
+            -104.14
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "01defe3a-98c7-44c5-9224-3d0f5881c3a5",
+          "net": "+3.3V",
+          "pcb_xy_mm": [
+            189.83424,
+            106.64924
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            189.834,
+            -106.649
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.00023999999999091415,
+            -0.000240000000005125
+          ],
+          "position_error_mm": 0.0003394112549667421
+        },
+        {
+          "source": "via",
+          "uuid": "1c5a2a2e-7e26-4b40-93aa-96d5195fdef1",
+          "net": "+3.3V",
+          "pcb_xy_mm": [
+            205.762903,
+            114.977597
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            205.763,
+            -114.978
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            9.700000001089393e-05,
+            0.0004029999999914935
+          ],
+          "position_error_mm": 0.0004145093485016438
+        },
+        {
+          "source": "via",
+          "uuid": "3719c34c-822f-4b9f-a2c1-9203650ba8bc",
+          "net": "+3.3V",
+          "pcb_xy_mm": [
+            204.833602,
+            107.03
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            204.834,
+            -107.03
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.00039799999998990643,
+            0.0
+          ],
+          "position_error_mm": 0.00039799999998990643
+        },
+        {
+          "source": "via",
+          "uuid": "43c9e5f6-2558-43c9-97a2-40ce0940320d",
+          "net": "+3.3V",
+          "pcb_xy_mm": [
+            190.5,
+            114.921
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            190.5,
+            -114.921
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "52bd2e68-8d82-48cb-9b54-16c781a10bde",
+          "net": "+3.3V",
+          "pcb_xy_mm": [
+            215.5145,
+            115.0005
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            215.514,
+            -115.0
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.0004999999999881766,
+            -0.0005000000000023874
+          ],
+          "position_error_mm": 0.0007071067811798752
+        },
+        {
+          "source": "via",
+          "uuid": "6d5b7f6c-5b2d-41da-8f6f-c2f25adf8be0",
+          "net": "+3.3V",
+          "pcb_xy_mm": [
+            212.835102,
+            115.0315
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            212.835,
+            -115.031
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.00010199999999827014,
+            -0.0004999999999881766
+          ],
+          "position_error_mm": 0.0005102979521689497
+        },
+        {
+          "source": "via",
+          "uuid": "783544af-913a-40e5-9415-184f3889a73d",
+          "net": "+3.3V",
+          "pcb_xy_mm": [
+            201.295,
+            120.65
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            201.295,
+            -120.65
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "ba226264-e434-41a2-89e4-a870064e0f21",
+          "net": "+3.3V",
+          "pcb_xy_mm": [
+            197.866,
+            115.0315
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            197.866,
+            -115.031
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            -0.0004999999999881766
+          ],
+          "position_error_mm": 0.0004999999999881766
+        },
+        {
+          "source": "via",
+          "uuid": "7bde9462-fa65-43e5-aac3-aec2fd9bb179",
+          "net": "/D5",
+          "pcb_xy_mm": [
+            166.253052,
+            109.674552
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            166.253,
+            -109.675
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -5.200000001082117e-05,
+            0.00044799999999156626
+          ],
+          "position_error_mm": 0.0004510077604582528
+        },
+        {
+          "source": "via",
+          "uuid": "a46a22f3-9f18-43cc-8142-60d1a3252266",
+          "net": "/A4",
+          "pcb_xy_mm": [
+            193.31,
+            117.858
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            193.31,
+            -117.858
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "1b6d3ef5-7d1c-4cd2-888d-1cfe0e4213ae",
+          "net": "/D6",
+          "pcb_xy_mm": [
+            165.57625,
+            108.10875
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            165.576,
+            -108.109
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.0002499999999940883,
+            0.0002499999999940883
+          ],
+          "position_error_mm": 0.0003535533905849133
+        },
+        {
+          "source": "via",
+          "uuid": "4f5604c4-58bd-4717-80be-2bcba1312a85",
+          "net": "/A3",
+          "pcb_xy_mm": [
+            192.7225,
+            118.4275
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            192.722,
+            -118.427
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.0004999999999881766,
+            -0.0004999999999881766
+          ],
+          "position_error_mm": 0.0007071067811698266
+        },
+        {
+          "source": "via",
+          "uuid": "c8c5d6cd-df86-4245-a59c-5454a2723bc8",
+          "net": "/D7",
+          "pcb_xy_mm": [
+            164.465,
+            106.045
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            164.465,
+            -106.045
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "963a10cf-5fa3-424c-850e-62395f9e42b4",
+          "net": "/A2",
+          "pcb_xy_mm": [
+            204.9145,
+            119.001
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            204.915,
+            -119.001
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0004999999999881766,
+            0.0
+          ],
+          "position_error_mm": 0.0004999999999881766
+        },
+        {
+          "source": "via",
+          "uuid": "625ab4fa-0595-4bde-84bb-dd083053b1c9",
+          "net": "/A1",
+          "pcb_xy_mm": [
+            161.925,
+            119.5705
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            161.925,
+            -119.57
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            -0.0005000000000023874
+          ],
+          "position_error_mm": 0.0005000000000023874
+        },
+        {
+          "source": "via",
+          "uuid": "7c26c8c8-ab15-4bcf-9358-bce5386c2318",
+          "net": "/A1",
+          "pcb_xy_mm": [
+            161.903299,
+            107.336695
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            161.903,
+            -107.337
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.0002990000000124837,
+            0.0003049999999973352
+          ],
+          "position_error_mm": 0.0004271135680423179
+        },
+        {
+          "source": "via",
+          "uuid": "d065f4e2-34b6-4fe4-b8d6-f088ce5d8b9b",
+          "net": "/A1",
+          "pcb_xy_mm": [
+            203.835,
+            119.5705
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            203.835,
+            -119.57
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            -0.0005000000000023874
+          ],
+          "position_error_mm": 0.0005000000000023874
+        },
+        {
+          "source": "via",
+          "uuid": "da6ed74b-c637-4ef3-b9aa-f893835bbc14",
+          "net": "/A21",
+          "pcb_xy_mm": [
+            190.5,
+            111.529499
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            190.5,
+            -111.529
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            -0.0004990000000049122
+          ],
+          "position_error_mm": 0.0004990000000049122
+        },
+        {
+          "source": "via",
+          "uuid": "94f91a36-3df6-4808-a8ea-34e0196f6f42",
+          "net": "/A20",
+          "pcb_xy_mm": [
+            195.326,
+            104.14
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            195.326,
+            -104.14
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "9e2a1d73-be91-4184-a46c-e8c6e1b6410d",
+          "net": "/A19",
+          "pcb_xy_mm": [
+            197.8025,
+            104.14
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            197.802,
+            -104.14
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.0005000000000165983,
+            0.0
+          ],
+          "position_error_mm": 0.0005000000000165983
+        },
+        {
+          "source": "via",
+          "uuid": "44b1ed71-7302-42d3-a11f-b424d66eb908",
+          "net": "/CLK7",
+          "pcb_xy_mm": [
+            222.25,
+            126.0705
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            222.25,
+            -126.07
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            -0.0005000000000023874
+          ],
+          "position_error_mm": 0.0005000000000023874
+        },
+        {
+          "source": "via",
+          "uuid": "56d0114b-63d0-49eb-a38d-0238a0eff93f",
+          "net": "/A18",
+          "pcb_xy_mm": [
+            200.31,
+            104.14
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            200.31,
+            -104.14
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "c055531a-920a-42f5-84c2-02e86b7f1ef0",
+          "net": "/A17",
+          "pcb_xy_mm": [
+            191.3255,
+            107.82779
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            191.326,
+            -107.828
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0004999999999881766,
+            0.00021000000000981345
+          ],
+          "position_error_mm": 0.0005423098745111491
+        },
+        {
+          "source": "via",
+          "uuid": "fe524539-ea8a-428a-8947-6b127fd0f1fa",
+          "net": "/A16",
+          "pcb_xy_mm": [
+            191.895297,
+            108.39729
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            191.895,
+            -108.397
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.00029699999998911153,
+            -0.000289999999992574
+          ],
+          "position_error_mm": 0.00041510119246904745
+        },
+        {
+          "source": "via",
+          "uuid": "fa09966c-440a-4ea0-a38e-948035cd6371",
+          "net": "/A15",
+          "pcb_xy_mm": [
+            192.522127,
+            108.966
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            192.522,
+            -108.966
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.00012700000002041634,
+            0.0
+          ],
+          "position_error_mm": 0.00012700000002041634
+        },
+        {
+          "source": "via",
+          "uuid": "c60d0eaa-0420-4278-94a2-ffd4d4262475",
+          "net": "/A14",
+          "pcb_xy_mm": [
+            193.045551,
+            109.543626
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            193.046,
+            -109.544
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.00044900000000325235,
+            0.0003739999999936572
+          ],
+          "position_error_mm": 0.0005843603340390038
+        },
+        {
+          "source": "via",
+          "uuid": "fb2933e6-6f42-4fdb-9f2c-ba8ab1b3f246",
+          "net": "/A13",
+          "pcb_xy_mm": [
+            193.6115,
+            110.109
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            193.611,
+            -110.109
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.0005000000000165983,
+            0.0
+          ],
+          "position_error_mm": 0.0005000000000165983
+        },
+        {
+          "source": "via",
+          "uuid": "77e2c422-16ee-49ab-85cf-95c0f21e8ef1",
+          "net": "/RW",
+          "pcb_xy_mm": [
+            178.435,
+            117.983
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            178.435,
+            -117.983
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "a3f27ef4-c58f-451a-8115-8674aef0d10f",
+          "net": "/A12",
+          "pcb_xy_mm": [
+            194.183,
+            110.6805
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            194.183,
+            -110.68
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            -0.0004999999999881766
+          ],
+          "position_error_mm": 0.0004999999999881766
+        },
+        {
+          "source": "via",
+          "uuid": "ff101df5-6913-46f2-9da5-a0c7aa88280a",
+          "net": "/_LDS",
+          "pcb_xy_mm": [
+            177.8,
+            117.221
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            177.8,
+            -117.221
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "bd31d51c-d7c4-4936-9a9c-344ca9c1b1ef",
+          "net": "/A11",
+          "pcb_xy_mm": [
+            194.7545,
+            111.252
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            194.754,
+            -111.252
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.0005000000000165983,
+            0.0
+          ],
+          "position_error_mm": 0.0005000000000165983
+        },
+        {
+          "source": "via",
+          "uuid": "f4e20a20-d682-4020-9ad1-239d7cf420c8",
+          "net": "/_UDS",
+          "pcb_xy_mm": [
+            177.165,
+            116.713
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            177.165,
+            -116.713
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "eb948987-7972-42f4-982b-36d3361ada1d",
+          "net": "/A10",
+          "pcb_xy_mm": [
+            195.326,
+            111.8235
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            195.326,
+            -111.823
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            -0.0005000000000023874
+          ],
+          "position_error_mm": 0.0005000000000023874
+        },
+        {
+          "source": "via",
+          "uuid": "0ff9e836-d71f-4c45-8dfd-0be61d1bb617",
+          "net": "/A9",
+          "pcb_xy_mm": [
+            195.8975,
+            112.395
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            195.897,
+            -112.395
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.0005000000000165983,
+            0.0
+          ],
+          "position_error_mm": 0.0005000000000165983
+        },
+        {
+          "source": "via",
+          "uuid": "a0a98cb5-0687-4198-95ed-cb656764da5c",
+          "net": "/D0",
+          "pcb_xy_mm": [
+            170.14025,
+            114.70475
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            170.14,
+            -114.705
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.00025000000002251,
+            0.0002499999999940883
+          ],
+          "position_error_mm": 0.0003535533906050105
+        },
+        {
+          "source": "via",
+          "uuid": "2c280d55-e3ee-4a13-b3be-1df47d51e025",
+          "net": "/A8",
+          "pcb_xy_mm": [
+            196.469,
+            112.9665
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            196.469,
+            -112.966
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            -0.0005000000000023874
+          ],
+          "position_error_mm": 0.0005000000000023874
+        },
+        {
+          "source": "via",
+          "uuid": "d37646e8-364b-4094-942e-6a2f4e0d10e4",
+          "net": "/D1",
+          "pcb_xy_mm": [
+            168.75825,
+            114.02125
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            168.758,
+            -114.021
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.0002499999999940883,
+            -0.0002499999999940883
+          ],
+          "position_error_mm": 0.0003535533905849133
+        },
+        {
+          "source": "via",
+          "uuid": "45bac8b7-1033-4989-9525-84ffbbe1f29e",
+          "net": "/A7",
+          "pcb_xy_mm": [
+            198.567616,
+            113.2125
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            198.568,
+            -113.212
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.00038400000002525303,
+            -0.0005000000000023874
+          ],
+          "position_error_mm": 0.0006304411154277469
+        },
+        {
+          "source": "via",
+          "uuid": "35aec766-2f35-4f25-bf29-f9cc322a4860",
+          "net": "/D2",
+          "pcb_xy_mm": [
+            168.31775,
+            112.69175
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            168.318,
+            -112.692
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.00025000000002251,
+            0.0002499999999940883
+          ],
+          "position_error_mm": 0.0003535533906050105
+        },
+        {
+          "source": "via",
+          "uuid": "8e224ca7-23b3-44c1-bb55-d8b8047283c1",
+          "net": "/A6",
+          "pcb_xy_mm": [
+            199.180117,
+            113.782
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            199.18,
+            -113.782
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.00011699999998882049,
+            0.0
+          ],
+          "position_error_mm": 0.00011699999998882049
+        },
+        {
+          "source": "via",
+          "uuid": "8a4346da-22e0-45e0-99e5-620ee861081e",
+          "net": "/D3",
+          "pcb_xy_mm": [
+            167.046802,
+            112.182802
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            167.047,
+            -112.183
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.00019799999998326712,
+            0.00019800000001168883
+          ],
+          "position_error_mm": 0.00028001428534630613
+        },
+        {
+          "source": "via",
+          "uuid": "08e5bff3-1c99-4fb2-ab42-8cef669d2e99",
+          "net": "/A5",
+          "pcb_xy_mm": [
+            199.82,
+            114.3515
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            199.82,
+            -114.352
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0005000000000023874
+          ],
+          "position_error_mm": 0.0005000000000023874
+        },
+        {
+          "source": "via",
+          "uuid": "f978e34c-2269-4d6c-9101-976a1b6a5ca2",
+          "net": "/D4",
+          "pcb_xy_mm": [
+            166.048604,
+            111.53
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            166.049,
+            -111.53
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.00039599999999495594,
+            0.0
+          ],
+          "position_error_mm": 0.00039599999999495594
+        },
+        {
+          "source": "via",
+          "uuid": "80f79267-35c6-4971-8e72-e8dab6518a25",
+          "net": "/SD13",
+          "pcb_xy_mm": [
+            200.2,
+            141.65
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            200.2,
+            -141.65
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "a739b705-3fe9-4dcd-8bb6-9ba876b8cb62",
+          "net": "/SD13",
+          "pcb_xy_mm": [
+            231.05,
+            144.85
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            231.05,
+            -144.85
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "1dfee492-253c-4b3c-b97c-70dfd0d25b48",
+          "net": "/SD12",
+          "pcb_xy_mm": [
+            234.9,
+            145.25
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            234.9,
+            -145.25
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "5569f42b-64bd-4ce9-bbc3-00c7d717c46d",
+          "net": "/SD12",
+          "pcb_xy_mm": [
+            202.8,
+            142.2
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            202.8,
+            -142.2
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "0110644b-7400-4f40-b6cb-053ece430298",
+          "net": "/TCK",
+          "pcb_xy_mm": [
+            198.5645,
+            117.117
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            198.564,
+            -117.117
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -0.0005000000000165983,
+            0.0
+          ],
+          "position_error_mm": 0.0005000000000165983
+        },
+        {
+          "source": "via",
+          "uuid": "3afd5618-7e07-4a11-951b-2884cc957346",
+          "net": "/TCK",
+          "pcb_xy_mm": [
+            236.2,
+            116.35
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            236.2,
+            -116.35
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "df9ef564-f3ab-45b5-acb5-a008d39edf55",
+          "net": "/TCK",
+          "pcb_xy_mm": [
+            229.45,
+            123.05
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            229.45,
+            -123.05
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "e3784c2f-befa-449d-9fcd-7955803d004c",
+          "net": "/TCK",
+          "pcb_xy_mm": [
+            229.491,
+            126.01575
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            229.491,
+            -126.016
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.00025000000000829914
+          ],
+          "position_error_mm": 0.00025000000000829914
+        },
+        {
+          "source": "via",
+          "uuid": "8762f976-0198-491a-8364-47f1cdfa8eb7",
+          "net": "/SD8",
+          "pcb_xy_mm": [
+            204.0,
+            142.8
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            204.0,
+            -142.8
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "0e5551cd-e27b-453b-b58b-e226e3087832",
+          "net": "/SD11",
+          "pcb_xy_mm": [
+            206.45,
+            143.35
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            206.45,
+            -143.35
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "1ea11500-37bf-4804-b138-9d6eda46fa5e",
+          "net": "/SD4",
+          "pcb_xy_mm": [
+            236.5,
+            141.75
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            236.5,
+            -141.75
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "81b6b8ad-e8a2-4a00-8754-bf048ffacd24",
+          "net": "/PI_IPL_0",
+          "pcb_xy_mm": [
+            205.1,
+            136.1
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            205.1,
+            -136.1
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "ca1e17fd-1b16-4b32-97fe-1e03de3c2ad5",
+          "net": "/PI_WR",
+          "pcb_xy_mm": [
+            205.1,
+            133.55
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            205.1,
+            -133.55
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "e507cf9e-098a-41c9-8c1f-7d65cbb6f512",
+          "net": "/SD0",
+          "pcb_xy_mm": [
+            229.25,
+            131.6
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            229.25,
+            -131.6
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "580236a9-bc4e-4987-8af3-2f9743760d60",
+          "net": "/TDO",
+          "pcb_xy_mm": [
+            187.96,
+            117.2845
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            187.96,
+            -117.284
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            -0.0004999999999881766
+          ],
+          "position_error_mm": 0.0004999999999881766
+        },
+        {
+          "source": "via",
+          "uuid": "757f9414-246d-4415-b034-f4ed03723984",
+          "net": "/SD1",
+          "pcb_xy_mm": [
+            237.15,
+            132.25
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            237.15,
+            -132.25
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "77347bd6-e47f-4d71-a6c2-e1ed036b36a5",
+          "net": "/SD2",
+          "pcb_xy_mm": [
+            208.45,
+            127.2
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            208.45,
+            -127.2
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "19fb6677-f110-4766-8f94-1036557cd525",
+          "net": "/TMS",
+          "pcb_xy_mm": [
+            199.329035,
+            116.757
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            199.329,
+            -116.757
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            -3.499999999689862e-05,
+            0.0
+          ],
+          "position_error_mm": 3.499999999689862e-05
+        },
+        {
+          "source": "via",
+          "uuid": "91e09b3f-5695-48c3-995a-034da641dc4c",
+          "net": "/TMS",
+          "pcb_xy_mm": [
+            232.8,
+            129.05
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            232.8,
+            -129.05
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "aea002ef-321e-47e0-acd0-a0aea22b3a65",
+          "net": "/SD15",
+          "pcb_xy_mm": [
+            211.5,
+            126.9
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            211.5,
+            -126.9
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "3f4c0621-d8df-4542-b1a6-ecd3452aba0d",
+          "net": "/TDI",
+          "pcb_xy_mm": [
+            200.017597,
+            116.391614
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            200.018,
+            -116.392
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.00040300000000570435,
+            0.0003859999999917818
+          ],
+          "position_error_mm": 0.0005580367371403547
+        },
+        {
+          "source": "via",
+          "uuid": "af85e9f6-ae0a-4ccc-b5f7-a606af6c2560",
+          "net": "/TDI",
+          "pcb_xy_mm": [
+            233.65,
+            129.05
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            233.65,
+            -129.05
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "e2240873-de93-4bf8-9617-652c05400f80",
+          "net": "/SD10",
+          "pcb_xy_mm": [
+            215.0,
+            126.9
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            215.0,
+            -126.9
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "533d324d-2d42-43f5-8168-3a4fe1510f19",
+          "net": "/SD9",
+          "pcb_xy_mm": [
+            235.3,
+            130.2
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            235.3,
+            -130.2
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "0131a000-8ecc-409e-a0dd-ac36579b4a26",
+          "net": "/SD7",
+          "pcb_xy_mm": [
+            236.5,
+            127.875
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            236.5,
+            -127.875
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "2e3b8477-50aa-4b32-b127-4cbba9f897c6",
+          "net": "/SD7",
+          "pcb_xy_mm": [
+            234.05,
+            130.6
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            234.05,
+            -130.6
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "6e5d8087-6954-4dfc-971d-7a891e59e349",
+          "net": "/SD7",
+          "pcb_xy_mm": [
+            236.775,
+            114.875
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            236.775,
+            -114.875
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "4718de61-2397-4ecd-a3a0-b398cec7a439",
+          "net": "/SD6",
+          "pcb_xy_mm": [
+            234.5,
+            129.05
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            234.5,
+            -129.05
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "c93c8edc-0ace-4d2d-bb3f-e5c4401292a9",
+          "net": "/SD6",
+          "pcb_xy_mm": [
+            237.15,
+            126.4
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            237.15,
+            -126.4
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "193f7149-12d8-4331-9239-330b32fa4cb9",
+          "net": "/PI_A1",
+          "pcb_xy_mm": [
+            226.15,
+            121.15
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            226.15,
+            -121.15
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "2e691cc8-00d0-4e75-bd73-72668853519c",
+          "net": "/PI_A1",
+          "pcb_xy_mm": [
+            220.4,
+            126.9
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            220.4,
+            -126.9
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "30c79fb1-4463-43ca-8d74-29acb7e0da20",
+          "net": "/PI_A1",
+          "pcb_xy_mm": [
+            230.65,
+            112.1
+          ],
+          "diameter_mm": 0.3,
+          "cam_xy_mm": [
+            230.65,
+            -112.1
+          ],
+          "cam_diameter_mm": 0.3,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "via",
+          "uuid": "a827c1d5-9db4-42e1-9102-f09845fc35fd",
+          "net": "/RAMCE",
+          "pcb_xy_mm": [
+            181.487844,
+            113.407844
+          ],
+          "diameter_mm": 0.4,
+          "cam_xy_mm": [
+            181.488,
+            -113.408
+          ],
+          "cam_diameter_mm": 0.4,
+          "pcb_axis_error_mm": [
+            0.0001560000000040418,
+            0.0001560000000040418
+          ],
+          "position_error_mm": 0.0002206173157359188
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "1",
+          "uuid": "12205ab0-f2a8-47b1-80e1-9c53c82857fd",
+          "net": "unconnected-(J2-3V3-Pad1)",
+          "pcb_xy_mm": [
+            240.975,
+            103.065
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -103.065
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "2",
+          "uuid": "da239020-a846-4091-9941-a432b5614024",
+          "net": "+5V",
+          "pcb_xy_mm": [
+            238.435,
+            103.065
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -103.065
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "3",
+          "uuid": "49510a68-82eb-424b-8265-94e38429b599",
+          "net": "/PI_A0",
+          "pcb_xy_mm": [
+            240.975,
+            105.605
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -105.605
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "4",
+          "uuid": "9b6cbe42-1778-46fd-ac46-4efa0f255523",
+          "net": "+5V",
+          "pcb_xy_mm": [
+            238.435,
+            105.605
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -105.605
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "5",
+          "uuid": "093602e7-a572-4628-9617-23e937a49d79",
+          "net": "/PI_A1",
+          "pcb_xy_mm": [
+            240.975,
+            108.145
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -108.145
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "6",
+          "uuid": "76413332-62ec-4f5d-9a01-e754f6b0d9ee",
+          "net": "GND",
+          "pcb_xy_mm": [
+            238.435,
+            108.145
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -108.145
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "7",
+          "uuid": "dcff1b40-0743-4d5e-afee-ea15fdb5590b",
+          "net": "/PI_CLK",
+          "pcb_xy_mm": [
+            240.975,
+            110.685
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -110.685
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "8",
+          "uuid": "81e1ba8f-8e8b-4501-8e48-58247ee5ca4b",
+          "net": "/SD6",
+          "pcb_xy_mm": [
+            238.435,
+            110.685
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -110.685
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "9",
+          "uuid": "aac0d820-417d-4fdd-b1de-a7750a4faff0",
+          "net": "GND",
+          "pcb_xy_mm": [
+            240.975,
+            113.225
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -113.225
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "10",
+          "uuid": "7ecb138f-da8a-4fdc-8978-35f289d8145e",
+          "net": "/SD7",
+          "pcb_xy_mm": [
+            238.435,
+            113.225
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -113.225
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "11",
+          "uuid": "be72f741-fbef-4727-89e6-a3ee1486f313",
+          "net": "/SD9",
+          "pcb_xy_mm": [
+            240.975,
+            115.765
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -115.765
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "12",
+          "uuid": "5a6c4fce-cd2e-4824-a17c-b69146188d8b",
+          "net": "/SD10",
+          "pcb_xy_mm": [
+            238.435,
+            115.765
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -115.765
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "13",
+          "uuid": "5b814735-5977-4e08-8b2f-4dce191a7db9",
+          "net": "/TDI",
+          "pcb_xy_mm": [
+            240.975,
+            118.305
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -118.305
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "14",
+          "uuid": "2282473e-e28e-40f2-b360-ec412955293c",
+          "net": "GND",
+          "pcb_xy_mm": [
+            238.435,
+            118.305
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -118.305
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "15",
+          "uuid": "777f1332-8131-436a-a8ed-d837a487e021",
+          "net": "/SD14",
+          "pcb_xy_mm": [
+            240.975,
+            120.845
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -120.845
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "16",
+          "uuid": "14298217-68ea-47b5-8d1b-3c9fbc2b53e8",
+          "net": "/SD15",
+          "pcb_xy_mm": [
+            238.435,
+            120.845
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -120.845
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "17",
+          "uuid": "f6771cf5-08b5-4e9e-bf5f-06a6f10191b2",
+          "net": "unconnected-(J2-3V3-Pad17)",
+          "pcb_xy_mm": [
+            240.975,
+            123.385
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -123.385
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "18",
+          "uuid": "68b4b552-2fd6-4957-a51c-a78fa057e3f6",
+          "net": "/TMS",
+          "pcb_xy_mm": [
+            238.435,
+            123.385
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -123.385
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "19",
+          "uuid": "f1cf6e5e-aaad-4d3c-8a52-56e73dda8860",
+          "net": "/SD2",
+          "pcb_xy_mm": [
+            240.975,
+            125.925
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -125.925
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "20",
+          "uuid": "c88fb9f3-ea2a-44fb-b2d5-b778e848847e",
+          "net": "GND",
+          "pcb_xy_mm": [
+            238.435,
+            125.925
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -125.925
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "21",
+          "uuid": "1ec132c8-d9cc-4013-805d-f1a332d3d68f",
+          "net": "/SD1",
+          "pcb_xy_mm": [
+            240.975,
+            128.465
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -128.465
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "22",
+          "uuid": "dbdfe0ca-505e-46dc-b286-3762dd1aa211",
+          "net": "/TDO",
+          "pcb_xy_mm": [
+            238.435,
+            128.465
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -128.465
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "23",
+          "uuid": "da191a10-5354-4ba6-beec-a3ca999d4d34",
+          "net": "/SD3",
+          "pcb_xy_mm": [
+            240.975,
+            131.005
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -131.005
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "24",
+          "uuid": "34d2a62a-6b18-4677-95d6-7f3b1210a6c8",
+          "net": "/SD0",
+          "pcb_xy_mm": [
+            238.435,
+            131.005
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -131.005
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "25",
+          "uuid": "c45144de-c20f-453b-8ec6-a1d982567ac4",
+          "net": "GND",
+          "pcb_xy_mm": [
+            240.975,
+            133.545
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -133.545
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "26",
+          "uuid": "53ed7669-0abf-40e2-9bf8-634911bf9cfe",
+          "net": "/PI_WR",
+          "pcb_xy_mm": [
+            238.435,
+            133.545
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -133.545
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "27",
+          "uuid": "a8f33555-270f-4aaa-9054-198253439e30",
+          "net": "/PI_TXN_IN_PROCESS",
+          "pcb_xy_mm": [
+            240.975,
+            136.085
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -136.085
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "28",
+          "uuid": "8da4016a-2196-445e-b663-f47a5ed287ab",
+          "net": "/PI_IPL_0",
+          "pcb_xy_mm": [
+            238.435,
+            136.085
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -136.085
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "29",
+          "uuid": "6381ede2-70f0-4c3e-a2f5-d07b32538859",
+          "net": "/PI_RESET",
+          "pcb_xy_mm": [
+            240.975,
+            138.625
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -138.625
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "30",
+          "uuid": "aa0fe11c-531a-4f19-8884-3c3606318f23",
+          "net": "GND",
+          "pcb_xy_mm": [
+            238.435,
+            138.625
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -138.625
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "31",
+          "uuid": "d20dc6ac-d774-43c1-a577-bc8eb28285b6",
+          "net": "/PI_RD",
+          "pcb_xy_mm": [
+            240.975,
+            141.165
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -141.165
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "32",
+          "uuid": "128f2c6c-5738-498b-b93e-59da83d12bb5",
+          "net": "/SD4",
+          "pcb_xy_mm": [
+            238.435,
+            141.165
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -141.165
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "33",
+          "uuid": "4a5e19c9-4921-464c-a2aa-4cd8b27b0bec",
+          "net": "/SD5",
+          "pcb_xy_mm": [
+            240.975,
+            143.705
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -143.705
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "34",
+          "uuid": "4eb3dd54-46ed-4672-84e4-12a7d23891fa",
+          "net": "GND",
+          "pcb_xy_mm": [
+            238.435,
+            143.705
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -143.705
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "35",
+          "uuid": "30dae315-b2f0-4d6c-ba10-89accb419f86",
+          "net": "/SD11",
+          "pcb_xy_mm": [
+            240.975,
+            146.245
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -146.245
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "36",
+          "uuid": "4afff482-69e8-4b7c-a26a-51f71ee97469",
+          "net": "/SD8",
+          "pcb_xy_mm": [
+            238.435,
+            146.245
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -146.245
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "37",
+          "uuid": "e8128423-196c-420a-89e3-90cae28230b2",
+          "net": "/TCK",
+          "pcb_xy_mm": [
+            240.975,
+            148.785
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -148.785
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "38",
+          "uuid": "c6673b6d-7a73-4818-bf4f-031acdbac50d",
+          "net": "/SD12",
+          "pcb_xy_mm": [
+            238.435,
+            148.785
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -148.785
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "39",
+          "uuid": "cf5a0ead-f66d-489a-8473-f7fef0934f7d",
+          "net": "GND",
+          "pcb_xy_mm": [
+            240.975,
+            151.325
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            240.975,
+            -151.325
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J2",
+          "pad": "40",
+          "uuid": "d69a7dc6-bdba-44ac-896c-cb3416d63bc6",
+          "net": "/SD13",
+          "pcb_xy_mm": [
+            238.435,
+            151.325
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            238.435,
+            -151.325
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J3",
+          "pad": "1",
+          "uuid": "d6bb06b8-06aa-46c2-890b-cf24fe18b95b",
+          "net": "+3.3V",
+          "pcb_xy_mm": [
+            232.41,
+            106.68
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            232.41,
+            -106.68
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J3",
+          "pad": "2",
+          "uuid": "868bec03-46fd-4b4a-ac30-015ede4ce0c3",
+          "net": "GND",
+          "pcb_xy_mm": [
+            232.41,
+            109.22
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            232.41,
+            -109.22
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J3",
+          "pad": "3",
+          "uuid": "1a0013e8-f870-4f1e-a587-c27bf4f31d36",
+          "net": "/TDI",
+          "pcb_xy_mm": [
+            232.41,
+            111.76
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            232.41,
+            -111.76
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J3",
+          "pad": "4",
+          "uuid": "205dbd0c-199b-4e5c-a70d-18e9e7ecf05e",
+          "net": "/TMS",
+          "pcb_xy_mm": [
+            232.41,
+            114.3
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            232.41,
+            -114.3
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J3",
+          "pad": "5",
+          "uuid": "7768ba7a-387c-41a7-b47a-1d4beb451e2f",
+          "net": "/TCK",
+          "pcb_xy_mm": [
+            232.41,
+            116.84
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            232.41,
+            -116.84
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J3",
+          "pad": "6",
+          "uuid": "3afa656f-25ba-4039-beab-3d92270cfe13",
+          "net": "/TDO",
+          "pcb_xy_mm": [
+            232.41,
+            119.38
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            232.41,
+            -119.38
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "1",
+          "uuid": "3aceb449-8b47-468a-80a2-42d2b436cdf9",
+          "net": "/D4",
+          "pcb_xy_mm": [
+            154.94,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            154.94,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "2",
+          "uuid": "66875947-a0e1-47ff-ac86-2a726cd808c2",
+          "net": "/D3",
+          "pcb_xy_mm": [
+            157.48,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            157.48,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "3",
+          "uuid": "c19d0e5c-458e-43e3-992d-7f8090e543d7",
+          "net": "/D2",
+          "pcb_xy_mm": [
+            160.02,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            160.02,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "4",
+          "uuid": "4acaf075-0c39-48b3-89c9-3a19277cd248",
+          "net": "/D1",
+          "pcb_xy_mm": [
+            162.56,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            162.56,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "5",
+          "uuid": "b826c6d4-eb53-45d2-8955-54856c97c556",
+          "net": "/D0",
+          "pcb_xy_mm": [
+            165.1,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            165.1,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "6",
+          "uuid": "b6b6c986-ec0c-43c2-92fc-90a5804482c3",
+          "net": "/_AS",
+          "pcb_xy_mm": [
+            167.64,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            167.64,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "7",
+          "uuid": "2ac826b4-97f7-4c06-9322-e2c46dc970ce",
+          "net": "/_UDS",
+          "pcb_xy_mm": [
+            170.18,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            170.18,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "8",
+          "uuid": "6fdf541f-65a2-4ae5-bf59-929de0e203ac",
+          "net": "/_LDS",
+          "pcb_xy_mm": [
+            172.72,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            172.72,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "9",
+          "uuid": "c54437db-0f2e-48a0-ad0b-d2f2be597b12",
+          "net": "/RW",
+          "pcb_xy_mm": [
+            175.26,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            175.26,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "10",
+          "uuid": "55741915-5df5-4fb1-b105-aa5d77ab5d64",
+          "net": "/_DTACK",
+          "pcb_xy_mm": [
+            177.8,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            177.8,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "11",
+          "uuid": "5b82d042-a7c5-4a68-988c-431b38e60675",
+          "net": "/_BG",
+          "pcb_xy_mm": [
+            180.34,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            180.34,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "12",
+          "uuid": "eae469c6-8344-4b8e-8c35-41a37d3fbebc",
+          "net": "/_BGACK",
+          "pcb_xy_mm": [
+            182.88,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            182.88,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "13",
+          "uuid": "29ef5544-920f-45fc-9484-3d30c9a311f6",
+          "net": "/_BR",
+          "pcb_xy_mm": [
+            185.42,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            185.42,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "14",
+          "uuid": "7b4def3d-de8d-4278-b57e-59ffa927057e",
+          "net": "+5V",
+          "pcb_xy_mm": [
+            187.96,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            187.96,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "15",
+          "uuid": "fd2dfb42-67dd-41d1-a4f5-f328caa4c426",
+          "net": "/CLK7",
+          "pcb_xy_mm": [
+            190.5,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            190.5,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "16",
+          "uuid": "1eaffecd-5563-4fa3-9c9c-1c9ce220179d",
+          "net": "GND",
+          "pcb_xy_mm": [
+            193.04,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            193.04,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "17",
+          "uuid": "55adb1f2-3ccc-40ef-a826-5d8cf932bf19",
+          "net": "/_HALT",
+          "pcb_xy_mm": [
+            195.58,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            195.58,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "18",
+          "uuid": "a8da9cb1-db58-48eb-9013-c5170a17339e",
+          "net": "/_RST",
+          "pcb_xy_mm": [
+            198.12,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            198.12,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "19",
+          "uuid": "e29bf206-b6e1-4098-a228-e8bf60dd1a5e",
+          "net": "/_VMA",
+          "pcb_xy_mm": [
+            200.66,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            200.66,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "20",
+          "uuid": "f4a0021e-44e0-4b78-ad2b-7846073e62bf",
+          "net": "/E",
+          "pcb_xy_mm": [
+            203.2,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            203.2,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "21",
+          "uuid": "6dd91b7a-9070-47f3-bfea-6a40ccfe0455",
+          "net": "/_VPA",
+          "pcb_xy_mm": [
+            205.74,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            205.74,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "22",
+          "uuid": "ee8a582d-ae9d-40f7-8197-473b044565d0",
+          "net": "/_BERR",
+          "pcb_xy_mm": [
+            208.28,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            208.28,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "23",
+          "uuid": "cce4dc08-6f17-44d7-a8be-37faf18076c0",
+          "net": "/_IPL2",
+          "pcb_xy_mm": [
+            210.82,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            210.82,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "24",
+          "uuid": "f16c4580-7258-4072-a421-a9d81b579049",
+          "net": "/_IPL1",
+          "pcb_xy_mm": [
+            213.36,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            213.36,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "25",
+          "uuid": "3189a805-6689-42d6-9672-10768b4361bd",
+          "net": "/_IPL0",
+          "pcb_xy_mm": [
+            215.9,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            215.9,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "26",
+          "uuid": "cee1b773-1eaa-4812-aa45-9eeca4afe2b3",
+          "net": "unconnected-(J1-FC2-Pad26)",
+          "pcb_xy_mm": [
+            218.44,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            218.44,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "27",
+          "uuid": "44bb02bb-f5a7-481f-8df2-6b63c45ddce5",
+          "net": "unconnected-(J1-FC1-Pad27)",
+          "pcb_xy_mm": [
+            220.98,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            220.98,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "28",
+          "uuid": "e4b18ef1-1641-48e0-84ac-512bc6777050",
+          "net": "unconnected-(J1-FC0-Pad28)",
+          "pcb_xy_mm": [
+            223.52,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            223.52,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "29",
+          "uuid": "58f5d34e-f696-4d78-a43c-b3efd7c0114a",
+          "net": "/A1",
+          "pcb_xy_mm": [
+            226.06,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            226.06,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "30",
+          "uuid": "65ba5aac-5e4b-470c-8550-49de07f653bb",
+          "net": "/A2",
+          "pcb_xy_mm": [
+            228.6,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            228.6,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "31",
+          "uuid": "9c302ef8-bc5b-47ef-9ce8-5aa59343ba39",
+          "net": "/A3",
+          "pcb_xy_mm": [
+            231.14,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            231.14,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "32",
+          "uuid": "a9d12768-3f04-472d-b81d-0453ce68bc3d",
+          "net": "/A4",
+          "pcb_xy_mm": [
+            233.68,
+            124.46
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            233.68,
+            -124.46
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "33",
+          "uuid": "1b1f0338-1851-40c5-bd1a-cb9dccb37942",
+          "net": "/A5",
+          "pcb_xy_mm": [
+            233.68,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            233.68,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "34",
+          "uuid": "da7a83fd-191e-4111-9e89-6440e775339f",
+          "net": "/A6",
+          "pcb_xy_mm": [
+            231.14,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            231.14,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "35",
+          "uuid": "db3f5e3a-5d1a-4938-9966-88d5ddc1664c",
+          "net": "/A7",
+          "pcb_xy_mm": [
+            228.6,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            228.6,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "36",
+          "uuid": "af05f2a8-a5ac-4e6c-8fc0-c9ea875930ae",
+          "net": "/A8",
+          "pcb_xy_mm": [
+            226.06,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            226.06,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "37",
+          "uuid": "ba264127-280e-4598-a376-b8672dca7cc1",
+          "net": "/A9",
+          "pcb_xy_mm": [
+            223.52,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            223.52,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "38",
+          "uuid": "834ee5bc-da6c-4ac8-8794-f8c84d9c153e",
+          "net": "/A10",
+          "pcb_xy_mm": [
+            220.98,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            220.98,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "39",
+          "uuid": "cf1deb55-6ca4-4ee4-838c-710d6f57997a",
+          "net": "/A11",
+          "pcb_xy_mm": [
+            218.44,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            218.44,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "40",
+          "uuid": "5adfa8a3-b2f1-4c0e-9c88-59428ff67ad9",
+          "net": "/A12",
+          "pcb_xy_mm": [
+            215.9,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            215.9,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "41",
+          "uuid": "77d99fee-61bc-420a-8572-c3598a95af6d",
+          "net": "/A13",
+          "pcb_xy_mm": [
+            213.36,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            213.36,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "42",
+          "uuid": "58c47f7f-2120-49f4-a8e4-35b9a6abd5e5",
+          "net": "/A14",
+          "pcb_xy_mm": [
+            210.82,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            210.82,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "43",
+          "uuid": "ea936f37-d7c5-4e56-a1c7-139b634583fa",
+          "net": "/A15",
+          "pcb_xy_mm": [
+            208.28,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            208.28,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "44",
+          "uuid": "5a82e206-7f19-4903-8c98-56fd4aa33993",
+          "net": "/A16",
+          "pcb_xy_mm": [
+            205.74,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            205.74,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "45",
+          "uuid": "dde9f3fe-cd5f-4c36-873f-c0a09847bf43",
+          "net": "/A17",
+          "pcb_xy_mm": [
+            203.2,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            203.2,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "46",
+          "uuid": "a7c3d0b8-0e92-4437-87b3-d62b2288b4cc",
+          "net": "/A18",
+          "pcb_xy_mm": [
+            200.66,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            200.66,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "47",
+          "uuid": "8bafe09d-f655-4365-bb1b-e735749f8c6b",
+          "net": "/A19",
+          "pcb_xy_mm": [
+            198.12,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            198.12,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "48",
+          "uuid": "8e5c4670-174e-4a33-81f4-342f787c8166",
+          "net": "/A20",
+          "pcb_xy_mm": [
+            195.58,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            195.58,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "49",
+          "uuid": "9e8d7a5c-c836-4901-a6fc-edbdd7f92c6e",
+          "net": "+5V",
+          "pcb_xy_mm": [
+            193.04,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            193.04,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "50",
+          "uuid": "f47bc13e-1711-4c56-a96d-041086d71070",
+          "net": "/A21",
+          "pcb_xy_mm": [
+            190.5,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            190.5,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "51",
+          "uuid": "956fbe96-f63d-423d-aea7-377a7bd3b661",
+          "net": "/A22",
+          "pcb_xy_mm": [
+            187.96,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            187.96,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "52",
+          "uuid": "90560e46-ed45-45c6-b6c2-12b0abd03e2e",
+          "net": "/A23",
+          "pcb_xy_mm": [
+            185.42,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            185.42,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "53",
+          "uuid": "2f5271ed-b935-4037-8601-cc5ed684ddc8",
+          "net": "GND",
+          "pcb_xy_mm": [
+            182.88,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            182.88,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "54",
+          "uuid": "c9c2b3c5-2103-4bde-a913-9ea75d445663",
+          "net": "/D15",
+          "pcb_xy_mm": [
+            180.34,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            180.34,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "55",
+          "uuid": "71ed13d8-d553-40a6-9f08-7eeba8cc2611",
+          "net": "/D14",
+          "pcb_xy_mm": [
+            177.8,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            177.8,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "56",
+          "uuid": "84ff9b6a-1bfc-45e6-ab07-ce026148a336",
+          "net": "/D13",
+          "pcb_xy_mm": [
+            175.26,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            175.26,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "57",
+          "uuid": "2235b440-b9ce-437b-8967-e785ffb2db87",
+          "net": "/D12",
+          "pcb_xy_mm": [
+            172.72,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            172.72,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "58",
+          "uuid": "ef893550-8de6-4366-ae29-bda42baa840e",
+          "net": "/D11",
+          "pcb_xy_mm": [
+            170.18,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            170.18,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "59",
+          "uuid": "901b1298-3434-48ed-9cf2-dece786b06b9",
+          "net": "/D10",
+          "pcb_xy_mm": [
+            167.64,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            167.64,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "60",
+          "uuid": "aaeecb84-cce8-4fe0-96dd-52a46d3c827f",
+          "net": "/D9",
+          "pcb_xy_mm": [
+            165.1,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            165.1,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "61",
+          "uuid": "b0c128b5-d4aa-4b8d-805e-6eb205dbca7d",
+          "net": "/D8",
+          "pcb_xy_mm": [
+            162.56,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            162.56,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "62",
+          "uuid": "7e5663ab-1211-412d-ac22-55f96c6d9be3",
+          "net": "/D7",
+          "pcb_xy_mm": [
+            160.02,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            160.02,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "63",
+          "uuid": "07970838-f871-4128-a652-d05c2b892612",
+          "net": "/D6",
+          "pcb_xy_mm": [
+            157.48,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            157.48,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J1",
+          "pad": "64",
+          "uuid": "4f898d7b-7789-4438-aeee-07897b9d8093",
+          "net": "/D5",
+          "pcb_xy_mm": [
+            154.94,
+            101.6
+          ],
+          "diameter_mm": 1.4,
+          "round": true,
+          "cam_xy_mm": [
+            154.94,
+            -101.6
+          ],
+          "cam_diameter_mm": 1.4,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "J4",
+          "pad": "1",
+          "uuid": "dbad699e-fade-493a-b44e-869880913c38",
+          "net": "/OPT_PIN",
+          "pcb_xy_mm": [
+            168.275,
+            130.175
+          ],
+          "diameter_mm": 1.0,
+          "round": true,
+          "cam_xy_mm": [
+            168.275,
+            -130.175
+          ],
+          "cam_diameter_mm": 1.0,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        }
+      ],
+      "passed": true
+    },
+    "NPTH": {
+      "expected_count": 2,
+      "actual_count": 2,
+      "matched_count": 2,
+      "missing": [],
+      "extra": [],
+      "ambiguous": [],
+      "diameter_histogram_mm": {
+        "2.750": 2
+      },
+      "max_coordinate_error_mm": 0.0,
+      "max_position_error_mm": 0.0,
+      "all_holes": [
+        {
+          "source": "component",
+          "reference": "H2",
+          "pad": "",
+          "uuid": "987bc5dc-50d8-45d2-9ff8-7390147d7c0d",
+          "net": "",
+          "pcb_xy_mm": [
+            239.705,
+            156.195
+          ],
+          "diameter_mm": 2.75,
+          "round": true,
+          "cam_xy_mm": [
+            239.705,
+            -156.195
+          ],
+          "cam_diameter_mm": 2.75,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        },
+        {
+          "source": "component",
+          "reference": "H1",
+          "pad": "",
+          "uuid": "8153cd76-c442-4e98-a891-566e2be71d3a",
+          "net": "",
+          "pcb_xy_mm": [
+            239.705,
+            98.195
+          ],
+          "diameter_mm": 2.75,
+          "round": true,
+          "cam_xy_mm": [
+            239.705,
+            -98.195
+          ],
+          "cam_diameter_mm": 2.75,
+          "pcb_axis_error_mm": [
+            0.0,
+            0.0
+          ],
+          "position_error_mm": 0.0
+        }
+      ],
+      "passed": true
+    }
+  },
+  "outline": {
+    "passed": true,
+    "expected_count": 7,
+    "actual_count": 7,
+    "expected_canonical_sha256": "7bb8cf9bd41dd7d7e5d0c89f0bc6e59cf8bca51c0af3392db0c51b3f01ccf5db",
+    "actual_canonical_sha256": "7bb8cf9bd41dd7d7e5d0c89f0bc6e59cf8bca51c0af3392db0c51b3f01ccf5db",
+    "missing": [],
+    "extra": [],
+    "pcb_centerline_bounds_mm": [
+      153.035,
+      94.695,
+      243.205,
+      159.695
+    ],
+    "cam_centerline_bounds_mm": [
+      153.035,
+      -159.695,
+      243.205,
+      -94.695
+    ],
+    "width_mm": 90.17000000000002,
+    "height_mm": 65.0,
+    "vertices_pcb_mm": [
+      [
+        153.035,
+        94.695
+      ],
+      [
+        153.035,
+        143.985
+      ],
+      [
+        223.585,
+        143.985
+      ],
+      [
+        235.585,
+        155.985
+      ],
+      [
+        235.585,
+        159.695
+      ],
+      [
+        243.205,
+        94.695
+      ],
+      [
+        243.205,
+        159.695
+      ]
+    ],
+    "closed_single_L": true,
+    "portrait_width_mm": 65.0,
+    "portrait_height_mm": 90.17000000000002,
+    "internal_cutouts": 0
+  },
+  "actual_counts": {
+    "footprints": 24,
+    "tracks_total": 2409,
+    "tracks_F_Cu": 1064,
+    "tracks_B_Cu": 1345,
+    "vias": 99,
+    "PTH_holes": 210,
+    "NPTH_holes": 2,
+    "holes_total": 212,
+    "outline_segments": 7,
+    "fabrication_files": 9
+  },
+  "board_sha256_after": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "scope_note": "Independent geometry equality of all copper track segments, all via copper flashes, component-pad positions/net labels, all drill coordinates/diameters, and the frozen REV1.1 braced L outline. All seven Gerbers identify the source PCB stem and all artwork bounding boxes fit the board bounding box. This export audit does not replace native DRC, certify manufacturing process limits, or approve the inherited 0.10mm component annular ring.",
+  "passed": true
+}

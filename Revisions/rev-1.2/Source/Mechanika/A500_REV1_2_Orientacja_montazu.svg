@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="1950" viewBox="-22 -77 135 195">
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#153b4a}</style>
+<rect x="-22" y="-77" width="135" height="195" fill="#f7fafc"/>
+<defs><marker id="arrow" markerWidth="3" markerHeight="3" refX="1.5" refY="1.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L3 1.5L0 3z" fill="#416979"/></marker></defs>
+<text x="-17" y="-69" font-size="2.95" fill="#153b4a" style="fill:#153b4a" text-anchor="start" font-weight="700" >PiStorm X A500 Relocator — poprawiona orientacja</text>
+<text x="-17" y="-64" font-size="2.05" fill="#153b4a" style="fill:#153b4a" text-anchor="start" font-weight="400" >REV1.2 • widok od góry w rzeczywistej pozycji montażu w A500</text>
+<text x="-17" y="-59" font-size="1.7" fill="#153b4a" style="fill:#153b4a" text-anchor="start" font-weight="400" >Pin 1 CPU: dół–prawo. GPIO: u góry, belka i Malina w kierunku prawej strony.</text>
+<rect x="0" y="-49" width="65" height="56" fill="#dfeef6" stroke="#487d9a" stroke-width=".22" stroke-dasharray="1 .55"/>
+<rect x="65" y="-49" width="20" height="56" fill="#faedd6" stroke="#b0883c" stroke-width=".22" stroke-dasharray="1 .55"/>
+<text x="32.5" y="-37" font-size="2.65" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="700" >Raspberry Pi 3A+</text>
+<text x="32.5" y="-32" font-size="2.0" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >Obwiednia PCB: 65 × 56 mm</text>
+<text x="32.5" y="-26.5" font-size="2.0" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >Malina nad belką GPIO</text>
+<text x="32.5" y="-22" font-size="1.6" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >strona elementów skierowana w dół</text>
+<text x="75" y="-37" font-size="1.9" fill="#835d21" style="fill:#835d21" text-anchor="middle" font-weight="700" >3B / 3B+</text>
+<text x="75" y="-32" font-size="1.8" fill="#835d21" style="fill:#835d21" text-anchor="middle" font-weight="400" >+20 mm</text>
+<text x="75" y="-27.5" font-size="1.8" fill="#835d21" style="fill:#835d21" text-anchor="middle" font-weight="400" >w prawo</text>
+<circle cx="3.5" cy="-45.5" r="1.375" fill="none" stroke="#487d9a" stroke-width=".18"/>
+<circle cx="61.5" cy="-45.5" r="1.375" fill="none" stroke="#487d9a" stroke-width=".18"/>
+<path d="M0 -53.5L65 -53.5" stroke="#416979" stroke-width="0.18" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="32.5" y="-55.2" font-size="1.65" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >65,00 mm — szerokość belki</text>
+<path d="M3.5 -11L61.5 -11" stroke="#416979" stroke-width="0.18" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="32.5" y="-13" font-size="1.7" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >58,00 mm między otworami przy GPIO</text>
+<path d="M3.5 -9L3.5 3.5" stroke="#92aab5" stroke-width="0.1" fill="none" stroke-dasharray=".4 .3"/>
+<path d="M61.5 -9L61.5 3.5" stroke="#92aab5" stroke-width="0.1" fill="none" stroke-dasharray=".4 .3"/>
+<polygon points="0,0 65,0 65,7.62 61.29,7.62 49.29,19.62 49.29,90.17 0,90.17" fill="#e4f0e5" stroke="#28654e" stroke-width=".3"/>
+<rect x="5" y="7.62" width="34.29" height="82.55" fill="none" stroke="#91a59b" stroke-width=".18" stroke-dasharray=".8 .55"/>
+<text x="18.335" y="35" font-size="1.65" fill="#557065" style="fill:#557065" text-anchor="middle" font-weight="400" >Obrys BETY</text>
+<text x="18.335" y="39" font-size="1.8" fill="#557065" style="fill:#557065" text-anchor="middle" font-weight="400" >34,29 mm</text>
+<rect x="5.575" y="8.195" width="25.52" height="81.40" fill="none" stroke="#536b5b" stroke-width=".18"/>
+<path d="M16.805 89.595A1.53 1.53 0 0 1 19.865 89.595" fill="none" stroke="#536b5b" stroke-width=".18"/>
+<rect x="28.965" y="87.065" width="1.6" height="2.4" fill="#d9b15c" stroke="#b32236" stroke-width=".3"/>
+<circle cx="29.765" cy="88.265" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="85.725" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="85.725" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="83.185" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="83.185" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="80.645" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="80.645" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="78.105" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="78.105" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="75.565" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="75.565" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="73.025" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="73.025" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="70.485" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="70.485" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="67.945" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="67.945" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="65.405" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="65.405" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="62.865" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="62.865" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="60.325" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="60.325" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="57.785" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="57.785" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="55.245" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="55.245" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="52.705" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="52.705" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="50.165" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="50.165" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="47.625" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="47.625" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="45.085" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="45.085" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="42.545" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="42.545" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="40.005" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="40.005" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="37.465" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="37.465" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="34.925" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="34.925" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="32.385" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="32.385" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="29.845" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="29.845" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="27.305" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="27.305" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="24.765" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="24.765" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="22.225" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="22.225" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="19.685" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="19.685" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="17.145" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="17.145" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="14.605" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="14.605" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="12.065" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="12.065" r=".7" fill="#fbfcfd"/>
+<ellipse cx="29.765" cy="9.525" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="29.765" cy="9.525" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="9.525" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="9.525" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="12.065" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="12.065" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="14.605" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="14.605" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="17.145" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="17.145" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="19.685" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="19.685" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="22.225" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="22.225" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="24.765" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="24.765" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="27.305" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="27.305" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="29.845" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="29.845" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="32.385" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="32.385" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="34.925" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="34.925" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="37.465" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="37.465" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="40.005" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="40.005" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="42.545" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="42.545" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="45.085" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="45.085" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="47.625" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="47.625" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="50.165" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="50.165" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="52.705" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="52.705" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="55.245" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="55.245" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="57.785" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="57.785" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="60.325" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="60.325" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="62.865" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="62.865" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="65.405" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="65.405" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="67.945" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="67.945" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="70.485" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="70.485" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="73.025" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="73.025" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="75.565" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="75.565" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="78.105" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="78.105" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="80.645" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="80.645" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="83.185" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="83.185" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="85.725" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="85.725" r=".7" fill="#fbfcfd"/>
+<ellipse cx="6.905" cy="88.265" rx=".8" ry="1.2" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="6.905" cy="88.265" r=".7" fill="#fbfcfd"/>
+<text x="18.335" y="49" font-size="2.4" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="700" >DIP64 / CPU</text>
+<text x="18.335" y="54" font-size="1.7" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >64 piny zachowane</text>
+<text x="18.335" y="58" font-size="1.45" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >bez odwracania numeracji</text>
+<text x="10" y="9.975" font-size="1.35" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >33</text>
+<text x="26.7" y="9.975" font-size="1.35" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >32</text>
+<text x="10" y="88.715" font-size="1.35" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >64</text>
+<text x="26.7" y="88.815" font-size="1.8" fill="#b32236" style="fill:#b32236" text-anchor="middle" font-weight="700" >1</text>
+<path d="M31 88.265L54 88.265" stroke="#b32236" stroke-width="0.2" fill="none"/>
+<text x="56" y="87.4" font-size="2.15" fill="#b32236" style="fill:#b32236" text-anchor="start" font-weight="700" >CPU PIN 1</text>
+<text x="56" y="90.5" font-size="1.6" fill="#b32236" style="fill:#b32236" text-anchor="start" font-weight="400" >dół–prawo, sygnał D4</text>
+<rect x="7.52" y="1.38" width="1.7" height="1.7" fill="#d9b15c" stroke="#b32236" stroke-width=".22"/>
+<circle cx="8.37" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="8.37" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="8.37" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="10.91" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="10.91" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="10.91" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="10.91" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="13.45" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="13.45" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="13.45" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="13.45" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="15.99" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="15.99" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="15.99" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="15.99" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="18.53" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="18.53" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="18.53" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="18.53" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="21.07" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="21.07" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="21.07" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="21.07" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="23.61" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="23.61" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="23.61" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="23.61" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="26.15" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="26.15" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="26.15" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="26.15" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="28.69" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="28.69" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="28.69" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="28.69" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="31.23" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="31.23" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="31.23" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="31.23" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="33.77" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="33.77" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="33.77" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="33.77" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="36.31" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="36.31" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="36.31" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="36.31" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="38.85" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="38.85" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="38.85" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="38.85" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="41.39" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="41.39" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="41.39" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="41.39" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="43.93" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="43.93" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="43.93" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="43.93" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="46.47" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="46.47" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="46.47" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="46.47" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="49.01" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="49.01" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="49.01" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="49.01" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="51.55" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="51.55" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="51.55" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="51.55" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="54.09" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="54.09" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="54.09" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="54.09" cy="4.77" r=".5" fill="#fbfcfd"/>
+<circle cx="56.63" cy="2.23" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="56.63" cy="2.23" r=".5" fill="#fbfcfd"/>
+<circle cx="56.63" cy="4.77" r=".85" fill="#d9b15c" stroke="#9b7e41" stroke-width=".1"/>
+<circle cx="56.63" cy="4.77" r=".5" fill="#fbfcfd"/>
+<text x="8.37" y="0.22999999999999998" font-size="1.2" fill="#b32236" style="fill:#b32236" text-anchor="middle" font-weight="700" >1</text>
+<text x="8.37" y="7.369999999999999" font-size="1.2" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="700" >2</text>
+<text x="56.63" y="0.22999999999999998" font-size="1.2" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="700" >39</text>
+<text x="56.63" y="7.369999999999999" font-size="1.2" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="700" >40</text>
+<text x="32.5" y="-3.9" font-size="1.75" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="700" >GPIO • pin 1 u góry po lewej</text>
+<circle cx="3.5" cy="3.5" r="3.1" fill="none" stroke="#a97a34" stroke-width=".15" stroke-dasharray=".45 .3"/>
+<circle cx="3.5" cy="3.5" r="1.375" fill="#fbfcfd" stroke="#426c59" stroke-width=".15"/>
+<text x="3.5" y="-1.3" font-size="1.3" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >H1</text>
+<circle cx="61.5" cy="3.5" r="3.1" fill="none" stroke="#a97a34" stroke-width=".15" stroke-dasharray=".45 .3"/>
+<circle cx="61.5" cy="3.5" r="1.375" fill="#fbfcfd" stroke="#426c59" stroke-width=".15"/>
+<text x="61.5" y="-1.3" font-size="1.3" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >H2</text>
+<text x="58" y="26" font-size="1.85" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >Wzmocnienie</text>
+<text x="58" y="29.5" font-size="1.85" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >12 × 12 mm</text>
+<path d="M54 22L55.2 13.5" stroke="#517465" stroke-width="0.14" fill="none"/>
+<text x="56" y="41" font-size="1.75" fill="#153b4a" style="fill:#153b4a" text-anchor="start" font-weight="400" >2 × Ø2,75 mm NPTH</text>
+<text x="56" y="44.7" font-size="1.75" fill="#153b4a" style="fill:#153b4a" text-anchor="start" font-weight="400" >Śruby M2,5</text>
+<text x="56" y="48.4" font-size="1.75" fill="#153b4a" style="fill:#153b4a" text-anchor="start" font-weight="400" >Rezerwa Ø6,2 mm</text>
+<text x="56" y="56" font-size="1.75" fill="#153b4a" style="fill:#153b4a" text-anchor="start" font-weight="400" >RAM i logo: góra (F.Cu)</text>
+<text x="56" y="60" font-size="1.75" fill="#153b4a" style="fill:#153b4a" text-anchor="start" font-weight="400" >CPLD: spód (B.Cu)</text>
+<path d="M94 0L94 90.17" stroke="#416979" stroke-width="0.18" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="98" y="45.085" font-size="1.85" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" transform="rotate(90 98 45.085)">90,17 mm</text>
+<path d="M0 95L5 95" stroke="#416979" stroke-width="0.18" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="2.5" y="99" font-size="1.5" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >+5 mm</text>
+<path d="M39.29 95L49.29 95" stroke="#416979" stroke-width="0.18" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="44.29" y="99" font-size="1.5" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" >+10 mm</text>
+<text x="-13" y="50" font-size="1.65" fill="#153b4a" style="fill:#153b4a" text-anchor="middle" font-weight="400" transform="rotate(-90 -13 50)">ZŁĄCZE BOCZNE A500 — LEWA STRONA</text>
+<text x="-17" y="105" font-size="1.6" fill="#153b4a" style="fill:#153b4a" text-anchor="start" font-weight="400" >Orientacja jak na zdjęciach użytkownika: ROM/Agnus po prawej, pin 1 CPU na dole po prawej.</text>
+<text x="-17" y="109" font-size="1.5" fill="#153b4a" style="fill:#153b4a" text-anchor="start" font-weight="400" >Obrys przerywany: oryginalny korpus BETY. Wymiary w mm. To plan montażu, nie widok ścieżek.</text>
+<text x="-17" y="113" font-size="1.45" fill="#153b4a" style="fill:#153b4a" text-anchor="start" font-weight="400" >Do sprawdzenia na sprzęcie: wysokość gniazda, dystanse, wystające porty Pi i miejsce w obudowie A500.</text>
+</svg>

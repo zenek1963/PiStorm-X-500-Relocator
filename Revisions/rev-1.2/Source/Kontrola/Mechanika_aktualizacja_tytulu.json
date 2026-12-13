@@ -1,0 +1,16 @@
+[
+  {
+    "source": "/workspace/scratch/d28ac902aa50/pistormx500_relocator/release_REV1_1/Mechanika/A500_REV1_1_Mechanika.svg",
+    "output": "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Mechanika/A500_REV1_2_Mechanika.svg",
+    "source_sha256": "053997968af0a7627772ed8bf7e1f25d051b5aea37a9ef7fd745fb2fead8e4ad",
+    "output_sha256": "3e1d9e5fd8db3d0850c4223ef91a65a8bbda1aea89ddb6e94e1153f6d47b1615",
+    "edit": "Revision title only; numeric geometry and frozen mechanical specification unchanged."
+  },
+  {
+    "source": "/workspace/scratch/d28ac902aa50/pistormx500_relocator/release_REV1_1/Mechanika/A500_REV1_1_Orientacja_montazu.svg",
+    "output": "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/release/A500_REV1_2/Mechanika/A500_REV1_2_Orientacja_montazu.svg",
+    "source_sha256": "7b62f9e20a12cba1ec3e503632fc9a014880268445ae4f7cc2767f7e85a77365",
+    "output_sha256": "46989a52184119c571eb07aebdbe48a5204b094174b324ad49d2856381aa22b3",
+    "edit": "Revision title only; numeric geometry and frozen mechanical specification unchanged."
+  }
+]

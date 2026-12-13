@@ -1,0 +1,20 @@
+PiStorm X A500 BETA RELOCATOR REV.1.2 — źródła CPLD
+
+Ta rewizja PCB zmienia lokalny stabilizator 3,3 V i jego kondensator.
+Przypisania sygnałów CPU, GPIO, CPLD i pamięci zachowano względem
+zatwierdzonej wersji Relocator REV.1.1. Pliki Verilog i UCF są oryginalne;
+nie kompilowano nowego pliku JED i nie potwierdzano działania na sprzęcie.
+
+ODZIEDZICZONA ROZBIEŻNOŚĆ A13/A14 — DO UZGODNIENIA PRZED KOMPILACJĄ
+W dołączonym oryginalnym pistormx500.ucf:
+M68K_A<14> -> P13 oraz M68K_A<13> -> P12.
+W zachowanym połączeniu PCB:
+A14 -> U1 pad 12 oraz A13 -> U1 pad 13.
+Zgodność PCB ze schematem nie rozwiązuje tej różnicy względem UCF.
+Przed kompilacją należy uzgodnić ograniczenia pinów ze sprawdzoną PCB.
+Dołączonego oryginalnego UCF nie należy traktować jako zweryfikowanego
+pliku gotowego do kompilacji dla tej płytki.
+
+U1 z BOM: XC95144XL-10TQG100C. Obecna zmiana nie stanowi weryfikacji
+marginesów czasowych ani poprawności wcześniejszych wsadów.
+Aktualną mechanikę, montaż i zasilanie opisuje 00_CZYTAJ_AMS1117_PL.txt.

@@ -1,0 +1,17 @@
+{
+  "scope": "iBOM regenerated from final silkscreen PCB; BOM/CPL semantics and native electrical geometry preserved",
+  "date": "2026-11-30",
+  "native_pcb": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/KiCad/PistormX500_Relocator.kicad_pcb",
+  "native_pcb_sha256": "f4e353083c1db6c79ee793b5e102323c3ab2cf17cdc36cba6441d804b5da5e7f",
+  "baseline_native_pcb_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "generator_version": "v2.12.0",
+  "generator_commit": "5c192e794cd66fde04bab11810601b711bf8581b",
+  "files": {
+    "POLA_BOM.json": "40adae232a1a19abc716ba6cc0fb8360dd6662d999447373d2763912f3b7b0e6",
+    "00_CZYTAJ_iBOM.txt": "59997ccbd1fde81946b5cd259ae30a8fbeff32c5df8586d56a08853824011344",
+    "PistormX500_Relokator_REV1_2_iBOM.html": "f37f6e2811a85a2d6ab8fa5b34a530404ac1ef8bf7a8909223e1aa72284675e4",
+    "GENERATION_REPORT.json": "a14c16d70a43a54a6c43bd82ec4983306272926852584ed5d3de80235d68524d",
+    "REGENERACJA_OPISOWKI_20261130.txt": "a13d4133448498a76b9d4c706afdc41b34efc66c2bcb7f2a14a54f4fd3592eab",
+    "LICENSE_InteractiveHtmlBom.txt": "e959bda26bfa9254a43968cb96298f94aa672d3a30726d42914a4cd3bc83dd86"
+  }
+}

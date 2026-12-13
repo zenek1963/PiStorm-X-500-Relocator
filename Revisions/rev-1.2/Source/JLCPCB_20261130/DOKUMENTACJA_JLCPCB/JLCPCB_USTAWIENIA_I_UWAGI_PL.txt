@@ -1,0 +1,170 @@
+PISTORM X — KARTY ZAMÓWIENIA I PRZEGLĄD TECHNOLOGICZNY JLCPCB
+Stan: 26 listopada 2026
+
+Pliki powstały z aktualnych rodzimych projektów, bez zmiany połączeń,
+footprintów, mechaniki ani reguł DRC. Zgodność eksportu i rodzimy DRC opisują
+osobne raporty CAM. Poniższa kontrola porównuje wybrane wymiary z publiczną
+specyfikacją JLCPCB; nie zastępuje zatwierdzenia produkcji przez wykonawcę.
+
+1. STATUSY I DOKŁADNE WYMIARY
+
+Wymiary są obwiednią poprawnego wieloboku Edge.Cuts, bez grubości kreski.
+Nie należy kopiować nieco większego rozmiaru z kontrolnego pliku .gbrjob.
+
+Projekt                 Warstwy    X [mm]       Y [mm]       Status
+500 REV1.1 AMS1117       2          82,550000    34,290000    HOLD — J1 PTH
+600 REV1.2               2          81,915000    50,800000    Standardowy CAM
+500 relokator REV1.2     2          90,170000    65,000000    HOLD — J1 PTH
+1K2 REV1.0               2          76,364220    99,000060    HOLD — J2 NPTH
+SMD2000 BETA1.0 / R06    4         114,300330    65,830782    HOLD — fazowanie
+
+„Standardowy CAM” oznacza brak potwierdzonego blokera w sprawdzonym zakresie.
+Nie jest to deklaracja wykonania pełnego DFM JLCPCB. Pytania interpretacyjne
+do zwykłej kontroli CAM są odróżnione od potwierdzonych naruszeń poniżej.
+
+2. PODSTAWOWE USTAWIENIA ZAMÓWIENIA
+
+Dla wszystkich pięciu projektów:
+  • materiał FR-4, nominalna grubość gotowej płytki 1,6 mm;
+  • miedź zewnętrzna 1 oz;
+  • ENIG; dla czterech wersji bez złącza krawędziowego jest to zalecany
+    wariant wykończenia, bo źródło nie narzuca finiszu;
+  • czarna maska, biały opis — zalecenie wyglądu zgodnego z pokazanymi
+    płytkami; nie jest to źródłowy wymóg elektryczny;
+  • pojedyncza płytka, jeden projekt, obrys i wycięcia frezowane z Edge.Cuts;
+  • bez panelizacji V-cut, bez castellated holes i bez metalizacji krawędzi;
+  • przelotki przewlekane, maskowanie według dostarczonych Gerberów;
+    nie zamawiać zalewania/zakrywania via jako dodatkowego procesu;
+  • bez kontrolowanej impedancji; wykonać test elektryczny PCB;
+  • jeżeli dostępne — usunięcie numeru fabrycznego JLC, aby zachować opis PCB.
+
+SMD2000 dodatkowo: 4 warstwy, wewnętrzna miedź 0,5 oz jako jedna zalecana
+podstawowa konfiguracja JLCPCB, ENIG i Gold Fingers = Yes. Kąt fazowania
+pozostaje do zatwierdzenia. NIE wybierać automatycznie 30°.
+
+Pozostałe cztery projekty: 2 warstwy, Gold Fingers = No, bez fazowania.
+W 600 oraz 1K2 występuje po jednym wewnętrznym wycięciu; oba trzeba zachować
+w całości. Do zamówienia należy użyć całego nowego kompletu danego projektu.
+
+3. KOLEJNOŚĆ WARSTW I STATUS STACKUPU
+
+500, 600, 500 relokator, 1K2 — od strony TOP:
+  L1 F.Cu → laminat FR-4 → L2 B.Cu.
+
+Rodzime PCB tych czterech projektów zawierają jawny model: F.Cu 0,035 mm,
+rdzeń FR4 1,51 mm, B.Cu 0,035 mm, maska po 0,01 mm. Wymuszenie konkretnych
+dielektryków jest wyłączone. Dla zamówienia przyjmujemy standardowe 1,6 mm
+oraz zewnętrzne 1 oz. Pole „copper_finish None” oznacza, że wykończenie nie
+zostało określone, a nie polecenie wykonania niezabezpieczonej miedzi.
+
+SMD2000 — od strony TOP:
+  L1 F.Cu → L2 In1.Cu → L3 In2.Cu → L4 B.Cu.
+
+Nie zamieniać In1.Cu z In2.Cu. Na obu wewnętrznych warstwach są ścieżki
+sygnałowe oraz wylewki GND; nie są to dwa wymienne, jednolite plane.
+Rodzima PCB SMD2000 określa 4 warstwy i 1,6 mm, ale nie ma sekcji stackup.
+Przejrzana dokumentacja R06 nie podaje wiążących grubości Cu/dielektryków.
+Opis renderów wprost określa ich stackup jako ilustracyjny. Zalecenie
+zamówienia: standard JLCPCB 4L/1,6 mm, 1 oz zewnętrzne, 0,5 oz wewnętrzne.
+
+Kontrolny .gbrjob może zawierać automatycznie wygenerowane 0,035 mm Cu na
+wszystkich warstwach oraz trzy dielektryki po 0,48 mm. Nie jest to zatwierdzony
+stackup produkcyjny SMD2000 i nie wolno przenosić go jako wymaganego układu
+materiałowego do zamówienia. Kolejność i obrazy czterech warstw Gerber
+pozostają wiążące. Puste rozszerzenie R06 i obszary wokół podpór pozostają
+bez miedzi zgodnie z projektem.
+
+4. KONKRETNE WARUNKI DO ZAMKNIĘCIA
+
+500 i 500 RELOKATOR — POTWIERDZONA RÓŻNICA WOBEC SPECYFIKACJI JLCPCB
+
+J1, footprint J1_DIP-64_W22.86mm_BigPads1.4, wszystkie 64 pady:
+  pad 2,4 × 1,6 mm; okrągły otwór Ø1,4 mm;
+  pierścień w wąskiej osi: (1,6 − 1,4)/2 = 0,10 mm.
+Publiczne absolutne minimum JLCPCB dla PTH 2L/1 oz wynosi 0,18 mm [1].
+Przykład lokalizacji: J1 pin 1, X154,94 / Y124,46 mm w rodzimym układzie PCB.
+
+Rodzimy DRC może wykazać 0 błędów, ponieważ nie jest to komplet reguł JLCPCB.
+Przed zwolnieniem tych dwóch projektów potrzebna jest wyraźna akceptacja CAM
+JLCPCB dla istniejących pierścieni albo osobno uzgodniona korekta footprintu
+i nowy eksport. Nie zmieniono padów, średnic otworów ani reguł projektu.
+
+1K2 — ZACHOWANE 8 BŁĘDÓW DRC W J2
+
+J2 ma dwa otwory ustalające NPTH Ø2 mm:
+  X132,00597 / Y73,65632 mm oraz X172,64597 / Y73,65632 mm.
+Każdy sąsiaduje z czterema NPTH Ø1 mm przesuniętymi o ±1,27 mm w osiach X/Y.
+Odstęp krawędzi każdego z ośmiu zestawów wynosi:
+  sqrt(1,27² + 1,27²) − (2/2 + 1/2) = 0,296051224 mm.
+Rodzima reguła 0,5 mm pozostaje bez zmian i dlatego pozostaje 8 błędów.
+
+Tabela JLCPCB podaje osobno 0,45 mm dla otworów padów i 0,20 mm dla otworów
+via, bez jawnego wyjątku dla tej konfiguracji otworów NPTH [1]. Zastosowanie
+do otworów mechanicznych zasady dla via nie potwierdza wykonalności.
+Należy uzyskać akceptację dokładnej geometrii przez CAM JLCPCB albo potwierdzić
+rysunek faktycznie kupionego gniazda i osobno uzgodnić poprawkę footprintu.
+Nie potwierdzono zamienności dowolnego innego gniazda bottom-entry.
+
+SMD2000 — NIEZATWIERDZONE FAZOWANIE ZŁĄCZA J1
+
+J1_CPU_SLOT_86 ma 86 styków, po 43 na każdej stronie.
+Dolna prosta krawędź wsuwana: Y47,985782 mm.
+Koniec miedzi: Y47,145753 mm; cofnięcie = 0,840029 mm.
+Nominalne cofnięcie otwarcia maski: ok. 0,738429 mm.
+
+Oficjalny rysunek JLCPCB dla 1,6 mm pokazuje [2,3]:
+  30° ±5° — cofnięcie miedzi ok. 1,13 mm;
+  45° ±5° — cofnięcie miedzi ok. 0,74 mm.
+Do wariantu 30° brakuje ok. 0,290 mm. Nie akceptować domyślnego 30° ani
+automatycznego skrócenia styków. 45° jest jedynie kandydatem do uzgodnienia
+z gniazdem i CAM, a nie zatwierdzoną instrukcją obróbki.
+
+Potrzebny jest rysunek fazy z wymiarami zaakceptowany przez wykonawcę:
+kąt, pozostała grubość, zakres obróbki, tolerancja, dostęp narzędzia przy
+schodkowym obrysie i brak naruszenia Cu na wszystkich czterech warstwach.
+Trzeba także zatwierdzić maskę w całym obszarze kontaktów oraz dopasowanie
+grubości do rzeczywistego gniazda. ENIG i Gold Fingers nie określają tych
+wymiarów samodzielnie.
+
+5. PYTANIA DO ZWYKŁEGO CAM — NIE SĄ TO POTWIERDZONE BŁĘDY
+
+W 600 minimalny mieszany odstęp PTH–via wynosi 0,411249 mm:
+  J1 pin 57, otwór Ø0,8 w X98,09 / Y131,445 mm;
+  via Ø0,4 w X97,55 / Y132,3 mm.
+
+W SMD2000 minimalny mieszany odstęp PTH–via wynosi 0,253366 mm:
+  J2 pin 33, otwór Ø1 w X98,31033 / Y33,384999 mm;
+  via Ø0,3 w X98,7 / Y34,2 mm.
+
+Publiczna tabela rozdziela pary pad–pad oraz via–via, ale nie definiuje
+jednoznacznie pary mieszanej. To pytanie do interpretacji CAM; nie dopisujemy
+na tej podstawie fikcyjnego błędu DRC ani pewnego naruszenia produkcyjnego.
+
+6. ZAKRES POMIARÓW
+
+Najmniejsze szerokości ścieżek: 0,18 mm w 500/600/relokatorze/SMD2000,
+0,15 mm w 1K2. Najmniejsze via mają otwory Ø0,3 lub Ø0,4 mm; żaden projekt
+nie potrzebuje procesu drobnych via Ø0,1/0,15 mm. Najmniejszy odstęp via–via
+we wszystkich projektach to 0,251326 mm (SMD2000).
+
+Pierścienie PTH poza opisanymi J1: minimum 0,3112 mm w 600, 0,254 mm w 1K2,
+0,35 mm w SMD2000. Dokładne pary otworów i liczebności są zapisane w
+NATIVE_DIMENSIONS.json. Dane wejściowe kontrolowano przez SHA-256 przed
+i po odczycie. Nie edytowano produkcyjnych plików KiCad.
+
+Nie przeliczano tutaj wszystkich minimów Cu→krawędź, Cu→Cu i mostków maski.
+Te obszary podlegają rodzimemu DRC oraz docelowej kontroli CAM. W szczególności
+nie wolno deklarować pełnego DFM JLCPCB wyłącznie na podstawie tego raportu.
+
+7. ŹRÓDŁA OFICJALNE
+
+[1] https://jlcpcb.com/capabilities/pcb-capabilities
+[2] https://jlcpcb.com/help/article/jlcpcb-gold-fingers
+    Aktualizacja artykułu: 10 listopada 2026.
+[3] https://rs.jlcpcb.com/static/image/blog/pcb/copper-setback-definition.png
+    Rysunek podlinkowany przez [2], obejrzany w trakcie przeglądu.
+[4] https://jlcpcb.com/help/article/instructions-for-chamfering-gold-fingers
+
+Data dostępu: 26 listopada 2026. Nie wysłano danych do JLCPCB, nie składano
+zamówienia ani nie uzyskano akceptacji wykonawcy. Pliki BOM/CPL i status
+montażu znajdują się w odrębnej części pakietu.

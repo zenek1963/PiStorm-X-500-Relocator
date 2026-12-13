@@ -1,0 +1,95 @@
+AKTUALIZACJA OPISÓWKI 30.11.2026
+Aktualny opis plików: 00_OPISOWKA_FINAL_20261130_PL.txt.
+Bieżąca paczka produkcyjna: JLCPCB_20261130/.
+Starsza dokumentacja poniżej opisuje wcześniejsze etapy projektu.
+
+PiStorm X Amiga 500 BETA RELOCATOR REV.1.2 — AMS1117
+Data wydania: 24.11.2026
+
+ZMIANA W TEJ REWIZJI
+Zastąpiono dwie alternatywne pozycje stabilizatorów U2/U3 jednym U2
+AMS1117-3.3 w obudowie SOT-223. U3 usunięto ze schematu, PCB, opisów,
+bieżącej biblioteki footprintów i BOM. Zmieniono wyłącznie lokalne
+połączenia zasilania oraz niezbędne opisy. Wszystkie ścieżki sygnałowe,
+mapy pinów CPU/GPIO/CPLD/SRAM i mechanika pozostają zgodne z poprzednią
+zatwierdzoną wersją. Ta paczka dotyczy wyłącznie A500.
+
+OBSADA ZASILANIA NA JEDNĄ PŁYTKĘ
+U2: AMS1117-3.3, SOT-223, 1 szt. z własnego zapasu.
+C1: 10 µF / 16 V / X7R / ±10%, 0805.
+C2: 22 µF / 10 V / ±10%, konwencjonalny tantal MnO₂, Case A3216-18.
+    Przykładowy element w BOM: KEMET T491A226K010AT.
+C5: dotychczasowy 100 nF 0805; pozostałe kondensatory odsprzęgające zachowane.
+
+Pin 1 U2 = GND; pin 2 i szeroki tab = +3,3 V; pin 3 = +5 V.
+U2 ma w PCB dwa fizyczne pady numer 2 — mały pin i duży tab; to zamierzone.
+C2 jest spolaryzowany: dodatni pad 1 do +3,3 V, pad 2 do GND.
+Znak + na nadruku wskazuje dodatnią stronę C2.
+U2 montuje się na stronie B.Cu (spód).
+
+Przy tabie U2 jest pełne połączenie z polem +3,3 V o rzeczywistej
+powierzchni wypełnienia 104.133364 mm². To pomiar geometrii CAD,
+a nie gwarancja dopuszczalnego prądu ani temperatury regulatora.
+Uzasadnienie doboru kondensatora i uwagi cieplne zawiera
+AMS1117_NOTA_PROJEKTOWA.txt.
+
+ORIENTACJA A500 I MECHANIKA
+Zachowana zatwierdzona mechanika Relocatora REV.1.1: CPU pin 1 na dole
+po prawej w rzeczywistym widoku montażu Amigi. Belka GPIO jest na górze
+i wysuwa się w prawo; GPIO pin 1 znajduje się u góry po lewej.
+Góra płytki to F.Cu (SRAM U4), spód to B.Cu (CPLD U1 i nowy U2).
+Gniazdo żeńskie GPIO montuje się od strony F.Cu; Raspberry Pi ze
+standardowym męskim GPIO jest skierowane elementami w dół i wychodzi
+ponad belkę, w górę/prawo względem podstawki CPU.
+H1/H2: rozstaw 58,00 mm, NPTH Ø2,75 mm, śruby M2,5, wolne pole Ø6,2 mm.
+Belka 65,00 × 7,62 mm, korpus 49,29 mm, trójkątne wzmocnienie 12 × 12 mm.
+Poszerzenia względem korpusu bazowej BETY: 5 mm w lewo i 10 mm w prawo.
+Rysunki Mechanika mają tytuł REV1.2; ich geometria pochodzi z zatwierdzonej
+specyfikacji REV1.1. Potwierdzono wszystkie 18 kontroli mechanicznych.
+Przy montażu prototypu sprawdź prześwit większego SOT-223 pod płytką,
+dobór wysokości gniazda i dystansów oraz zamknięcie obudowy.
+
+J1 zachowuje dotychczasowe pady 2,4 × 1,6 mm oraz otwory PTH Ø1,4 mm.
+Nominalny pierścień w wąskiej osi to 0,10 mm; zaakceptowanie tej geometrii
+przez wybranego wykonawcę nadal jest warunkiem produkcji.
+
+BOM I PLIKI
+BOM XLSX zawiera żółte pola liczby płytek i zapasu. U2 ma zapotrzebowanie
+1 szt./PCB, ale zakup domyślnie 0, ponieważ stabilizatory są już w zapasie.
+CSV opisuje obsadę jednej PCB, dlatego przy U2 podaje 1 sztukę.
+Pozostałe części i opcje zachowano z zaakceptowanego BOM.
+
+Otwórz KiCad/PistormX500_Relocator.kicad_pro. W folderze KiCad są też schemat,
+PCB i przenośna biblioteka footprintów. Symbole są osadzone w schemacie.
+Schemat ma papier A3, żeby objąć całość istniejącego obwodu SRAM.
+W Schemat_podglad są pełne eksporty SVG/PNG oraz powiększenie zasilania.
+
+Do wykonania PCB użyj pliku PiStormX500_Relocator_BETA_REV1_2_AMS1117_Gerber.zip.
+Archiwum zawiera tylko 7 warstw Gerber oraz 2 pliki wierceń PTH/NPTH.
+Płytka: 2 warstwy, FR4 1,6 mm, gabaryt 65,000 × 90,170 mm.
+Mapy wierceń, raporty i podglądy są w kompletnym pakiecie projektu.
+Folder Historia zawiera wcześniejsze wydanie; nie służy do zamówienia
+tej rewizji i nie wolno mieszać jego BOM/Gerberów z bieżącymi plikami.
+
+Opisy obu stron dostosowano lokalnie do U2 i C2. Zachowano logo i przypisania CPU/GPIO.
+
+KONTROLA I GRANICE WERYFIKACJI
+KiCad 9.0.2 DRC: 0 naruszeń, 0 niepołączonych elementów,
+0 rozbieżności schemat–PCB. Nie osłabiono reguł ani wyłączeń.
+Niezależny audyt porównał cały niezmieniany routing, pady i kontury,
+a następnie rzeczywiste Gerbery i wiercenia z zamrożoną PCB.
+ERC nie jest zerowy: pozostało 2 odziedziczonych zgłoszeń elektrycznych
+oraz 48 ostrzeżeń o globalnych bibliotekach symboli w środowisku kontroli.
+Ta zmiana nie wprowadziła nowych zgłoszeń elektrycznych; szczegóły i
+porównanie z bazą znajdują się w raporcie oraz katalogu Kontrola.
+
+W oryginalnym UCF pozostaje wcześniejsza rozbieżność A13/A14 względem
+PCB. Opis znajduje się w UWAGA_CPLD_UCF_PL.txt. Źródła UCF/Verilog
+zachowano bajtowo; w tym zadaniu nie kompilowano i nie dostarczono JED.
+
+Nie wykonano uruchomienia na fizycznej Amidze ani pomiaru obciążenia,
+temperatury i stabilności 3,3 V. Przed serią potrzebna jest próba montażu
+i uruchomienia prototypu z używaną partią AMS1117.
+
+Oryginalny projekt PiStorm X: Falco / f1ac0. Zachowano informacje
+o autorze, podziękowania i dokumenty licencyjne w Autor_i_licencja.

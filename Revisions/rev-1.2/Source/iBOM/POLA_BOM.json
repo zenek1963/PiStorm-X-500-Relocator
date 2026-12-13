@@ -1,0 +1,122 @@
+{
+  "C1": {
+    "Część/BOM": "10 µF, 0805, X7R, 16 V, ±10%",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "10 µF / 16 V, X7R, ±10%, 0805. Kondensator wejściowy między +5 V i GND. Dobierz MPN spełniający tę specyfikację i sprawdź pojemność efektywną przy 5 V. W BOM pozostawiono jawne wymagania, bez przypisywania niezweryfikowanego MPN."
+  },
+  "C10": {
+    "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+  },
+  "C2": {
+    "Część/BOM": "T491A226K010AT (przykład z BOM)",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Status BOM: Podstawowy; kondensator spolaryzowany. 22 µF / 10 V, tantal MnO₂, ±10%, Case A / 3216-18. Kondensator wyjściowy: plus do +3,3 V, minus do GND. Nie zastępuj samym MLCC lub polimerem bez weryfikacji stabilności z posiadanym układem. KEMET podano jako przykład."
+  },
+  "C3": {
+    "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+  },
+  "C4": {
+    "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+  },
+  "C5": {
+    "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+  },
+  "C6": {
+    "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+  },
+  "C7": {
+    "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+  },
+  "C8": {
+    "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+  },
+  "C9": {
+    "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+  },
+  "FID1": {
+    "Część/BOM": "Grafika PCB: Logo",
+    "Montaż": "Nadruk; bez osobnego montażu",
+    "Uwagi": "Pozycja graficzna, pominięta w liście montażowej."
+  },
+  "FID2": {
+    "Część/BOM": "Grafika PCB: License",
+    "Montaż": "Nadruk; bez osobnego montażu",
+    "Uwagi": "Pozycja graficzna, pominięta w liście montażowej."
+  },
+  "H1": {
+    "Część/BOM": "Otwór mocujący",
+    "Montaż": "Element PCB; bez osobnej części",
+    "Uwagi": "Wysokość dystansów i łączniki dobiera się do rzeczywistego montażu."
+  },
+  "H2": {
+    "Część/BOM": "Otwór mocujący",
+    "Montaż": "Element PCB; bez osobnej części",
+    "Uwagi": "Wysokość dystansów i łączniki dobiera się do rzeczywistego montażu."
+  },
+  "J1": {
+    "Część/BOM": "Okrągły żeński styk precyzyjny do DIP68000 / podstawki A500; 64 styki albo 2 otwarte listwy 1×32 na PCB",
+    "Montaż": "64 styki na PCB lub 2 otwarte listwy 1×32 (1 footprint)",
+    "Uwagi": "Status BOM: Potwierdź wysokość i styki przed zakupem. 64 osobne styki albo 2 otwarte listwy 1×32 na PCB. Gniazda dla DIP68000 od góry, trzpienie do podstawki A500 od dołu. Poprawiony model J1 wymaga szerokości rzędu/styku ≤2,54 mm. Sprawdź dopasowanie tulejek do otworów Ø1,4 mm, zagłębienie i wysokość nad U4/C7. Zachowaj wszystkie 64 pozycje. Podstawka DIP64 z pełnym dnem nie jest potwierdzonym zamiennikiem."
+  },
+  "J2": {
+    "Część/BOM": "Gniazdo żeńskie 2x20, 2.54 mm, THT, proste",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Status BOM: Podstawowy; wysokość do doboru. Na F.Cu; 40 otworów Ø1 mm, odstęp rzędów 2,54 mm, rozstaw pierwszego i ostatniego pinu 48,26 mm. Wysokość dobierz do Pi, ROM i obudowy A500. Piny 1/17 (3,3 V Pi) są niepodłączone; w tym wariancie nie ma zwory JP1."
+  },
+  "J3": {
+    "Część/BOM": "Listwa męska 1x6, 2.54 mm, THT, prosta",
+    "Montaż": "Opcjonalnie; domyślnie nie montować",
+    "Uwagi": "Status BOM: Opcjonalna, domyślnie nie montować. Pod istniejącym CPU może brakować miejsca na stałą listwę. Domyślnie 0 szt.: programowanie przez Pi lub chwilowy kontakt programatora. Jeśli listwa jest potrzebna, dodaj ilość w kolumnie zapasu po sprawdzeniu wysokości. Piny 1–6: +3,3 V, GND, TDI, TMS, TCK, TDO — inaczej niż A600."
+  },
+  "J4": {
+    "Część/BOM": "Pin męski 1x1, 2.54 mm, THT",
+    "Montaż": "Opcjonalnie; domyślnie nie montować",
+    "Uwagi": "Status BOM: Opcjonalny, poza podstawowym zakupem. J4 jest połączony z /OPT_PIN, nie bezpośrednio z nazwą sieci /_OVR. Kod przypisuje temu pinowi OVR_n, ale w domyślnym RAM_AUTOCONFIG utrzymuje go w stanie wysokiej impedancji. Nie wymaga listwy w podstawowym wariancie. Ewentualny przewód/pin dobierz do użytej funkcji."
+  },
+  "JP2": {
+    "Część/BOM": "Zworka lutowana BGACK",
+    "Montaż": "Pole PCB; bez osobnej części",
+    "Uwagi": "Footprint otwartej zworki lutowanej. Stan połączenia dobiera się do użytej konfiguracji; nie jest to osobny element do obsadzenia."
+  },
+  "R1": {
+    "Część/BOM": "10 kΩ, 0805, ±1%, ≥0,125 W",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Oba na B.Cu i obecne w projekcie A500. R1 podciąga E do +5 V, R2 ściąga /BG do GND; uczestniczą w wykrywaniu CPU i sterowaniu magistralą. Projekt określa 10 kΩ/0805. ±1% i min. 0,125 W to specyfikacja zakupowa. Nie kopiuj oznaczenia DNP z A600."
+  },
+  "R2": {
+    "Część/BOM": "10 kΩ, 0805, ±1%, ≥0,125 W",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Oba na B.Cu i obecne w projekcie A500. R1 podciąga E do +5 V, R2 ściąga /BG do GND; uczestniczą w wykrywaniu CPU i sterowaniu magistralą. Projekt określa 10 kΩ/0805. ±1% i min. 0,125 W to specyfikacja zakupowa. Nie kopiuj oznaczenia DNP z A600."
+  },
+  "U1": {
+    "Część/BOM": "XC95144XL-10TQG100C",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Wersja XL, 3,3 V, 144 makrokomórki, 10 ns. Na spodzie PCB (B.Cu). Wymaga programu dla pinów PiStormX500 Beta; wsad A600 nie jest zamienny. Rodzina została wycofana przez AMD. Sprawdź dostępność dokładnego oznaczenia przed zakupem pozostałych części."
+  },
+  "U2": {
+    "Część/BOM": "AMS1117-3.3",
+    "Montaż": "1 szt./PCB; z własnego zapasu",
+    "Uwagi": "Status BOM: Podstawowy; własny zapas, zakup domyślnie 0. AMS1117-3.3, SOT-223, 1 szt./PCB z własnego zapasu. Pin 1 GND; pin 2 i tab +3,3 V; pin 3 +5 V. Footprint SOT-223-3_TabPin2. Domyślny zakup 0 szt.; dodatkowy zakup wpisz w kolumnie „Zapas”."
+  },
+  "U4": {
+    "Część/BOM": "CY62167ELL-45ZXI",
+    "Montaż": "1 szt./PCB",
+    "Uwagi": "Value PCB: CY62177ESL-55ZXI. Część do wariantu 2 MB według BOM: CY62167ELL-45ZXI. Status BOM: Podstawowy, wariant 2 MB. Dobór według uwagi autora: CY62167ELL jest wskazany jako sprawdzony typ pamięci. TSOP-I-48, zasilanie 5 V, montaż na F.Cu. Kod RAM_AUTOCONFIG z tego wariantu A500 deklaruje 2 MB. Nie oznacza to potwierdzenia testów całej płytki Beta."
+  }
+}

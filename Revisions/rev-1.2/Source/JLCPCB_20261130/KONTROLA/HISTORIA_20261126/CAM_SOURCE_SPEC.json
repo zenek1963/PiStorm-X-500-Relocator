@@ -1,0 +1,224 @@
+{
+  "source_pcb_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "copper_layers": 2,
+  "copper_stack": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "thickness_mm": 1.6,
+  "auxiliary_origin_mm": [
+    0.0,
+    0.0
+  ],
+  "fabrication_files": [
+    {
+      "filename": "PistormX500_Relocator-F_Cu.gbr",
+      "layer": "F.Cu",
+      "file_function": [
+        "Copper",
+        "L1",
+        "Top"
+      ]
+    },
+    {
+      "filename": "PistormX500_Relocator-B_Cu.gbr",
+      "layer": "B.Cu",
+      "file_function": [
+        "Copper",
+        "L2",
+        "Bot"
+      ]
+    },
+    {
+      "filename": "PistormX500_Relocator-F_Mask.gbr",
+      "layer": "F.Mask",
+      "file_function": [
+        "Soldermask",
+        "Top"
+      ]
+    },
+    {
+      "filename": "PistormX500_Relocator-B_Mask.gbr",
+      "layer": "B.Mask",
+      "file_function": [
+        "Soldermask",
+        "Bot"
+      ]
+    },
+    {
+      "filename": "PistormX500_Relocator-F_Silkscreen.gbr",
+      "layer": "F.Silkscreen",
+      "file_function": [
+        "Legend",
+        "Top"
+      ]
+    },
+    {
+      "filename": "PistormX500_Relocator-B_Silkscreen.gbr",
+      "layer": "B.Silkscreen",
+      "file_function": [
+        "Legend",
+        "Bot"
+      ]
+    },
+    {
+      "filename": "PistormX500_Relocator-Edge_Cuts.gbr",
+      "layer": "Edge.Cuts",
+      "file_function": [
+        "Profile",
+        "NP"
+      ]
+    },
+    {
+      "filename": "PistormX500_Relocator-PTH.drl",
+      "layer": null,
+      "file_function": [
+        "Plated",
+        "1",
+        "2",
+        "PTH"
+      ]
+    },
+    {
+      "filename": "PistormX500_Relocator-NPTH.drl",
+      "layer": null,
+      "file_function": [
+        "NonPlated",
+        "1",
+        "2",
+        "NPTH"
+      ]
+    }
+  ],
+  "expected_contours": 1,
+  "native_outline_valid": true,
+  "coordinate_transform": {
+    "top_view": "Native KiCad X right / Y down. CAM X=KiCad X, CAM Y=-KiCad Y; absolute origin."
+  },
+  "native_KiCad_mm": {
+    "outline_vertices": [
+      [
+        235.585,
+        159.695
+      ],
+      [
+        153.035,
+        143.985
+      ],
+      [
+        223.585,
+        143.985
+      ],
+      [
+        153.035,
+        94.695
+      ],
+      [
+        243.205,
+        94.695
+      ],
+      [
+        243.205,
+        159.695
+      ],
+      [
+        235.585,
+        155.985
+      ]
+    ],
+    "outline_elements": [
+      {
+        "kind": "Line",
+        "start": [
+          235.585,
+          159.695
+        ],
+        "end": [
+          235.585,
+          155.985
+        ],
+        "width": 0.05
+      },
+      {
+        "kind": "Line",
+        "start": [
+          153.035,
+          143.985
+        ],
+        "end": [
+          153.035,
+          94.695
+        ],
+        "width": 0.05
+      },
+      {
+        "kind": "Line",
+        "start": [
+          223.585,
+          143.985
+        ],
+        "end": [
+          153.035,
+          143.985
+        ],
+        "width": 0.05
+      },
+      {
+        "kind": "Line",
+        "start": [
+          153.035,
+          94.695
+        ],
+        "end": [
+          243.205,
+          94.695
+        ],
+        "width": 0.05
+      },
+      {
+        "kind": "Line",
+        "start": [
+          243.205,
+          94.695
+        ],
+        "end": [
+          243.205,
+          159.695
+        ],
+        "width": 0.05
+      },
+      {
+        "kind": "Line",
+        "start": [
+          243.205,
+          159.695
+        ],
+        "end": [
+          235.585,
+          159.695
+        ],
+        "width": 0.05
+      },
+      {
+        "kind": "Line",
+        "start": [
+          235.585,
+          155.985
+        ],
+        "end": [
+          223.585,
+          143.985
+        ],
+        "width": 0.05
+      }
+    ]
+  },
+  "outline_bounds_mm": [
+    153.035,
+    94.695,
+    243.205,
+    159.695
+  ],
+  "width_mm": 90.17000000000002,
+  "height_mm": 65.0
+}

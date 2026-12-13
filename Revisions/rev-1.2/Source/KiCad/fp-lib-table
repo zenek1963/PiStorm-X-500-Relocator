@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PiStormX500_Local")(type "KiCad")(uri "${KIPRJMOD}/libraries/PiStormX500_Local.pretty")(options "")(descr "Exact project footprints; preserved source geometry and local fixes"))
+)

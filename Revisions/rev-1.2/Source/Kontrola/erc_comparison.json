@@ -1,0 +1,66 @@
+{
+  "baseline_findings": 55,
+  "candidate_findings": 50,
+  "new_electrical_findings": 0,
+  "baseline_library_configuration_warnings": 52,
+  "candidate_library_configuration_warnings": 48,
+  "resolved_electrical_findings": [
+    {
+      "description": "Pins of type Power output and Power output are connected",
+      "items": [
+        {
+          "description": "Symbol U2 Pin 5 [OUT, Power output, Line]",
+          "pos": {
+            "x": 0.5334,
+            "y": 0.2159
+          },
+          "uuid": "9794808f-537c-446b-9d03-a56ce60b80e5"
+        },
+        {
+          "description": "Symbol U3 Pin 2 [VO, Power output, Line]",
+          "pos": {
+            "x": 0.9271,
+            "y": 0.2159
+          },
+          "uuid": "db1e10ea-aa70-4721-ac8c-45223406c64b"
+        }
+      ],
+      "severity": "error",
+      "type": "pin_to_pin"
+    }
+  ],
+  "inherited_electrical_findings": [
+    {
+      "description": "Label not connected to anything",
+      "items": [
+        {
+          "description": "Label '_BERR'",
+          "pos": {
+            "x": 0.381,
+            "y": 1.2573
+          },
+          "uuid": "8bd46048-cab7-4adf-af9a-bc2710c1894c"
+        }
+      ],
+      "severity": "error",
+      "type": "label_dangling"
+    },
+    {
+      "description": "Input pin not driven by any Output pins",
+      "items": [
+        {
+          "description": "Symbol J1 Pin 22 [BERR, Input, Inverted]",
+          "pos": {
+            "x": 0.381,
+            "y": 1.2573
+          },
+          "uuid": "0bade7ce-1a13-4feb-803c-c3f66baf92bf"
+        }
+      ],
+      "severity": "error",
+      "type": "pin_not_driven"
+    }
+  ],
+  "note": "ERC is not zero. Two inherited J1/_BERR findings remain unchanged; 48 library-configuration warnings reflect absent global symbol libraries. Embedded schematic symbol definitions remain present. No ERC exclusions or rules were changed.",
+  "paper_change": "A4 to A3 after ERC only; all symbol and wire coordinates unchanged."
+}

@@ -1,0 +1,167 @@
+{
+  "status": "CAM_EXPORT_AND_GEOMETRY_AUDIT_PASS",
+  "id": "500_relocator",
+  "source_pcb_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "source_PCB_unchanged": true,
+  "copper_layers": 2,
+  "copper_stack": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "thickness_mm": 1.6,
+  "width_mm": 90.17000000000002,
+  "height_mm": 65.0,
+  "archives": {
+    "GERBER.zip": {
+      "bytes": 216181,
+      "sha256": "dd20e06beedf0d670c0b862b055dd5b30278c3f395b5b461805ac73b586ade73",
+      "files": [
+        "PistormX500_Relocator-B_Cu.gbr",
+        "PistormX500_Relocator-B_Mask.gbr",
+        "PistormX500_Relocator-B_Silkscreen.gbr",
+        "PistormX500_Relocator-Edge_Cuts.gbr",
+        "PistormX500_Relocator-F_Cu.gbr",
+        "PistormX500_Relocator-F_Mask.gbr",
+        "PistormX500_Relocator-F_Silkscreen.gbr",
+        "PistormX500_Relocator-NPTH.drl",
+        "PistormX500_Relocator-PTH.drl"
+      ]
+    },
+    "STENCIL.zip": {
+      "bytes": 2980,
+      "sha256": "2381f55174bbb65dc4ffa1373e20aad38825ffdd594e162623dcfff874854688",
+      "files": [
+        "PistormX500_Relocator-B_Paste.gbr",
+        "PistormX500_Relocator-Edge_Cuts.gbr",
+        "PistormX500_Relocator-F_Paste.gbr"
+      ]
+    }
+  },
+  "files": {
+    "Gerber/PistormX500_Relocator-NPTH.drl": "1c8b76ade2aa457df6833e45d8be24c39df8b52649d5b82a8a4f0343107598a9",
+    "Gerber/PistormX500_Relocator-F_Mask.gbr": "4e90336d36651089745f95d27e0bbd16936450ec87a073a20b2b8b82166c2d2d",
+    "Gerber/PistormX500_Relocator-B_Cu.gbr": "d666d3e9bcd73f90b6ae686869523fe0f97544764d8b9c3d3eb945914304b9f7",
+    "Gerber/PistormX500_Relocator-Edge_Cuts.gbr": "e402af29bdcd60275c525726a55298d4f8fbf0242e1db7cc24eb8670838a9e87",
+    "Gerber/PistormX500_Relocator-B_Mask.gbr": "2ce1b45c36804a455bb3b034009474caa9c650bcdccc36dc8759292325fb25b8",
+    "Gerber/PistormX500_Relocator-B_Silkscreen.gbr": "c8a2f3891c7d65a305d6418478e8d7dabd972abf988dfcf53887e49a43759855",
+    "Gerber/PistormX500_Relocator-F_Cu.gbr": "611c91c2365c63dfc22f61dd524e80931998d9d139608c7126dcc6a06ff79cea",
+    "Gerber/PistormX500_Relocator-F_Silkscreen.gbr": "87fa25c77ed05dae0e59467bc0fb542f94110bf4690496c8c64054bd692a58c6",
+    "Gerber/PistormX500_Relocator-PTH.drl": "1f9601e66eaf422d1533919d4691ac9b053deffc7566be30ed144f8d4f859277",
+    "Stencil/PistormX500_Relocator-F_Paste.gbr": "00d03f153c74e7740570eca70133dbbec41c94228d69aa2c8d233782a3c678bb",
+    "Stencil/PistormX500_Relocator-Edge_Cuts.gbr": "5dfb85427a603d235aaacaea080e5e8c44eda3e7b329ecd324f04827556da650",
+    "Stencil/PistormX500_Relocator-B_Paste.gbr": "5abc516501e391eea2e006c53c0c51de8a078b35872604c0a65fddf4f46cd449",
+    "Kontrola/PistormX500_Relocator-NPTH-drl_map.svg": "0ef4715db0b35d5b032bc0c39c26c14cd0444d2bb41fa268fd3477681dbe59e8",
+    "Kontrola/PistormX500_Relocator-PTH-drl_map.svg": "2c64edb47dfdec60f7f5a5b3b325264d32ccf8ee73854527c30c96ca5e923195",
+    "Kontrola/STENCIL_PistormX500_Relocator-job.gbrjob": "99f953aa3258fd7e3f28a5a5e13f498bfd6aa0dde2c955613597f6dc408c4897",
+    "Kontrola/PistormX500_Relocator-job.gbrjob": "cd239948e302ab4388d2ca878e6651f0c56b3495c1c98aa1256b4d3b19392077"
+  },
+  "commands": [
+    {
+      "command": [
+        "kicad-cli",
+        "pcb",
+        "export",
+        "gerbers",
+        "--output",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Gerber/",
+        "--layers",
+        "F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts",
+        "--no-protel-ext",
+        "--subtract-soldermask",
+        "--precision",
+        "6",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/KiCad/PistormX500_Relocator.kicad_pcb"
+      ],
+      "returncode": 0,
+      "stdout": "Plotted to '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Gerber/PistormX500_Relocator-F_Cu.gbr'.\nPlotted to '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Gerber/PistormX500_Relocator-B_Cu.gbr'.\nPlotted to '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Gerber/PistormX500_Relocator-F_Silkscreen.gbr'.\nPlotted to '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Gerber/PistormX500_Relocator-B_Silkscreen.gbr'.\nPlotted to '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Gerber/PistormX500_Relocator-F_Mask.gbr'.\nPlotted to '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Gerber/PistormX500_Relocator-B_Mask.gbr'.\nPlotted to '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Gerber/PistormX500_Relocator-Edge_Cuts.gbr'.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "kicad-cli",
+        "pcb",
+        "export",
+        "drill",
+        "--output",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Drill_export/",
+        "--format",
+        "excellon",
+        "--drill-origin",
+        "absolute",
+        "--excellon-zeros-format",
+        "decimal",
+        "--excellon-oval-format",
+        "route",
+        "--excellon-units",
+        "mm",
+        "--excellon-separate-th",
+        "--generate-map",
+        "--map-format",
+        "svg",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/KiCad/PistormX500_Relocator.kicad_pcb"
+      ],
+      "returncode": 0,
+      "stdout": "Created file '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Drill_export/PistormX500_Relocator-PTH.drl'\nCreated file '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Drill_export/PistormX500_Relocator-NPTH.drl'\nCreated file '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Drill_export/PistormX500_Relocator-PTH-drl_map.svg'.\nCreated file '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Drill_export/PistormX500_Relocator-NPTH-drl_map.svg'.\nDone.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "kicad-cli",
+        "pcb",
+        "export",
+        "gerbers",
+        "--output",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Stencil/",
+        "--layers",
+        "F.Paste,B.Paste,Edge.Cuts",
+        "--no-protel-ext",
+        "--precision",
+        "6",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/KiCad/PistormX500_Relocator.kicad_pcb"
+      ],
+      "returncode": 0,
+      "stdout": "Plotted to '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Stencil/PistormX500_Relocator-F_Paste.gbr'.\nPlotted to '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Stencil/PistormX500_Relocator-B_Paste.gbr'.\nPlotted to '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Stencil/PistormX500_Relocator-Edge_Cuts.gbr'.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/scripts/cam_stencil.py",
+        "--board",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/KiCad/PistormX500_Relocator.kicad_pcb",
+        "--out",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator",
+        "--id",
+        "500_relocator",
+        "--sha256",
+        "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"cleanup\": false,\n  \"pad_openings\": {\n    \"F.Paste\": 62,\n    \"B.Paste\": 114\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/scripts/cam_audit.py",
+        "--board",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/KiCad/PistormX500_Relocator.kicad_pcb",
+        "--cam-dir",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/Gerber",
+        "--expected-board-sha256",
+        "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+        "--mechanical-spec",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/CAM_SOURCE_SPEC.json",
+        "--output",
+        "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/CAM_AUDIT.json"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"report\": \"/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/cam_work/500_relocator/CAM_AUDIT.json\",\n  \"actual_counts\": {\n    \"footprints\": 24,\n    \"tracks_total\": 2409,\n    \"tracks_F_Cu\": 1064,\n    \"tracks_B_Cu\": 1345,\n    \"tracks_by_layer\": {\n      \"F.Cu\": 1064,\n      \"B.Cu\": 1345\n    },\n    \"vias\": 99,\n    \"PTH_holes\": 210,\n    \"NPTH_holes\": 2,\n    \"holes_total\": 212,\n    \"outline_segments\": 7,\n    \"fabrication_files\": 9\n  },\n  \"failed_checks\": []\n}\n",
+      "stderr": ""
+    }
+  ],
+  "native_DRC_report": "DRC.json",
+  "CAM_audit": "CAM_AUDIT.json",
+  "stencil_audit": "STENCIL_AUDIT.json",
+  "manufacturer_qualification": "Separate DFM status; no automatic approval implied."
+}

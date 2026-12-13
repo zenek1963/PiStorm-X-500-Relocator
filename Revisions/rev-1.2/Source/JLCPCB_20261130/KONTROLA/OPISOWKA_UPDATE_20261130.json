@@ -1,0 +1,327 @@
+{
+  "status": "PASS_SILKSCREEN_ONLY_UPDATE",
+  "date": "2026-11-30",
+  "project": "relocator",
+  "title": "PISTORM X 500 RELOCATOR",
+  "source_pcb": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/KiCad/PistormX500_Relocator.kicad_pcb",
+  "source_pcb_sha256": "f4e353083c1db6c79ee793b5e102323c3ab2cf17cdc36cba6441d804b5da5e7f",
+  "baseline_source_pcb_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "qualification_scope": "Only silkscreen export and preservation checks; no new full DFM or hardware qualification",
+  "prior_technology_status": "Wymaga akceptacji CAM JLCPCB",
+  "export_command": [
+    "kicad-cli",
+    "pcb",
+    "export",
+    "gerbers",
+    "--layers",
+    "F.Silkscreen,B.Silkscreen",
+    "--subtract-soldermask",
+    "--precision",
+    "6",
+    "--no-protel-ext",
+    "--output",
+    "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/cam_silk_work/relocator/exported_silk/",
+    "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/KiCad/PistormX500_Relocator.kicad_pcb"
+  ],
+  "exported_layers": [
+    "F.Silkscreen",
+    "B.Silkscreen"
+  ],
+  "native_net_copper_checks": {
+    "before": {
+      "counts": {
+        "nets": 97,
+        "tracks_vias": 2508,
+        "zones_and_fills": 2,
+        "pads_and_placement": 22,
+        "copper_graphics": 0,
+        "stackup": 2
+      },
+      "hashes": {
+        "nets": "e6411f061f396adfd1049944b784f618f059d3cc73b4130b08e9fe08e7594d96",
+        "tracks_vias": "ba75779ad8093208da79e9a12d78c555a88a64d874aa5a90ab07845af5098913",
+        "zones_and_fills": "71743d40139bac1c085646cf127e635752bdbba739c5915092e6aa3535e3bf09",
+        "pads_and_placement": "a12e2ece38bea2c2dac065b0a9e8375616b2d04fc43dc57a824b7c2eab280c3a",
+        "copper_graphics": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "stackup": "934580478146e3636bee34b0475aa3e9bc96fbd368919287530c3a0812a15d3f"
+      }
+    },
+    "after": {
+      "counts": {
+        "nets": 97,
+        "tracks_vias": 2508,
+        "zones_and_fills": 2,
+        "pads_and_placement": 22,
+        "copper_graphics": 0,
+        "stackup": 2
+      },
+      "hashes": {
+        "nets": "e6411f061f396adfd1049944b784f618f059d3cc73b4130b08e9fe08e7594d96",
+        "tracks_vias": "ba75779ad8093208da79e9a12d78c555a88a64d874aa5a90ab07845af5098913",
+        "zones_and_fills": "71743d40139bac1c085646cf127e635752bdbba739c5915092e6aa3535e3bf09",
+        "pads_and_placement": "a12e2ece38bea2c2dac065b0a9e8375616b2d04fc43dc57a824b7c2eab280c3a",
+        "copper_graphics": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "stackup": "934580478146e3636bee34b0475aa3e9bc96fbd368919287530c3a0812a15d3f"
+      }
+    },
+    "unchanged": true
+  },
+  "main_silkscreen_files": [
+    {
+      "path": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/Gerber/PistormX500_Relocator-B_Silkscreen.gbo",
+      "layer": "B",
+      "before_sha256": "d9e924bd72ac172ebed93398260e07e19d0daf17d9c6b061e2ba4cf3dac2044b",
+      "after_sha256": "27018ce8f4ddaab1fb0f0cf085af3b7fbc471d0b1df592e4c1b3a0f71872e3d3"
+    },
+    {
+      "path": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/Gerber/PistormX500_Relocator-F_Silkscreen.gto",
+      "layer": "F",
+      "before_sha256": "6576ca984d682638d4ba1551aff136d9e7b3d993c1ff4850fddd6003b3b28b8f",
+      "after_sha256": "fbd8d202d6d5c72844b12b0cd173500d6e4865efa085a0d34c2d65e70f7e92d3"
+    }
+  ],
+  "main_other_fabrication_sha256_unchanged": {
+    "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/Gerber/PistormX500_Relocator-B_Cu.gbl": "9f16553faec8c79d5c300137932e5d9683cbff8f1013a6980041431744143bd7",
+    "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/Gerber/PistormX500_Relocator-B_Mask.gbs": "3dcc6b4a748d3cb3b6f3f390f0a7c07f3530b87a04de09c2b330a4b3c329f0c8",
+    "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/Gerber/PistormX500_Relocator-Edge_Cuts.gm1": "56bcd75b374925e682ba4c127c7c4d554d655a0694c69ce46fa9019ac750eb95",
+    "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/Gerber/PistormX500_Relocator-F_Cu.gtl": "47b39bfb89e801d3190529c2dc6dcb10198afb0a96a17af7e542bc6648fc3ab5",
+    "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/Gerber/PistormX500_Relocator-F_Mask.gts": "ddedab6be7c23a9db974b43e962d90576a3b7e74b4e13a800ee7121f737f4a9e",
+    "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/Gerber/PistormX500_Relocator-NPTH.drl": "c719381d2c1b28d77f7efe78df6ef5320016d5945f31995667ffc1ca527c3cc1",
+    "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/Gerber/PistormX500_Relocator-PTH.drl": "76b5a870e132fcdfdaa112d1de9794c08825b091f6d6f1407a645f383460eba6"
+  },
+  "jlc_gerber_zip_checks": {
+    "PCB/PistormX500_Relokator_Gerber.zip": {
+      "before_zip_sha256": "dd20e06beedf0d670c0b862b055dd5b30278c3f395b5b461805ac73b586ade73",
+      "after_zip_sha256": "a2ab1a09c856c1d1349dd29d0252e8ec281fbb5a93a911bfc1e22f80158eb83e",
+      "changed_members": [
+        "PistormX500_Relocator-B_Silkscreen.gbr",
+        "PistormX500_Relocator-F_Silkscreen.gbr"
+      ],
+      "unchanged_members": [
+        "PistormX500_Relocator-B_Cu.gbr",
+        "PistormX500_Relocator-B_Mask.gbr",
+        "PistormX500_Relocator-Edge_Cuts.gbr",
+        "PistormX500_Relocator-F_Cu.gbr",
+        "PistormX500_Relocator-F_Mask.gbr",
+        "PistormX500_Relocator-NPTH.drl",
+        "PistormX500_Relocator-PTH.drl"
+      ],
+      "member_checks": {
+        "PistormX500_Relocator-B_Cu.gbr": {
+          "before": "d666d3e9bcd73f90b6ae686869523fe0f97544764d8b9c3d3eb945914304b9f7",
+          "after": "d666d3e9bcd73f90b6ae686869523fe0f97544764d8b9c3d3eb945914304b9f7",
+          "unchanged": true
+        },
+        "PistormX500_Relocator-B_Mask.gbr": {
+          "before": "2ce1b45c36804a455bb3b034009474caa9c650bcdccc36dc8759292325fb25b8",
+          "after": "2ce1b45c36804a455bb3b034009474caa9c650bcdccc36dc8759292325fb25b8",
+          "unchanged": true
+        },
+        "PistormX500_Relocator-B_Silkscreen.gbr": {
+          "before": "c8a2f3891c7d65a305d6418478e8d7dabd972abf988dfcf53887e49a43759855",
+          "after": "27018ce8f4ddaab1fb0f0cf085af3b7fbc471d0b1df592e4c1b3a0f71872e3d3",
+          "unchanged": false
+        },
+        "PistormX500_Relocator-Edge_Cuts.gbr": {
+          "before": "e402af29bdcd60275c525726a55298d4f8fbf0242e1db7cc24eb8670838a9e87",
+          "after": "e402af29bdcd60275c525726a55298d4f8fbf0242e1db7cc24eb8670838a9e87",
+          "unchanged": true
+        },
+        "PistormX500_Relocator-F_Cu.gbr": {
+          "before": "611c91c2365c63dfc22f61dd524e80931998d9d139608c7126dcc6a06ff79cea",
+          "after": "611c91c2365c63dfc22f61dd524e80931998d9d139608c7126dcc6a06ff79cea",
+          "unchanged": true
+        },
+        "PistormX500_Relocator-F_Mask.gbr": {
+          "before": "4e90336d36651089745f95d27e0bbd16936450ec87a073a20b2b8b82166c2d2d",
+          "after": "4e90336d36651089745f95d27e0bbd16936450ec87a073a20b2b8b82166c2d2d",
+          "unchanged": true
+        },
+        "PistormX500_Relocator-F_Silkscreen.gbr": {
+          "before": "87fa25c77ed05dae0e59467bc0fb542f94110bf4690496c8c64054bd692a58c6",
+          "after": "fbd8d202d6d5c72844b12b0cd173500d6e4865efa085a0d34c2d65e70f7e92d3",
+          "unchanged": false
+        },
+        "PistormX500_Relocator-NPTH.drl": {
+          "before": "1c8b76ade2aa457df6833e45d8be24c39df8b52649d5b82a8a4f0343107598a9",
+          "after": "1c8b76ade2aa457df6833e45d8be24c39df8b52649d5b82a8a4f0343107598a9",
+          "unchanged": true
+        },
+        "PistormX500_Relocator-PTH.drl": {
+          "before": "1f9601e66eaf422d1533919d4691ac9b053deffc7566be30ed144f8d4f859277",
+          "after": "1f9601e66eaf422d1533919d4691ac9b053deffc7566be30ed144f8d4f859277",
+          "unchanged": true
+        }
+      }
+    }
+  },
+  "protected_jlc_files_sha256_unchanged": {
+    "SZABLON/PistormX500_Relokator_Paste.zip": "2381f55174bbb65dc4ffa1373e20aad38825ffdd594e162623dcfff874854688",
+    "PCBA/PCBA_CZYTAJ_PL.txt": "086534dc63e0648b7b40260537abe3e3b9ed7febaf2de3d21cf6cdf1792891cd",
+    "PCBA/KONTROLA_ORIENTACJI.csv": "572561a8c166b1590905dba7508327068d7044e05fd73a80f652f3f74a1c1bca",
+    "PCBA/MONTAZ_RECZNY_I_OPCJONALNY.csv": "a77b80e9cf36c1e97ca1d893cd1cd1fdcd7ccbf629c4bec891a615fcf9d435ee",
+    "PCBA/PCBA_MANIFEST.json": "ec8a65b6471c13761e8b65b03eb5079137542bad0ea6c93faf2ce16e50cb17e7",
+    "PCBA/CPL_JLCPCB_SMT.csv": "b91855a47659bdf41a1af9c34efde3609b6cb3f88396ff308dabf40e8f7ffaa1",
+    "PCBA/BOM_JLCPCB_SMT.csv": "add5c3128837cfdd4b60d2c00206331ca8c304a066bac31b9721335386db1733",
+    "PCBA/OBSADA_PELNA_REFERENCJA.csv": "1a46c56552cc09fe04e346cc00382211953458c293aa91fec8ae502393306511",
+    "PCBA/SHA256SUMS_PCBA.txt": "c4711440dc6d6d1949ae2f48cc6057b3a807cb1699cd3ba98e3d7127e5e41584",
+    "PCBA/DOBOR_CZESCI_STATUS.csv": "12ad51407de621f7ebd4ef530f58ac79d74873e8d1c8d9174756e34309827db2",
+    "KONTROLA/Mapy_wiercen/STENCIL_PistormX500_Relocator-job.gbrjob": "99f953aa3258fd7e3f28a5a5e13f498bfd6aa0dde2c955613597f6dc408c4897",
+    "KONTROLA/Mapy_wiercen/PistormX500_Relocator-job.gbrjob": "cd239948e302ab4388d2ca878e6651f0c56b3495c1c98aa1256b4d3b19392077",
+    "KONTROLA/Mapy_wiercen/PistormX500_Relocator-NPTH-drl_map.svg": "0ef4715db0b35d5b032bc0c39c26c14cd0444d2bb41fa268fd3477681dbe59e8",
+    "KONTROLA/Mapy_wiercen/PistormX500_Relocator-PTH-drl_map.svg": "2c64edb47dfdec60f7f5a5b3b325264d32ccf8ee73854527c30c96ca5e923195",
+    "PCBA/REFERENCJA/NATIVE_ASSEMBLY_DATA.json": "c601b0057ce3f9ab18dcbbac3c14fdd8635dd234ab974948cd9a4f2f6e97bde8",
+    "PCBA/REFERENCJA/ELEMENTY_PCB_BEZ_MONTAZU.csv": "0a40387a41790e7daade3947ab6fa1a18838cc0df52dc10dc07cb0dbace1f50d",
+    "PCBA/REFERENCJA/NATIVE_KICAD_POS_ANCHORS_NOT_FOR_IMPORT.csv": "6b3ba3dc3959ead9a7306736e1ace3c791bb3707c844793f104d3c0b45704298"
+  },
+  "stencil_preserved_byte_identical": true,
+  "1200_cleaned_stencil_preserved": false,
+  "csv_bom_cpl_and_all_pcba_files_preserved_byte_identical": true,
+  "historical_reports_moved_without_byte_changes": [
+    "PCBA_VALIDATION_REPORT.json",
+    "SOURCE_AND_DRC.json",
+    "ZRODLO.json",
+    "PCBA_ALL_PROJECTS_MANIFEST.json",
+    "CAM_AUDIT.json",
+    "STENCIL_AUDIT.json",
+    "DRC.json",
+    "CAM_EXPORT_REPORT.json",
+    "CAM_SOURCE_SPEC.json"
+  ],
+  "history_archive": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/Historia/JLCPCB_20261126_PRZED_OPISOWKA.zip",
+  "history_archive_sha256": "7ab69d5116344917664793b687943c8ff94a43ba66ce48e9fa4e7e3492edd3c1",
+  "ibom_refreshed_from": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/iBOM/PistormX500_Relokator_REV1_2_iBOM.html",
+  "ibom_sha256": "f37f6e2811a85a2d6ab8fa5b34a530404ac1ef8bf7a8909223e1aa72284675e4",
+  "changed_files_relative_to_jlc_folder": [
+    {
+      "path": "00_CZYTAJ_PRZED_ZAMOWIENIEM.txt",
+      "before_sha256": "fe95a0dc2b1c2db1a410343ebeb2f91e5e44b869985618f09de4c287dc50fada",
+      "after_sha256": "b39e3ee9e5049bb93cb99891f37ea41954e929a9d346186d4fe7ac9241ab8194"
+    },
+    {
+      "path": "00_START.html",
+      "before_sha256": "63ff578c7ed8c471556402b016ce0d12732c47e5bf0ad63a792af5cd22bd5467",
+      "after_sha256": "e53384c6754ea801be4dff522533f18e4c49a2d091c296bbcdd88325d4e12e97"
+    },
+    {
+      "path": "DOKUMENTACJA_JLCPCB/00_STATUS_DOKUMENTACJI.txt",
+      "before_sha256": null,
+      "after_sha256": "20aa43ca458a9c84c56736696fabf942e3062426e5d0c4ad1d1d04fc67ac7bbf"
+    },
+    {
+      "path": "KONTROLA/CAM_AUDIT.json",
+      "before_sha256": "25e0fa8c6e7de342f981dd805829c538b9a0d8821a78db57a0a2df908d67901a",
+      "after_sha256": null
+    },
+    {
+      "path": "KONTROLA/CAM_EXPORT_REPORT.json",
+      "before_sha256": "ec3332861221d8a0d92dba9fa0c8e86fc2b0f48908d216a15a3788e9a31a4601",
+      "after_sha256": null
+    },
+    {
+      "path": "KONTROLA/CAM_SOURCE_SPEC.json",
+      "before_sha256": "d5745f9e0258171b3d1c84f02d5bed5028434916363efcbadc83dd6012408e57",
+      "after_sha256": null
+    },
+    {
+      "path": "KONTROLA/DRC.json",
+      "before_sha256": "e883df9207f73eee9a1fb6dc6b56afea1acb10de7b6691d1af5e9699e9feab2a",
+      "after_sha256": null
+    },
+    {
+      "path": "KONTROLA/HISTORIA_20261126/00_STATUS_HISTORYCZNY.txt",
+      "before_sha256": null,
+      "after_sha256": "2f369353839183d9b66df8315a792439dc4bc74df3771a93bfd18f995a31108f"
+    },
+    {
+      "path": "KONTROLA/HISTORIA_20261126/CAM_AUDIT.json",
+      "before_sha256": null,
+      "after_sha256": "25e0fa8c6e7de342f981dd805829c538b9a0d8821a78db57a0a2df908d67901a"
+    },
+    {
+      "path": "KONTROLA/HISTORIA_20261126/CAM_EXPORT_REPORT.json",
+      "before_sha256": null,
+      "after_sha256": "ec3332861221d8a0d92dba9fa0c8e86fc2b0f48908d216a15a3788e9a31a4601"
+    },
+    {
+      "path": "KONTROLA/HISTORIA_20261126/CAM_SOURCE_SPEC.json",
+      "before_sha256": null,
+      "after_sha256": "d5745f9e0258171b3d1c84f02d5bed5028434916363efcbadc83dd6012408e57"
+    },
+    {
+      "path": "KONTROLA/HISTORIA_20261126/DRC.json",
+      "before_sha256": null,
+      "after_sha256": "e883df9207f73eee9a1fb6dc6b56afea1acb10de7b6691d1af5e9699e9feab2a"
+    },
+    {
+      "path": "KONTROLA/HISTORIA_20261126/PCBA_ALL_PROJECTS_MANIFEST.json",
+      "before_sha256": null,
+      "after_sha256": "9b3e6c9dec53c53ff975086fb2984b4dd0b94dea7f228f9ae39eb431a05c1e83"
+    },
+    {
+      "path": "KONTROLA/HISTORIA_20261126/PCBA_VALIDATION_REPORT.json",
+      "before_sha256": null,
+      "after_sha256": "1e5ba7f808531ceb5147853c3ba15ac80392bb965f9ee81876c141b5552b4b36"
+    },
+    {
+      "path": "KONTROLA/HISTORIA_20261126/SOURCE_AND_DRC.json",
+      "before_sha256": null,
+      "after_sha256": "c0520cbe8540e681d76c3df43e5c002237a928422e74c62fd225a7078c125baa"
+    },
+    {
+      "path": "KONTROLA/HISTORIA_20261126/STENCIL_AUDIT.json",
+      "before_sha256": null,
+      "after_sha256": "ab49e226cd10b327c2e45f894aa21c48683bb7b6ad1b2f69fcc4639973246f27"
+    },
+    {
+      "path": "KONTROLA/HISTORIA_20261126/ZRODLO.json",
+      "before_sha256": null,
+      "after_sha256": "db5bb3c9b86f7a960ef41ddeeaa08b4515959b852eb17edc2551f91e591164dd"
+    },
+    {
+      "path": "KONTROLA/PCBA_ALL_PROJECTS_MANIFEST.json",
+      "before_sha256": "9b3e6c9dec53c53ff975086fb2984b4dd0b94dea7f228f9ae39eb431a05c1e83",
+      "after_sha256": null
+    },
+    {
+      "path": "KONTROLA/PCBA_VALIDATION_REPORT.json",
+      "before_sha256": "1e5ba7f808531ceb5147853c3ba15ac80392bb965f9ee81876c141b5552b4b36",
+      "after_sha256": null
+    },
+    {
+      "path": "KONTROLA/SOURCE_AND_DRC.json",
+      "before_sha256": "c0520cbe8540e681d76c3df43e5c002237a928422e74c62fd225a7078c125baa",
+      "after_sha256": null
+    },
+    {
+      "path": "KONTROLA/STENCIL_AUDIT.json",
+      "before_sha256": "ab49e226cd10b327c2e45f894aa21c48683bb7b6ad1b2f69fcc4639973246f27",
+      "after_sha256": null
+    },
+    {
+      "path": "KONTROLA/ZRODLO.json",
+      "before_sha256": "db5bb3c9b86f7a960ef41ddeeaa08b4515959b852eb17edc2551f91e591164dd",
+      "after_sha256": null
+    },
+    {
+      "path": "PCB/PistormX500_Relokator_Gerber.zip",
+      "before_sha256": "dd20e06beedf0d670c0b862b055dd5b30278c3f395b5b461805ac73b586ade73",
+      "after_sha256": "a2ab1a09c856c1d1349dd29d0252e8ec281fbb5a93a911bfc1e22f80158eb83e"
+    },
+    {
+      "path": "PODGLAD_iBOM.html",
+      "before_sha256": "c5c44b3734c54d197274e34037f48378ae4da68d23c5f98695969c5ade0da3e8",
+      "after_sha256": "f37f6e2811a85a2d6ab8fa5b34a530404ac1ef8bf7a8909223e1aa72284675e4"
+    },
+    {
+      "path": "KONTROLA/OPISOWKA_UPDATE_20261130.json",
+      "action": "create_current_audit"
+    },
+    {
+      "path": "MANIFEST_PLIKOW.json",
+      "action": "regenerate_current_hashes"
+    }
+  ],
+  "current_directory": "JLCPCB_20261130",
+  "previous_directory": "JLCPCB_20261126"
+}

@@ -1,0 +1,5 @@
+Skrypty tylko odczytują projekt i zapisują raport JSON.
+Wymagają Pythona z modułem pcbnew (KiCad 9) oraz dla CAM biblioteki gerbonara.
+Parametry wejściowe i przykłady opcji są dostępne przez --help.
+Porównanie z bazą wymaga rozpakowania poprzedniego projektu z Historia.
+Komendy eksportu wykonane dla tego wydania zapisano w Kontrola/Eksport_i_kontrola_CAM.json.

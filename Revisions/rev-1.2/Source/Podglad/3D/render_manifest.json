@@ -1,0 +1,197 @@
+{
+  "project": "PISTORM X 500 RELOCATOR",
+  "model_id": "relocator",
+  "source_pcb": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/projects/relocator/KiCad/PistormX500_Relocator.kicad_pcb",
+  "source_sha256": "f4e353083c1db6c79ee793b5e102323c3ab2cf17cdc36cba6441d804b5da5e7f",
+  "donor_scene": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/500_relocator/PiStormX500_Relocator_REV1_2_3D.kicad_pcb",
+  "donor_scene_sha256": "2dc199f175589fc1c2cbd7b0428f6a2e0247dda93f6eb340f48fe6a86e04c4d7",
+  "scene": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/podglady_3d/relocator/PISTORM_X_500_RELOCATOR_OPISOWKA_FINAL_3D_ONLY.kicad_pcb",
+  "scene_sha256": "ffa8db62752782240895591140f9b8f1425c68c768e33ce4c60caca8d89eb6b4",
+  "geometry_electrical_data_pads_footprint_placement_and_artwork_unchanged": true,
+  "changes": "3D model references and prior presentation stackup only; no source PCB modification.",
+  "models": [
+    {
+      "reference": "C1",
+      "model": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "source_model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C10",
+      "model": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "source_model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C2",
+      "model": "${KIPRJMOD}/models/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step",
+      "model_sha256": "eb8dd8439d7308bedc45f035fb97ba75c9c8db4ae2913256dfb99050e00be2f0",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step",
+      "source_model_sha256": "eb8dd8439d7308bedc45f035fb97ba75c9c8db4ae2913256dfb99050e00be2f0"
+    },
+    {
+      "reference": "C3",
+      "model": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "source_model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C4",
+      "model": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "source_model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C5",
+      "model": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "source_model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C6",
+      "model": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "source_model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C7",
+      "model": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "source_model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C8",
+      "model": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "source_model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C9",
+      "model": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "source_model_sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "J1",
+      "model": "${KIPRJMOD}/models/Custom_A500/DIP64_Open_Precision_Rows_P2.54_W22.86_Illustrative.wrl",
+      "model_sha256": "ade6053c561e4215bce8ed821fd6f55a71013ec527f9c56268e9bdf58a2894f1",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Custom_A500/DIP64_Open_Precision_Rows_P2.54_W22.86_Illustrative.wrl",
+      "source_model_sha256": "ade6053c561e4215bce8ed821fd6f55a71013ec527f9c56268e9bdf58a2894f1"
+    },
+    {
+      "reference": "J2",
+      "model": "${KIPRJMOD}/models/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x20_P2.54mm_Vertical.wrl",
+      "model_sha256": "f962eac1ed2e8bd4f18f794110047455cbd8056419cbd2b9a94e09a8bdc60158",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x20_P2.54mm_Vertical.wrl",
+      "source_model_sha256": "f962eac1ed2e8bd4f18f794110047455cbd8056419cbd2b9a94e09a8bdc60158"
+    },
+    {
+      "reference": "R1",
+      "model": "${KIPRJMOD}/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "model_sha256": "8ba82403df18104f827f786ef794d9852912dc437e77b62258dc3e6ffe33c5f6",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "source_model_sha256": "8ba82403df18104f827f786ef794d9852912dc437e77b62258dc3e6ffe33c5f6"
+    },
+    {
+      "reference": "R2",
+      "model": "${KIPRJMOD}/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "model_sha256": "8ba82403df18104f827f786ef794d9852912dc437e77b62258dc3e6ffe33c5f6",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "source_model_sha256": "8ba82403df18104f827f786ef794d9852912dc437e77b62258dc3e6ffe33c5f6"
+    },
+    {
+      "reference": "U1",
+      "model": "${KIPRJMOD}/models/Package_QFP.3dshapes/TQFP-100_14x14mm_P0.5mm.wrl",
+      "model_sha256": "90c80aa0b6c92e78150c007ad67241a85932133b7f705b8e5a7f85b6f0a11d7f",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Package_QFP.3dshapes/TQFP-100_14x14mm_P0.5mm.wrl",
+      "source_model_sha256": "90c80aa0b6c92e78150c007ad67241a85932133b7f705b8e5a7f85b6f0a11d7f"
+    },
+    {
+      "reference": "U2",
+      "model": "${KIPRJMOD}/models/Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+      "model_sha256": "0660db668a3a32b983ec7b1527316a990bb26bea8773d43e2522b7f80d0f4a1f",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+      "source_model_sha256": "0660db668a3a32b983ec7b1527316a990bb26bea8773d43e2522b7f80d0f4a1f"
+    },
+    {
+      "reference": "U4",
+      "model": "${KIPRJMOD}/models/Package_SO.3dshapes/TSOP-I-48_18.4x12mm_P0.5mm.wrl",
+      "model_sha256": "b32308968ffd4e0f1977f9dbfbae4265f538e8c4b56d8e82ca2478104c3d4b55",
+      "source_model": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/reference_3d/PISTORM_X_3D_AKTUALNE_X600_R12/KICAD_TYLKO_PODGLAD/models/Package_SO.3dshapes/TSOP-I-48_18.4x12mm_P0.5mm.wrl",
+      "source_model_sha256": "b32308968ffd4e0f1977f9dbfbae4265f538e8c4b56d8e82ca2478104c3d4b55"
+    }
+  ],
+  "footprints_without_3d_body": [
+    "H1",
+    "H2",
+    "J3",
+    "J4",
+    "JP2"
+  ],
+  "assembly": "Retains the previous scene population. AMS1117 SOT-223 and tantalum C2 follow the canonical 500/relocator PCB. Custom connector geometry remains illustrative.",
+  "render_settings": {
+    "native_renderer": "KiCad CLI",
+    "quality": "basic",
+    "floor": true,
+    "background": "transparent",
+    "rotate": "28,0,-18",
+    "zoom": 1.1,
+    "target_actual_resolution": [
+      1600,
+      1208
+    ]
+  },
+  "outputs": [
+    {
+      "side": "top",
+      "filename": "PISTORM_X_500_RELOCATOR_OPISOWKA_FINAL_TOP_3D.png",
+      "path": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/podglady_3d/relocator/PISTORM_X_500_RELOCATOR_OPISOWKA_FINAL_TOP_3D.png",
+      "requested_cli_size": [
+        1616,
+        1232
+      ],
+      "actual_size": [
+        1600,
+        1208
+      ],
+      "rgba_alpha_bbox": [
+        53,
+        0,
+        1600,
+        1184
+      ],
+      "bytes": 597816,
+      "sha256": "eab871d85df4806b0c9943b5eaa342d778781925be9cb9e4272d0af041a1e24e"
+    },
+    {
+      "side": "bottom",
+      "filename": "PISTORM_X_500_RELOCATOR_OPISOWKA_FINAL_BOTTOM_3D.png",
+      "path": "/workspace/scratch/4ef0d624887b/pistorm_silk_final_20261130/podglady_3d/relocator/PISTORM_X_500_RELOCATOR_OPISOWKA_FINAL_BOTTOM_3D.png",
+      "requested_cli_size": [
+        1616,
+        1232
+      ],
+      "actual_size": [
+        1600,
+        1208
+      ],
+      "rgba_alpha_bbox": [
+        0,
+        0,
+        1576,
+        1184
+      ],
+      "bytes": 561705,
+      "sha256": "fc0f93861dcad6be148bc2dff397452fcb82a8465eb2632a29d32bf0806cc0c0"
+    }
+  ]
+}

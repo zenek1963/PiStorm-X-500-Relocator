@@ -1,0 +1,2244 @@
+{
+  "audit_utc": "2026-11-24T14:57:56.224006+00:00",
+  "baseline": "pistormx500_relocator/release_REV1_1/KiCad/PistormX500_Relocator.kicad_pcb",
+  "baseline_sha256": "65c1f9f0ea709a11ee4cfc8e3e59baeefa89f8e71837c017d3d3e3aede870252",
+  "board": "pistormx500_ams1117/KiCad/PistormX500_Relocator.kicad_pcb",
+  "board_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "kicad_version": "9.0.2",
+  "checks": {
+    "approved_baseline_hash_matches": true,
+    "only_U3_footprint_removed": true,
+    "one_AMS1117_regulator": true,
+    "U2_all_four_pad_nets_correct": true,
+    "U2_SOT223_tab_pin2_footprint": true,
+    "C2_positive_pad1_to_3V3": true,
+    "C2_caseA_tantalum_footprint": true,
+    "C2_22uF_10V_value": true,
+    "C1_input_capacitor_pinmap_preserved": true,
+    "authorized_graphic_edits_have_no_electrical_pads": true,
+    "all_unrelated_footprints_pads_nets_fixed": true,
+    "all_non_power_tracks_and_vias_exactly_preserved": true,
+    "all_board_edges_arcs_and_cutouts_exactly_preserved": true,
+    "layer_count_preserved": true,
+    "board_thickness_preserved": true,
+    "project_rules_and_exclusions_byte_identical": true,
+    "added_copper_zones_on_3V3_only": true,
+    "original_zone_UUIDs_and_nets_retained": true,
+    "no_independent_obsolete_U3_silkscreen": true,
+    "source_bytes_not_modified_by_audit": true
+  },
+  "limitations": "This comparison does not measure regulator temperature or load. Full native DRC is required for all copper connectivity/clearance and schematic parity.",
+  "authorized_graphic_edits": {},
+  "unrelated_footprint_changes": {},
+  "component_changes": {
+    "C1": {
+      "before": {
+        "position_nm": [
+          223583500,
+          117473836
+        ],
+        "layer": 2,
+        "orientation_deg": 180.0,
+        "value": "10u",
+        "library_id": "PiStormX500_Local:C1_C_0805_2012Metric",
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "position_nm": [
+              224533500,
+              117473836
+            ],
+            "size_nm": [
+              1000000,
+              1450000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "position_nm": [
+              222633500,
+              117473836
+            ],
+            "size_nm": [
+              1000000,
+              1450000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          }
+        ]
+      },
+      "after": {
+        "position_nm": [
+          223583500,
+          117473836
+        ],
+        "layer": 2,
+        "orientation_deg": 180.0,
+        "value": "10u",
+        "library_id": "PiStormX500_Local:C1_C_0805_2012Metric",
+        "pads": [
+          {
+            "number": "1",
+            "net": "+5V",
+            "position_nm": [
+              224533500,
+              117473836
+            ],
+            "size_nm": [
+              1000000,
+              1450000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "position_nm": [
+              222633500,
+              117473836
+            ],
+            "size_nm": [
+              1000000,
+              1450000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          }
+        ]
+      }
+    },
+    "C2": {
+      "before": {
+        "position_nm": [
+          219773500,
+          114298836
+        ],
+        "layer": 2,
+        "orientation_deg": -90.0,
+        "value": "10u",
+        "library_id": "PiStormX500_Local:C2_C_0805_2012Metric",
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "position_nm": [
+              219773500,
+              113348836
+            ],
+            "size_nm": [
+              1000000,
+              1450000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 270.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "position_nm": [
+              219773500,
+              115248836
+            ],
+            "size_nm": [
+              1000000,
+              1450000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 270.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          }
+        ]
+      },
+      "after": {
+        "position_nm": [
+          219773500,
+          115200000
+        ],
+        "layer": 2,
+        "orientation_deg": -90.0,
+        "value": "22uF 10V",
+        "library_id": "PiStormX500_Local:C2_CP_EIA-3216-18_Kemet-A",
+        "pads": [
+          {
+            "number": "1",
+            "net": "+3.3V",
+            "position_nm": [
+              219773500,
+              113847500
+            ],
+            "size_nm": [
+              1415000,
+              1390000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 270.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "position_nm": [
+              219773500,
+              116552500
+            ],
+            "size_nm": [
+              1415000,
+              1390000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 270.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          }
+        ]
+      }
+    },
+    "U2": {
+      "before": {
+        "position_nm": [
+          223583500,
+          114298836
+        ],
+        "layer": 2,
+        "orientation_deg": 180.0,
+        "value": "SPX3819M5-L-3-3",
+        "library_id": "PiStormX500_Local:U2_SOT-23-5",
+        "pads": [
+          {
+            "number": "5",
+            "net": "+3.3V",
+            "position_nm": [
+              222446000,
+              113348836
+            ],
+            "size_nm": [
+              1325000,
+              600000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "1",
+            "net": "+5V",
+            "position_nm": [
+              224721000,
+              113348836
+            ],
+            "size_nm": [
+              1325000,
+              600000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "3",
+            "net": "+5V",
+            "position_nm": [
+              224721000,
+              115248836
+            ],
+            "size_nm": [
+              1325000,
+              600000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "2",
+            "net": "GND",
+            "position_nm": [
+              224721000,
+              114298836
+            ],
+            "size_nm": [
+              1325000,
+              600000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "4",
+            "net": "unconnected-(U2-BP-Pad4)",
+            "position_nm": [
+              222446000,
+              115248836
+            ],
+            "size_nm": [
+              1325000,
+              600000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          }
+        ]
+      },
+      "after": {
+        "position_nm": [
+          222300000,
+          109000000
+        ],
+        "layer": 2,
+        "orientation_deg": 180.0,
+        "value": "AMS1117-3.3",
+        "library_id": "PiStormX500_Local:U2_SOT-223-3_TabPin2",
+        "pads": [
+          {
+            "number": "2",
+            "net": "+3.3V",
+            "position_nm": [
+              219150000,
+              109000000
+            ],
+            "size_nm": [
+              2000000,
+              3800000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "2",
+            "net": "+3.3V",
+            "position_nm": [
+              225450000,
+              109000000
+            ],
+            "size_nm": [
+              2000000,
+              1500000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "3",
+            "net": "+5V",
+            "position_nm": [
+              225450000,
+              111300000
+            ],
+            "size_nm": [
+              2000000,
+              1500000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "1",
+            "net": "GND",
+            "position_nm": [
+              225450000,
+              106700000
+            ],
+            "size_nm": [
+              2000000,
+              1500000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 4,
+            "attribute": 1,
+            "orientation_deg": 180.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          }
+        ]
+      }
+    },
+    "U3": {
+      "before": {
+        "position_nm": [
+          223600000,
+          108800000
+        ],
+        "layer": 2,
+        "orientation_deg": 0.0,
+        "value": "XC6206PxxxMR",
+        "library_id": "PiStormX500_Local:U3_SOT-23",
+        "pads": [
+          {
+            "number": "2",
+            "net": "+3.3V",
+            "position_nm": [
+              222600000,
+              107850000
+            ],
+            "size_nm": [
+              900000,
+              800000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 1,
+            "attribute": 1,
+            "orientation_deg": 0.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "3",
+            "net": "+5V",
+            "position_nm": [
+              224600000,
+              108800000
+            ],
+            "size_nm": [
+              900000,
+              800000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 1,
+            "attribute": 1,
+            "orientation_deg": 0.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          },
+          {
+            "number": "1",
+            "net": "GND",
+            "position_nm": [
+              222600000,
+              109750000
+            ],
+            "size_nm": [
+              900000,
+              800000
+            ],
+            "drill_nm": [
+              0,
+              0
+            ],
+            "shape": 1,
+            "attribute": 1,
+            "orientation_deg": 0.0,
+            "layers": [
+              2,
+              3,
+              15
+            ]
+          }
+        ]
+      },
+      "after": null
+    }
+  },
+  "non_power_copper_comparison": {
+    "equal": true,
+    "old_count": 2272,
+    "new_count": 2272,
+    "removed": [],
+    "added": []
+  },
+  "power_copper_changes": {
+    "equal": false,
+    "old_count": 248,
+    "new_count": 236,
+    "removed": [
+      {
+        "end_nm": [
+          223657003,
+          114298836
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          223583500,
+          114372339
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          223583500,
+          116141500
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          223583500,
+          114372339
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          223611645,
+          112931145
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          223202500,
+          112522000
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          223611645,
+          114344194
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          221659194,
+          114344194
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          223202500,
+          112522000
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          222600000,
+          111919500
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          224721000,
+          114298836
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          223657003,
+          114298836
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          223611645,
+          114344194
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          223611645,
+          112931145
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          222600000,
+          111919500
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          222600000,
+          109750000
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          225211317,
+          113348836
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224721000,
+          113348836
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          224721000,
+          117286336
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224533500,
+          117473836
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          226060000,
+          114400153
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          225211317,
+          115248836
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          224155000,
+          112059122
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224155000,
+          111125000
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          226060000,
+          114400153
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          226060000,
+          114197519
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          225211317,
+          115248836
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224721000,
+          115248836
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          224600000,
+          110680000
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224155000,
+          111125000
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          226060000,
+          114197519
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          225211317,
+          113348836
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          224721000,
+          113348836
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224721000,
+          112625122
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          224721000,
+          117286336
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224721000,
+          115248836
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          224354107,
+          112258229
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224155000,
+          112059122
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          224721000,
+          112625122
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224354107,
+          112258229
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          224600000,
+          110680000
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224600000,
+          108800000
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          222446000,
+          113348836
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+3.3V",
+        "start_nm": [
+          219773500,
+          113348836
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          221200000,
+          113348836
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+3.3V",
+        "start_nm": [
+          221200000,
+          107850000
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          222600000,
+          107850000
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+3.3V",
+        "start_nm": [
+          221200000,
+          107850000
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          219773500,
+          113348836
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+3.3V",
+        "start_nm": [
+          219391164,
+          113348836
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          219391164,
+          113348836
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+3.3V",
+        "start_nm": [
+          217739500,
+          115000500
+        ],
+        "width_nm": 400000
+      }
+    ],
+    "added": [
+      {
+        "drill_nm": 400000,
+        "kind": "via",
+        "layers": [
+          0,
+          2
+        ],
+        "net": "GND",
+        "position_nm": [
+          224800000,
+          104150000
+        ],
+        "type": 3,
+        "width_B_nm": 800000,
+        "width_F_nm": 800000
+      },
+      {
+        "end_nm": [
+          225450000,
+          106700000
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          225450000,
+          104800000
+        ],
+        "width_nm": 600000
+      },
+      {
+        "end_nm": [
+          225450000,
+          104800000
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          224800000,
+          104150000
+        ],
+        "width_nm": 600000
+      },
+      {
+        "end_nm": [
+          220694800,
+          117473800
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          219773500,
+          116552500
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          222633500,
+          117473800
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "GND",
+        "start_nm": [
+          220694800,
+          117473800
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          225450000,
+          116557300
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224533500,
+          117473800
+        ],
+        "width_nm": 600000
+      },
+      {
+        "end_nm": [
+          225450000,
+          111300000
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224530000,
+          111300000
+        ],
+        "width_nm": 600000
+      },
+      {
+        "end_nm": [
+          224530000,
+          111300000
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          224155000,
+          111125000
+        ],
+        "width_nm": 600000
+      },
+      {
+        "end_nm": [
+          225450000,
+          116557300
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+5V",
+        "start_nm": [
+          225450000,
+          111300000
+        ],
+        "width_nm": 600000
+      },
+      {
+        "end_nm": [
+          218620500,
+          115000500
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+3.3V",
+        "start_nm": [
+          217739500,
+          115000500
+        ],
+        "width_nm": 400000
+      },
+      {
+        "end_nm": [
+          219773500,
+          109623500
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+3.3V",
+        "start_nm": [
+          219150000,
+          109000000
+        ],
+        "width_nm": 800000
+      },
+      {
+        "end_nm": [
+          225450000,
+          109000000
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+3.3V",
+        "start_nm": [
+          219150000,
+          109000000
+        ],
+        "width_nm": 800000
+      },
+      {
+        "end_nm": [
+          219773500,
+          113847500
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+3.3V",
+        "start_nm": [
+          219773500,
+          109623500
+        ],
+        "width_nm": 800000
+      },
+      {
+        "end_nm": [
+          219773500,
+          113847500
+        ],
+        "kind": "PCB_TRACK",
+        "layer": 2,
+        "net": "+3.3V",
+        "start_nm": [
+          218620500,
+          115000500
+        ],
+        "width_nm": 400000
+      }
+    ]
+  },
+  "power_change_endpoint_bounds_mm": [
+    [
+      217.7395,
+      104.15
+    ],
+    [
+      226.06,
+      117.473836
+    ]
+  ],
+  "outline_comparison": {
+    "equal": true,
+    "old_count": 7,
+    "new_count": 7,
+    "removed": [],
+    "added": []
+  },
+  "project_sha256": {
+    "before": "3c870d83aec6eba38cbcc3b3a2ba4197be2aea245da2edcdcc522f726c1dbc94",
+    "after": "3c870d83aec6eba38cbcc3b3a2ba4197be2aea245da2edcdcc522f726c1dbc94"
+  },
+  "zones": {
+    "before": [
+      {
+        "uuid": "00000000-0000-0000-0000-000061008e0c",
+        "name": "",
+        "net": "GND",
+        "layers": [
+          0,
+          2
+        ],
+        "rule_area": false,
+        "filled": true,
+        "outline_area_mm2": 4636.1895,
+        "filled_area_mm2_all_layers": 4765.525767
+      }
+    ],
+    "after": [
+      {
+        "uuid": "00000000-0000-0000-0000-000061008e0c",
+        "name": "",
+        "net": "GND",
+        "layers": [
+          0,
+          2
+        ],
+        "rule_area": false,
+        "filled": true,
+        "outline_area_mm2": 4636.1895,
+        "filled_area_mm2_all_layers": 4669.017033
+      },
+      {
+        "uuid": "a2cc7cba-9320-407a-aa8b-21b751b8ff2d",
+        "name": "AMS1117 output heat spread +3.3V",
+        "net": "+3.3V",
+        "layers": [
+          2
+        ],
+        "rule_area": false,
+        "filled": true,
+        "outline_area_mm2": 104.96,
+        "filled_area_mm2_all_layers": 104.133364
+      }
+    ]
+  },
+  "new_heat_zones": [
+    {
+      "uuid": "a2cc7cba-9320-407a-aa8b-21b751b8ff2d",
+      "name": "AMS1117 output heat spread +3.3V",
+      "net": "+3.3V",
+      "layers": [
+        2
+      ],
+      "rule_area": false,
+      "filled": true,
+      "outline_area_mm2": 104.96,
+      "filled_area_mm2_all_layers": 104.133364
+    }
+  ],
+  "connector_pinmaps": {
+    "H1": [
+      {
+        "number": "",
+        "net": "",
+        "position_mm": [
+          239.705,
+          98.195
+        ]
+      }
+    ],
+    "H2": [
+      {
+        "number": "",
+        "net": "",
+        "position_mm": [
+          239.705,
+          156.195
+        ]
+      }
+    ],
+    "J1": [
+      {
+        "number": "1",
+        "net": "/D4",
+        "position_mm": [
+          154.94,
+          124.46
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/D3",
+        "position_mm": [
+          157.48,
+          124.46
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/D2",
+        "position_mm": [
+          160.02,
+          124.46
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/D1",
+        "position_mm": [
+          162.56,
+          124.46
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/D0",
+        "position_mm": [
+          165.1,
+          124.46
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/_AS",
+        "position_mm": [
+          167.64,
+          124.46
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/_UDS",
+        "position_mm": [
+          170.18,
+          124.46
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/_LDS",
+        "position_mm": [
+          172.72,
+          124.46
+        ]
+      },
+      {
+        "number": "9",
+        "net": "/RW",
+        "position_mm": [
+          175.26,
+          124.46
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/_DTACK",
+        "position_mm": [
+          177.8,
+          124.46
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/_BG",
+        "position_mm": [
+          180.34,
+          124.46
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/_BGACK",
+        "position_mm": [
+          182.88,
+          124.46
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/_BR",
+        "position_mm": [
+          185.42,
+          124.46
+        ]
+      },
+      {
+        "number": "14",
+        "net": "+5V",
+        "position_mm": [
+          187.96,
+          124.46
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/CLK7",
+        "position_mm": [
+          190.5,
+          124.46
+        ]
+      },
+      {
+        "number": "16",
+        "net": "GND",
+        "position_mm": [
+          193.04,
+          124.46
+        ]
+      },
+      {
+        "number": "17",
+        "net": "/_HALT",
+        "position_mm": [
+          195.58,
+          124.46
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/_RST",
+        "position_mm": [
+          198.12,
+          124.46
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/_VMA",
+        "position_mm": [
+          200.66,
+          124.46
+        ]
+      },
+      {
+        "number": "20",
+        "net": "/E",
+        "position_mm": [
+          203.2,
+          124.46
+        ]
+      },
+      {
+        "number": "21",
+        "net": "/_VPA",
+        "position_mm": [
+          205.74,
+          124.46
+        ]
+      },
+      {
+        "number": "22",
+        "net": "/_BERR",
+        "position_mm": [
+          208.28,
+          124.46
+        ]
+      },
+      {
+        "number": "23",
+        "net": "/_IPL2",
+        "position_mm": [
+          210.82,
+          124.46
+        ]
+      },
+      {
+        "number": "24",
+        "net": "/_IPL1",
+        "position_mm": [
+          213.36,
+          124.46
+        ]
+      },
+      {
+        "number": "25",
+        "net": "/_IPL0",
+        "position_mm": [
+          215.9,
+          124.46
+        ]
+      },
+      {
+        "number": "26",
+        "net": "unconnected-(J1-FC2-Pad26)",
+        "position_mm": [
+          218.44,
+          124.46
+        ]
+      },
+      {
+        "number": "27",
+        "net": "unconnected-(J1-FC1-Pad27)",
+        "position_mm": [
+          220.98,
+          124.46
+        ]
+      },
+      {
+        "number": "28",
+        "net": "unconnected-(J1-FC0-Pad28)",
+        "position_mm": [
+          223.52,
+          124.46
+        ]
+      },
+      {
+        "number": "29",
+        "net": "/A1",
+        "position_mm": [
+          226.06,
+          124.46
+        ]
+      },
+      {
+        "number": "30",
+        "net": "/A2",
+        "position_mm": [
+          228.6,
+          124.46
+        ]
+      },
+      {
+        "number": "31",
+        "net": "/A3",
+        "position_mm": [
+          231.14,
+          124.46
+        ]
+      },
+      {
+        "number": "32",
+        "net": "/A4",
+        "position_mm": [
+          233.68,
+          124.46
+        ]
+      },
+      {
+        "number": "33",
+        "net": "/A5",
+        "position_mm": [
+          233.68,
+          101.6
+        ]
+      },
+      {
+        "number": "34",
+        "net": "/A6",
+        "position_mm": [
+          231.14,
+          101.6
+        ]
+      },
+      {
+        "number": "35",
+        "net": "/A7",
+        "position_mm": [
+          228.6,
+          101.6
+        ]
+      },
+      {
+        "number": "36",
+        "net": "/A8",
+        "position_mm": [
+          226.06,
+          101.6
+        ]
+      },
+      {
+        "number": "37",
+        "net": "/A9",
+        "position_mm": [
+          223.52,
+          101.6
+        ]
+      },
+      {
+        "number": "38",
+        "net": "/A10",
+        "position_mm": [
+          220.98,
+          101.6
+        ]
+      },
+      {
+        "number": "39",
+        "net": "/A11",
+        "position_mm": [
+          218.44,
+          101.6
+        ]
+      },
+      {
+        "number": "40",
+        "net": "/A12",
+        "position_mm": [
+          215.9,
+          101.6
+        ]
+      },
+      {
+        "number": "41",
+        "net": "/A13",
+        "position_mm": [
+          213.36,
+          101.6
+        ]
+      },
+      {
+        "number": "42",
+        "net": "/A14",
+        "position_mm": [
+          210.82,
+          101.6
+        ]
+      },
+      {
+        "number": "43",
+        "net": "/A15",
+        "position_mm": [
+          208.28,
+          101.6
+        ]
+      },
+      {
+        "number": "44",
+        "net": "/A16",
+        "position_mm": [
+          205.74,
+          101.6
+        ]
+      },
+      {
+        "number": "45",
+        "net": "/A17",
+        "position_mm": [
+          203.2,
+          101.6
+        ]
+      },
+      {
+        "number": "46",
+        "net": "/A18",
+        "position_mm": [
+          200.66,
+          101.6
+        ]
+      },
+      {
+        "number": "47",
+        "net": "/A19",
+        "position_mm": [
+          198.12,
+          101.6
+        ]
+      },
+      {
+        "number": "48",
+        "net": "/A20",
+        "position_mm": [
+          195.58,
+          101.6
+        ]
+      },
+      {
+        "number": "49",
+        "net": "+5V",
+        "position_mm": [
+          193.04,
+          101.6
+        ]
+      },
+      {
+        "number": "50",
+        "net": "/A21",
+        "position_mm": [
+          190.5,
+          101.6
+        ]
+      },
+      {
+        "number": "51",
+        "net": "/A22",
+        "position_mm": [
+          187.96,
+          101.6
+        ]
+      },
+      {
+        "number": "52",
+        "net": "/A23",
+        "position_mm": [
+          185.42,
+          101.6
+        ]
+      },
+      {
+        "number": "53",
+        "net": "GND",
+        "position_mm": [
+          182.88,
+          101.6
+        ]
+      },
+      {
+        "number": "54",
+        "net": "/D15",
+        "position_mm": [
+          180.34,
+          101.6
+        ]
+      },
+      {
+        "number": "55",
+        "net": "/D14",
+        "position_mm": [
+          177.8,
+          101.6
+        ]
+      },
+      {
+        "number": "56",
+        "net": "/D13",
+        "position_mm": [
+          175.26,
+          101.6
+        ]
+      },
+      {
+        "number": "57",
+        "net": "/D12",
+        "position_mm": [
+          172.72,
+          101.6
+        ]
+      },
+      {
+        "number": "58",
+        "net": "/D11",
+        "position_mm": [
+          170.18,
+          101.6
+        ]
+      },
+      {
+        "number": "59",
+        "net": "/D10",
+        "position_mm": [
+          167.64,
+          101.6
+        ]
+      },
+      {
+        "number": "60",
+        "net": "/D9",
+        "position_mm": [
+          165.1,
+          101.6
+        ]
+      },
+      {
+        "number": "61",
+        "net": "/D8",
+        "position_mm": [
+          162.56,
+          101.6
+        ]
+      },
+      {
+        "number": "62",
+        "net": "/D7",
+        "position_mm": [
+          160.02,
+          101.6
+        ]
+      },
+      {
+        "number": "63",
+        "net": "/D6",
+        "position_mm": [
+          157.48,
+          101.6
+        ]
+      },
+      {
+        "number": "64",
+        "net": "/D5",
+        "position_mm": [
+          154.94,
+          101.6
+        ]
+      }
+    ],
+    "J2": [
+      {
+        "number": "1",
+        "net": "unconnected-(J2-3V3-Pad1)",
+        "position_mm": [
+          240.975,
+          103.065
+        ]
+      },
+      {
+        "number": "2",
+        "net": "+5V",
+        "position_mm": [
+          238.435,
+          103.065
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/PI_A0",
+        "position_mm": [
+          240.975,
+          105.605
+        ]
+      },
+      {
+        "number": "4",
+        "net": "+5V",
+        "position_mm": [
+          238.435,
+          105.605
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/PI_A1",
+        "position_mm": [
+          240.975,
+          108.145
+        ]
+      },
+      {
+        "number": "6",
+        "net": "GND",
+        "position_mm": [
+          238.435,
+          108.145
+        ]
+      },
+      {
+        "number": "7",
+        "net": "/PI_CLK",
+        "position_mm": [
+          240.975,
+          110.685
+        ]
+      },
+      {
+        "number": "8",
+        "net": "/SD6",
+        "position_mm": [
+          238.435,
+          110.685
+        ]
+      },
+      {
+        "number": "9",
+        "net": "GND",
+        "position_mm": [
+          240.975,
+          113.225
+        ]
+      },
+      {
+        "number": "10",
+        "net": "/SD7",
+        "position_mm": [
+          238.435,
+          113.225
+        ]
+      },
+      {
+        "number": "11",
+        "net": "/SD9",
+        "position_mm": [
+          240.975,
+          115.765
+        ]
+      },
+      {
+        "number": "12",
+        "net": "/SD10",
+        "position_mm": [
+          238.435,
+          115.765
+        ]
+      },
+      {
+        "number": "13",
+        "net": "/TDI",
+        "position_mm": [
+          240.975,
+          118.305
+        ]
+      },
+      {
+        "number": "14",
+        "net": "GND",
+        "position_mm": [
+          238.435,
+          118.305
+        ]
+      },
+      {
+        "number": "15",
+        "net": "/SD14",
+        "position_mm": [
+          240.975,
+          120.845
+        ]
+      },
+      {
+        "number": "16",
+        "net": "/SD15",
+        "position_mm": [
+          238.435,
+          120.845
+        ]
+      },
+      {
+        "number": "17",
+        "net": "unconnected-(J2-3V3-Pad17)",
+        "position_mm": [
+          240.975,
+          123.385
+        ]
+      },
+      {
+        "number": "18",
+        "net": "/TMS",
+        "position_mm": [
+          238.435,
+          123.385
+        ]
+      },
+      {
+        "number": "19",
+        "net": "/SD2",
+        "position_mm": [
+          240.975,
+          125.925
+        ]
+      },
+      {
+        "number": "20",
+        "net": "GND",
+        "position_mm": [
+          238.435,
+          125.925
+        ]
+      },
+      {
+        "number": "21",
+        "net": "/SD1",
+        "position_mm": [
+          240.975,
+          128.465
+        ]
+      },
+      {
+        "number": "22",
+        "net": "/TDO",
+        "position_mm": [
+          238.435,
+          128.465
+        ]
+      },
+      {
+        "number": "23",
+        "net": "/SD3",
+        "position_mm": [
+          240.975,
+          131.005
+        ]
+      },
+      {
+        "number": "24",
+        "net": "/SD0",
+        "position_mm": [
+          238.435,
+          131.005
+        ]
+      },
+      {
+        "number": "25",
+        "net": "GND",
+        "position_mm": [
+          240.975,
+          133.545
+        ]
+      },
+      {
+        "number": "26",
+        "net": "/PI_WR",
+        "position_mm": [
+          238.435,
+          133.545
+        ]
+      },
+      {
+        "number": "27",
+        "net": "/PI_TXN_IN_PROCESS",
+        "position_mm": [
+          240.975,
+          136.085
+        ]
+      },
+      {
+        "number": "28",
+        "net": "/PI_IPL_0",
+        "position_mm": [
+          238.435,
+          136.085
+        ]
+      },
+      {
+        "number": "29",
+        "net": "/PI_RESET",
+        "position_mm": [
+          240.975,
+          138.625
+        ]
+      },
+      {
+        "number": "30",
+        "net": "GND",
+        "position_mm": [
+          238.435,
+          138.625
+        ]
+      },
+      {
+        "number": "31",
+        "net": "/PI_RD",
+        "position_mm": [
+          240.975,
+          141.165
+        ]
+      },
+      {
+        "number": "32",
+        "net": "/SD4",
+        "position_mm": [
+          238.435,
+          141.165
+        ]
+      },
+      {
+        "number": "33",
+        "net": "/SD5",
+        "position_mm": [
+          240.975,
+          143.705
+        ]
+      },
+      {
+        "number": "34",
+        "net": "GND",
+        "position_mm": [
+          238.435,
+          143.705
+        ]
+      },
+      {
+        "number": "35",
+        "net": "/SD11",
+        "position_mm": [
+          240.975,
+          146.245
+        ]
+      },
+      {
+        "number": "36",
+        "net": "/SD8",
+        "position_mm": [
+          238.435,
+          146.245
+        ]
+      },
+      {
+        "number": "37",
+        "net": "/TCK",
+        "position_mm": [
+          240.975,
+          148.785
+        ]
+      },
+      {
+        "number": "38",
+        "net": "/SD12",
+        "position_mm": [
+          238.435,
+          148.785
+        ]
+      },
+      {
+        "number": "39",
+        "net": "GND",
+        "position_mm": [
+          240.975,
+          151.325
+        ]
+      },
+      {
+        "number": "40",
+        "net": "/SD13",
+        "position_mm": [
+          238.435,
+          151.325
+        ]
+      }
+    ],
+    "J3": [
+      {
+        "number": "1",
+        "net": "+3.3V",
+        "position_mm": [
+          232.41,
+          106.68
+        ]
+      },
+      {
+        "number": "2",
+        "net": "GND",
+        "position_mm": [
+          232.41,
+          109.22
+        ]
+      },
+      {
+        "number": "3",
+        "net": "/TDI",
+        "position_mm": [
+          232.41,
+          111.76
+        ]
+      },
+      {
+        "number": "4",
+        "net": "/TMS",
+        "position_mm": [
+          232.41,
+          114.3
+        ]
+      },
+      {
+        "number": "5",
+        "net": "/TCK",
+        "position_mm": [
+          232.41,
+          116.84
+        ]
+      },
+      {
+        "number": "6",
+        "net": "/TDO",
+        "position_mm": [
+          232.41,
+          119.38
+        ]
+      }
+    ],
+    "J4": [
+      {
+        "number": "1",
+        "net": "/OPT_PIN",
+        "position_mm": [
+          168.275,
+          130.175
+        ]
+      }
+    ],
+    "JP2": [
+      {
+        "number": "1",
+        "net": "/OPT_PIN",
+        "position_mm": [
+          182.88,
+          122.54
+        ]
+      },
+      {
+        "number": "2",
+        "net": "/_BGACK",
+        "position_mm": [
+          182.88,
+          123.84
+        ]
+      }
+    ]
+  },
+  "regulator_terminal_direct_track_contacts": [
+    {
+      "pad": "1",
+      "position_mm": [
+        225.45,
+        106.7
+      ],
+      "net": "GND",
+      "tracks_or_vias": 1,
+      "direct_component_pads": []
+    },
+    {
+      "pad": "2",
+      "position_mm": [
+        225.45,
+        109.0
+      ],
+      "net": "+3.3V",
+      "tracks_or_vias": 1,
+      "direct_component_pads": []
+    },
+    {
+      "pad": "2",
+      "position_mm": [
+        219.15,
+        109.0
+      ],
+      "net": "+3.3V",
+      "tracks_or_vias": 3,
+      "direct_component_pads": []
+    },
+    {
+      "pad": "3",
+      "position_mm": [
+        225.45,
+        111.3
+      ],
+      "net": "+5V",
+      "tracks_or_vias": 4,
+      "direct_component_pads": []
+    }
+  ],
+  "passed": true
+}

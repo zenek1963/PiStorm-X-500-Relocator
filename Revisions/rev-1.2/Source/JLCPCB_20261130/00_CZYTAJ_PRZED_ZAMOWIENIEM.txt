@@ -1,0 +1,54 @@
+AKTUALIZACJA OPISÓWKI — 30.11.2026
+Zmieniono wyłącznie F.Silkscreen i B.Silkscreen. Miedź, maski, pasta,
+obrys, wiercenia oraz BOM/CPL zachowano bajtowo z wydania 26.11.2026.
+Stan technologiczny i uwagi montażowe z wcześniejszego wydania pozostają aktualne.
+Ta aktualizacja nie jest nową pełną kwalifikacją DFM ani testem sprzętu.
+Bieżąca weryfikacja: KONTROLA/OPISOWKA_UPDATE_20261130.json.
+Wcześniejsze raporty: KONTROLA/HISTORIA_20261126/.
+
+PISTORM X 500 RELOCATOR — PAKIET JLCPCB
+Wersja: BETA REV.1.2 · AMS1117
+Data aktualizacji opisówki: 2026-11-30
+Baza technologiczna: 2026-11-26
+STATUS: Wymaga akceptacji CAM JLCPCB
+
+CO WYSŁAĆ DO JLCPCB
+Do zamówienia samej PCB wgraj: PCB/PistormX500_Relokator_Gerber.zip
+Ten wewnętrzny ZIP zawiera wyłącznie warstwy Gerber X2 i osobne wiercenia PTH/NPTH.
+Cały pakiet projektu zawiera także dokumentację i pliki montażowe; rozpakuj go przed wyborem pliku do formularza Gerber.
+
+USTAWIENIA PODSTAWOWE
+Materiał: FR-4.
+Warstwy miedzi: 2.
+Grubość gotowej płytki: 1,6 mm.
+Rozmiar obrysu nominalnego: 90.17 × 65 mm; liczba obejmuje prostokąt ograniczający, nie grubość kreski Edge.Cuts.
+Kolejność miedzi od TOP: F.Cu → B.Cu.
+Miedź: 1 oz (35 µm) po obu stronach — zgodnie z sekcją stackup projektu.
+Wykończenie: ENIG (zgodnie z dotychczasowym wyborem GOLD/ENIG).
+Obrys: frezowany według Edge.Cuts; pojedyncza płytka, bez V-score.
+Kolor maski i sitodruku: według preferencji zamówienia. Nie zmienia to geometrii plików.
+Pełne ustawienia i pytania do CAM: DOKUMENTACJA_JLCPCB/JLCPCB_USTAWIENIA_I_UWAGI_PL.txt.
+Gotowa angielska notatka techniczna do pola uwag / przeglądu CAM: UWAGI_DLA_CAM_EN.txt.
+
+WYNIK WCZEŚNIEJSZEGO PRZEGLĄDU — 26.11.2026
+W 64 padach złącza CPU J1 nominalny pierścień miedzi ma 0,10 mm (pad 2,4 × 1,6 mm, otwór Ø1,4 mm). JLCPCB podaje minimum 0,18 mm dla padów PTH na PCB 2-warstwowej / 1 oz. Przed zamówieniem potrzebna jest akceptacja tej geometrii przez technologa albo zatwierdzona korekta footprintu. Rodzimy DRC: 0 błędów, 0 ostrzeżeń.
+DRC: 0 błędów; 0 ostrzeżeń; 0 niepołączonych sieci; 0 różnic schemat–PCB.
+Historyczny audyt zgodności eksportu z natywną PCB (26.11.2026): PASS. Obejmuje warstwy, obrys, ścieżki, pady, przelotki i wiercenia w zakresie opisanym w KONTROLA/HISTORIA_20261126/CAM_AUDIT.json.
+Wynik zgodności eksportu nie zastępuje akceptacji technologicznej JLCPCB ani testu uruchomionego układu.
+
+MONTAŻ PCBA — PLIKI DO IMPORTU I WERYFIKACJI
+PCBA/BOM_JLCPCB_SMT.csv — lista standardowych części SMT.
+PCBA/CPL_JLCPCB_SMT.csv — pozycje tych samych części; mm, jeden układ współrzędnych dla Top i Bottom.
+Obsada SMT: 15 części; Top 8, Bottom 7.
+Dobór pełnych MPN, dostępność katalogowa i orientacje modeli JLCPCB wymagają sprawdzenia w zamówieniu. Puste kody LCSC są celowe.
+Złącza, części opcjonalne i mechaniczne: PCBA/MONTAZ_RECZNY_I_OPCJONALNY.csv.
+Pełna obsada i polaryzacje: PCBA/OBSADA_PELNA_REFERENCJA.csv oraz PCBA/KONTROLA_ORIENTACJI.csv.
+Wartość zakupu 0 dla części z Twojego zapasu nie oznacza pominięcia jej przy montażu.
+PODGLAD_iBOM.html otwiera interaktywny rysunek obsady w przeglądarce po rozpakowaniu.
+SZABLON/PistormX500_Relokator_Paste.zip zawiera warstwy pasty i obrys do przygotowania szablonu.
+
+IDENTYFIKACJA
+Natywne źródło PCB: PistormX500_Relocator.kicad_pcb
+SHA-256 źródła PCB: f4e353083c1db6c79ee793b5e102323c3ab2cf17cdc36cba6441d804b5da5e7f
+Nowe opisówki pochodzą z finalnej PCB; pozostałe warstwy i CPL zachowano z bazy przy potwierdzonej niezmienionej geometrii elektrycznej. Mechanika, połączenia, wartości i obrysy projektów zostały zachowane.
+MANIFEST_PLIKOW.json zawiera sumy SHA-256 wszystkich plików pakietu.

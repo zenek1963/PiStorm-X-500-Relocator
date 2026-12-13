@@ -1,0 +1,52 @@
+[
+  {
+    "project": "1k2",
+    "csv_validation": "PASS",
+    "reference_set_validation": "PASS",
+    "native_source_unchanged": "PASS",
+    "machine_position_count": 17,
+    "manual_record_count": 5,
+    "code_count": 0,
+    "output_checksums": "PASS"
+  },
+  {
+    "project": "500",
+    "csv_validation": "PASS",
+    "reference_set_validation": "PASS",
+    "native_source_unchanged": "PASS",
+    "machine_position_count": 15,
+    "manual_record_count": 4,
+    "code_count": 11,
+    "output_checksums": "PASS"
+  },
+  {
+    "project": "500_relocator",
+    "csv_validation": "PASS",
+    "reference_set_validation": "PASS",
+    "native_source_unchanged": "PASS",
+    "machine_position_count": 15,
+    "manual_record_count": 6,
+    "code_count": 11,
+    "output_checksums": "PASS"
+  },
+  {
+    "project": "600",
+    "csv_validation": "PASS",
+    "reference_set_validation": "PASS",
+    "native_source_unchanged": "PASS",
+    "machine_position_count": 13,
+    "manual_record_count": 5,
+    "code_count": 11,
+    "output_checksums": "PASS"
+  },
+  {
+    "project": "smd2000",
+    "csv_validation": "PASS",
+    "reference_set_validation": "PASS",
+    "native_source_unchanged": "PASS",
+    "machine_position_count": 11,
+    "manual_record_count": 3,
+    "code_count": 0,
+    "output_checksums": "PASS"
+  }
+]

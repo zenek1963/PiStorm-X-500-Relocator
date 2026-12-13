@@ -1,0 +1,14 @@
+[
+  {
+    "path": "Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl",
+    "bytes": 18011,
+    "sha256": "d8b095ab562bf44b3a6bcb4059c87775c51b7c5672480f3b2fdc796f165c8505"
+  },
+  {
+    "path": "Package_QFP.3dshapes/TQFP-144_20x20mm_P0.5mm.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_QFP.3dshapes/TQFP-144_20x20mm_P0.5mm.wrl",
+    "bytes": 974620,
+    "sha256": "a1ed180b3b62905f8eaaa80b5e3692053cd37963f32e7fb279e2dceb77e56dd8"
+  }
+]

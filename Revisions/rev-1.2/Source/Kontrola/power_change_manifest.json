@@ -1,0 +1,662 @@
+{
+  "source_sha256": "65c1f9f0ea709a11ee4cfc8e3e59baeefa89f8e71837c017d3d3e3aede870252",
+  "final_pcb_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "removed_tracks": [
+    {
+      "uuid": "0077d8e1-b043-4b85-a58b-166b69a6c30c",
+      "net": "GND",
+      "start": [
+        223.657003,
+        114.298836
+      ],
+      "end": [
+        223.5835,
+        114.372339
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "07088b9a-9622-4de7-b645-3388b0d39e88",
+      "net": "GND",
+      "start": [
+        223.5835,
+        114.372339
+      ],
+      "end": [
+        223.5835,
+        116.1415
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "36cdcf92-0b96-4de7-bdc5-083cbbe31810",
+      "net": "GND",
+      "start": [
+        223.611645,
+        112.931145
+      ],
+      "end": [
+        223.2025,
+        112.522
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "80eea57a-5131-44e9-a9a6-a7a0a3a5e930",
+      "net": "GND",
+      "start": [
+        223.611645,
+        114.344194
+      ],
+      "end": [
+        221.659194,
+        114.344194
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "8f6b7014-7bad-5c0c-9c46-fc8ee09da312",
+      "net": "GND",
+      "start": [
+        222.6,
+        111.9195
+      ],
+      "end": [
+        223.2025,
+        112.522
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "a09e3ba6-21c7-4fa0-950a-5c1a1fdb7018",
+      "net": "GND",
+      "start": [
+        224.721,
+        114.298836
+      ],
+      "end": [
+        223.657003,
+        114.298836
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "d1af8f24-10b4-4044-9cb1-a880dc7eb25b",
+      "net": "GND",
+      "start": [
+        223.611645,
+        114.344194
+      ],
+      "end": [
+        223.611645,
+        112.931145
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "f8ee9a82-d130-5afa-b2b7-a5322a339104",
+      "net": "GND",
+      "start": [
+        222.6,
+        109.75
+      ],
+      "end": [
+        222.6,
+        111.9195
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "040166a8-f6fa-4db5-8aaa-40a3a289b82a",
+      "net": "+5V",
+      "start": [
+        224.721,
+        113.348836
+      ],
+      "end": [
+        225.211317,
+        113.348836
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "64e5125d-597a-439e-ad5c-e9f460b05f70",
+      "net": "+5V",
+      "start": [
+        224.721,
+        117.286336
+      ],
+      "end": [
+        224.5335,
+        117.473836
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "7bc26f27-559a-4cf9-8ff8-e5d4908dee5d",
+      "net": "+5V",
+      "start": [
+        226.06,
+        114.400153
+      ],
+      "end": [
+        225.211317,
+        115.248836
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "7c60987c-e87c-47de-968c-0bbc039f478b",
+      "net": "+5V",
+      "start": [
+        224.155,
+        112.059122
+      ],
+      "end": [
+        224.155,
+        111.125
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "a6b1dcc6-af78-4e0f-bc6d-6bfa56ca2042",
+      "net": "+5V",
+      "start": [
+        226.06,
+        114.197519
+      ],
+      "end": [
+        226.06,
+        114.400153
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "ad1fc477-a2b6-4758-bec3-4a86305135cd",
+      "net": "+5V",
+      "start": [
+        225.211317,
+        115.248836
+      ],
+      "end": [
+        224.721,
+        115.248836
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "c0c0383a-9a29-5734-914a-4190deb5d488",
+      "net": "+5V",
+      "start": [
+        224.6,
+        110.68
+      ],
+      "end": [
+        224.155,
+        111.125
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "d3aa9317-a59e-4421-895c-8ace52da51f0",
+      "net": "+5V",
+      "start": [
+        225.211317,
+        113.348836
+      ],
+      "end": [
+        226.06,
+        114.197519
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "d588412d-9ebb-491e-9f47-ee3a2c6524f4",
+      "net": "+5V",
+      "start": [
+        224.721,
+        113.348836
+      ],
+      "end": [
+        224.721,
+        112.625122
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "db67e4c2-d5c4-4303-953f-f60ccc3ae5b2",
+      "net": "+5V",
+      "start": [
+        224.721,
+        115.248836
+      ],
+      "end": [
+        224.721,
+        117.286336
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "ecb84f22-7eeb-4861-bfd5-0d96b886e17e",
+      "net": "+5V",
+      "start": [
+        224.354107,
+        112.258229
+      ],
+      "end": [
+        224.155,
+        112.059122
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "ef3c69c5-7345-4b9a-8ad4-d234e0f8d2d0",
+      "net": "+5V",
+      "start": [
+        224.721,
+        112.625122
+      ],
+      "end": [
+        224.354107,
+        112.258229
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "f6b58d45-73cf-5d95-8afe-4c8e5c006b9e",
+      "net": "+5V",
+      "start": [
+        224.6,
+        108.8
+      ],
+      "end": [
+        224.6,
+        110.68
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "3db234f0-fb74-4ac7-a571-7deba2f9ed37",
+      "net": "+3.3V",
+      "start": [
+        219.7735,
+        113.348836
+      ],
+      "end": [
+        222.446,
+        113.348836
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "5657b6f2-fb35-5823-9d3b-db725a07e8f6",
+      "net": "+3.3V",
+      "start": [
+        221.2,
+        107.85
+      ],
+      "end": [
+        221.2,
+        113.348836
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "94e3fd6b-b205-5cda-8aac-1b4a1a8a1bc5",
+      "net": "+3.3V",
+      "start": [
+        222.6,
+        107.85
+      ],
+      "end": [
+        221.2,
+        107.85
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "dc0ab555-a9bc-4542-a487-c38474e544e7",
+      "net": "+3.3V",
+      "start": [
+        219.391164,
+        113.348836
+      ],
+      "end": [
+        219.7735,
+        113.348836
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "ff5913e1-c78d-42fb-b3ac-0f4f604883dd",
+      "net": "+3.3V",
+      "start": [
+        217.7395,
+        115.0005
+      ],
+      "end": [
+        219.391164,
+        113.348836
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    }
+  ],
+  "added_tracks_and_vias": [
+    {
+      "uuid": "b28c7ef2-26e6-418b-99bc-2c14185d2928",
+      "net": "+5V",
+      "start": [
+        224.155,
+        111.125
+      ],
+      "end": [
+        224.53,
+        111.3
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.6
+    },
+    {
+      "uuid": "94b525f9-89f9-4da8-8d9f-532a79d1dc61",
+      "net": "+5V",
+      "start": [
+        224.53,
+        111.3
+      ],
+      "end": [
+        225.45,
+        111.3
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.6
+    },
+    {
+      "uuid": "b85711c3-5c5c-48ac-8ab3-28637538d3c4",
+      "net": "+5V",
+      "start": [
+        225.45,
+        111.3
+      ],
+      "end": [
+        225.45,
+        116.5573
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.6
+    },
+    {
+      "uuid": "52627064-9ec4-459b-b6a5-220665835245",
+      "net": "+5V",
+      "start": [
+        225.45,
+        116.5573
+      ],
+      "end": [
+        224.5335,
+        117.4738
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.6
+    },
+    {
+      "uuid": "52d20ae0-91c4-4452-86a8-72f7b2496a5d",
+      "net": "+3.3V",
+      "start": [
+        219.15,
+        109.0
+      ],
+      "end": [
+        225.45,
+        109.0
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.8
+    },
+    {
+      "uuid": "210a6d20-c938-4516-8522-03ff6261f36d",
+      "net": "+3.3V",
+      "start": [
+        219.15,
+        109.0
+      ],
+      "end": [
+        219.7735,
+        109.6235
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.8
+    },
+    {
+      "uuid": "5561873d-0f60-4530-b9be-367543177b77",
+      "net": "+3.3V",
+      "start": [
+        219.7735,
+        109.6235
+      ],
+      "end": [
+        219.7735,
+        113.8475
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.8
+    },
+    {
+      "uuid": "fb6ed7a6-b973-4375-9fd3-25ec4eb91b60",
+      "net": "+3.3V",
+      "start": [
+        219.7735,
+        113.8475
+      ],
+      "end": [
+        218.6205,
+        115.0005
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "0d940192-ba1c-4c5f-8484-5af61a549a88",
+      "net": "+3.3V",
+      "start": [
+        218.6205,
+        115.0005
+      ],
+      "end": [
+        217.7395,
+        115.0005
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "8558dc86-4dbd-4bee-ac47-f90daa11d718",
+      "net": "GND",
+      "start": [
+        219.7735,
+        116.5525
+      ],
+      "end": [
+        220.6948,
+        117.4738
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "a7c7ae11-1c0e-4eaf-a03c-de601bb6b391",
+      "net": "GND",
+      "start": [
+        220.6948,
+        117.4738
+      ],
+      "end": [
+        222.6335,
+        117.4738
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.4
+    },
+    {
+      "uuid": "3bb57d04-d947-4a09-9cd9-b2659ba7f5fe",
+      "net": "GND",
+      "start": [
+        225.45,
+        106.7
+      ],
+      "end": [
+        225.45,
+        104.8
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.6
+    },
+    {
+      "uuid": "47991a97-7108-4bbd-ab1e-da6923a50c60",
+      "net": "GND",
+      "start": [
+        225.45,
+        104.8
+      ],
+      "end": [
+        224.8,
+        104.15
+      ],
+      "layer": "B.Cu",
+      "type": "track",
+      "width": 0.6
+    },
+    {
+      "uuid": "2b47729b-6d65-4bde-b450-00a07a85db81",
+      "net": "GND",
+      "start": [
+        224.8,
+        104.15
+      ],
+      "end": [
+        224.8,
+        104.15
+      ],
+      "layer": "F.Cu",
+      "type": "via",
+      "diameter": 0.8,
+      "drill": 0.4
+    }
+  ],
+  "unchanged_copper_objects": 2494,
+  "unrelated_footprints_and_pads_unchanged": true,
+  "modified_footprints": [
+    "U2",
+    "C2"
+  ],
+  "deleted_footprints": [
+    "U3"
+  ],
+  "input_capacitor_C1_unchanged": true,
+  "decoupling_C5_unchanged": true,
+  "heat_zone_uuid": "a2cc7cba-9320-407a-aa8b-21b751b8ff2d",
+  "heat_zone_net": "+3.3V",
+  "heat_filled_area_mm2": 104.133363737526,
+  "heat_outline_area_mm2": 104.96,
+  "project_rules_byte_identical": true,
+  "scope": "Only local +5V/+3.3V/GND routing and U2/U3/C2 components changed; all signal routing retained.",
+  "routing_bounds_native_mm": [
+    211.5,
+    103.75,
+    226.45,
+    117.7738
+  ],
+  "candidate_schematic_sha256": "6d1727e261ebb5bb8c53fa92826d43297d9c6c78662788617162a61e4f93b11f",
+  "all_unrelated_footprints_identical_after_angle_and_net_code_normalization": true,
+  "native_board_outline_unchanged": true,
+  "footprint_count": 24,
+  "all_existing_vias_retained": true,
+  "U2_position_native_mm": [
+    222.3,
+    109.0
+  ],
+  "U2_layer": "B.Cu",
+  "U2_rotation_degrees": 180,
+  "U2_pad_map": {
+    "1": "GND",
+    "2_small_and_tab": "+3.3V",
+    "3": "+5V"
+  },
+  "C2_position_native_mm": [
+    219.7735,
+    115.2
+  ],
+  "C2_pad_map": {
+    "1_positive": "+3.3V",
+    "2_negative": "GND"
+  },
+  "C2_polarity_silk": "Positive marker on B assembly side; opposite face reference is C2 (B).",
+  "U2_pin1_silk": "Numeral 1 on both faces plus stock SOT-223 marker on B assembly side.",
+  "unchanged_physical_frame": "CPU pin 1 bottom-right in mounted A500 view, GPIO at top/right, GPIO1 upper-left.",
+  "drc_report": "final_drc.json",
+  "erc_comparison": "erc_comparison.json",
+  "netlist_comparison": "netlist_comparison.json"
+}

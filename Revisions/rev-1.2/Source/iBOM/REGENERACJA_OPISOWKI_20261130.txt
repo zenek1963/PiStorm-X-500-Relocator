@@ -1,0 +1,3 @@
+iBOM odtworzono z finalnego PCB przy użyciu InteractiveHtmlBom v2.12.0.
+Zmieniono opisówkę i ujednolicono nazwę modelu. Wartości, obudowy, pola BOM, uwagi montażowe i dane elektryczne pozostają zgodne z poprzednim iBOM.
+CSV BOM/CPL pozostały bajtowo identyczne. Szczegóły: GENERATION_REPORT.json.

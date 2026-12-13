@@ -1,0 +1,190 @@
+[
+  {
+    "board": "A500",
+    "initial_A4_sha256": "dad6ea1c7bd2603bf66b8a5f9d90973be3fb482cd67845c768a1bb40a7c4c8d6",
+    "source_path": "/workspace/scratch/d28ac902aa50/pistormx500_ams1117/KiCad/PistormX500_Relocator.kicad_sch",
+    "final_sha256": "6d1727e261ebb5bb8c53fa92826d43297d9c6c78662788617162a61e4f93b11f",
+    "only_change_from_A4_snapshot": "paper A4 -> A3; byte-identical remainder",
+    "paper": "A3",
+    "components": {
+      "U2": {
+        "reference": "U2",
+        "value": "AMS1117-3.3",
+        "lib_id": "Regulator_Linear:AMS1117-3.3",
+        "position": [
+          "45.72",
+          "21.59",
+          "0"
+        ],
+        "footprint": "PiStormX500_Local:U2_SOT-223-3_TabPin2"
+      },
+      "C1": {
+        "reference": "C1",
+        "value": "10u",
+        "lib_id": "Device:C_Small",
+        "position": [
+          "29.21",
+          "24.13",
+          "0"
+        ],
+        "footprint": "PiStormX500_Local:C1_C_0805_2012Metric"
+      },
+      "C2": {
+        "reference": "C2",
+        "value": "22uF 10V",
+        "lib_id": "Device:C_Polarized_Small",
+        "position": [
+          "59.69",
+          "24.13",
+          "0"
+        ],
+        "footprint": "PiStormX500_Local:C2_CP_EIA-3216-18_Kemet-A"
+      },
+      "C5": {
+        "reference": "C5",
+        "value": "100n",
+        "lib_id": "Device:C_Small",
+        "position": [
+          "137.16",
+          "24.13",
+          "0"
+        ],
+        "footprint": "PiStormX500_Local:C5_C_0805_2012Metric"
+      },
+      "U4": {
+        "reference": "U4",
+        "value": "CY62177ESL-55ZXI",
+        "lib_id": "Sassa:CY62177ESL-55ZXI",
+        "position": [
+          "335.28",
+          "102.87",
+          "0"
+        ],
+        "footprint": "PiStormX500_Local:U4_TSOP-I-48_18.4x12mm_P0.5mm"
+      },
+      "C10": {
+        "reference": "C10",
+        "value": "100n",
+        "lib_id": "Device:C_Small",
+        "position": [
+          "335.28",
+          "45.72",
+          "0"
+        ],
+        "footprint": "PiStormX500_Local:C10_C_0805_2012Metric"
+      }
+    },
+    "stale_regulator_notes": [],
+    "ams_notes": [
+      "AMS1117-3.3 / SOT-223\nC1: 10uF X7R 16V\nC2: 22uF 10V solid MnO2 tantalum\nC2 positive terminal to +3.3V; tab of U2 is +3.3V"
+    ],
+    "svg": "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/schematic_qa/A500/PistormX500_Relocator.svg",
+    "svg_sha256": "85278c81a061a74188341d0593bdca267621526af33d344531a354e22845f44f",
+    "initial_issue": "A4 clipped U4 and C10 at X=335.28mm; resolved by A3 paper without circuit movement",
+    "visual_check": "PASS: targeted regulator graphics and full-page inclusion",
+    "visual_observations": [
+      "U2 reference, value and pin labels readable; no collision with wires",
+      "C2 positive marker is on +3.3V side and negative terminal on GND",
+      "AMS1117/C1/C2 note readable and clear of circuitry",
+      "A3 full page includes SRAM U4 and C10; no paper clipping",
+      "No U3 instance and no old alternate-regulator notes"
+    ],
+    "preexisting_unmodified_observations": [
+      "U4 GND labels close to RW/RAMCE and overlapping RAMCE near CE1; VCC pin name crowded near DQ15/A20. Outside regulator changes."
+    ]
+  },
+  {
+    "board": "A600",
+    "initial_A4_sha256": "969fa5faadb012c9228b27720462d0776e3d318c7295b841b774a0915e637135",
+    "source_path": "/workspace/scratch/d28ac902aa50/pistormx600_ams1117/KiCad/PistormX600.kicad_sch",
+    "final_sha256": "535e355a87eb20539c7d77dd37059eea0f046a313a40e2db166eecac9260f0ee",
+    "only_change_from_A4_snapshot": "paper A4 -> A3; byte-identical remainder",
+    "paper": "A3",
+    "components": {
+      "U2": {
+        "reference": "U2",
+        "value": "AMS1117-3.3",
+        "lib_id": "Regulator_Linear:AMS1117-3.3",
+        "position": [
+          "45.72",
+          "21.59",
+          "0"
+        ],
+        "footprint": "PiStormX600_Local:U2_SOT-223-3_TabPin2"
+      },
+      "C1": {
+        "reference": "C1",
+        "value": "10u",
+        "lib_id": "Device:C_Small",
+        "position": [
+          "29.21",
+          "24.13",
+          "0"
+        ],
+        "footprint": "PiStormX600_Local:C1_C_0805_2012Metric"
+      },
+      "C2": {
+        "reference": "C2",
+        "value": "22uF 10V",
+        "lib_id": "Device:C_Polarized_Small",
+        "position": [
+          "59.69",
+          "24.13",
+          "0"
+        ],
+        "footprint": "PiStormX600_Local:C2_CP_EIA-3216-18_Kemet-A"
+      },
+      "C5": {
+        "reference": "C5",
+        "value": "100n",
+        "lib_id": "Device:C_Small",
+        "position": [
+          "137.16",
+          "24.13",
+          "0"
+        ],
+        "footprint": "PiStormX600_Local:C5_C_0805_2012Metric"
+      },
+      "U4": {
+        "reference": "U4",
+        "value": "CY62177ESL-55ZXI",
+        "lib_id": "Sassa:CY62177ESL-55ZXI",
+        "position": [
+          "335.28",
+          "102.87",
+          "0"
+        ],
+        "footprint": "PiStormX600_Local:U4_TSOP-I-48_18.4x12mm_P0.5mm"
+      },
+      "C10": {
+        "reference": "C10",
+        "value": "100n",
+        "lib_id": "Device:C_Small",
+        "position": [
+          "335.28",
+          "45.72",
+          "0"
+        ],
+        "footprint": "PiStormX600_Local:C10_C_0805_2012Metric"
+      }
+    },
+    "stale_regulator_notes": [],
+    "ams_notes": [
+      "AMS1117-3.3 / SOT-223\nC1: 10uF X7R 16V\nC2: 22uF 10V solid MnO2 tantalum\nC2 positive terminal to +3.3V; tab of U2 is +3.3V"
+    ],
+    "svg": "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/schematic_qa/A600/PistormX600.svg",
+    "svg_sha256": "58409817b59fedb11aeda53923e0218214e11a0dddf33611a0fdef6a6e28c63e",
+    "initial_issue": "A4 clipped U4 and C10 at X=335.28mm; resolved by A3 paper without circuit movement",
+    "visual_check": "PASS: targeted regulator graphics and full-page inclusion",
+    "visual_observations": [
+      "U2 reference, value and pin labels readable; no collision with wires",
+      "C2 positive marker is on +3.3V side and negative terminal on GND",
+      "AMS1117/C1/C2 note readable and clear of circuitry",
+      "A3 full page includes SRAM U4 and C10; no paper clipping",
+      "No U3 instance and no old alternate-regulator notes"
+    ],
+    "preexisting_unmodified_observations": [
+      "U4 GND labels close to RW/RAMCE and overlapping RAMCE near CE1; VCC pin name crowded near DQ15/A20. Outside regulator changes."
+    ]
+  }
+]

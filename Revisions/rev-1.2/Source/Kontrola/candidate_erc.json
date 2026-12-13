@@ -1,0 +1,765 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-24T15:54:22+0100",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/eb8d02e9-145c-465d-b6a8-bae84d47a94b",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0101 [+5V]",
+                            "pos": {
+                                "x": 0.2921,
+                                "y": 0.2159
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f5016b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C_Small]",
+                            "pos": {
+                                "x": 0.2921,
+                                "y": 0.2413
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f4c4cc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0103 [GND]",
+                            "pos": {
+                                "x": 0.2921,
+                                "y": 0.3175
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f51860"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Regulator_Linear'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [AMS1117-3.3]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.2159
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f48358"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0102 [+3.3V]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 0.2159
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f51142"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C_Polarized_Small]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 0.2413
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f4de58"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0110 [+5V]",
+                            "pos": {
+                                "x": 0.635,
+                                "y": 0.4953
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f6975b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG0102 [PWR_FLAG]",
+                            "pos": {
+                                "x": 0.6604,
+                                "y": 0.4953
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f67f88"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 [+3.3V]",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 0.2159
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006101924a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C_Small]",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 0.2413
+                            },
+                            "uuid": "00000000-0000-0000-0000-000061015a90"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR02 [GND]",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 0.2667
+                            },
+                            "uuid": "00000000-0000-0000-0000-000061019abf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CPU_NXP_68000'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [68000D]",
+                            "pos": {
+                                "x": 0.635,
+                                "y": 1.1049
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f34dda"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C_Small]",
+                            "pos": {
+                                "x": 1.27,
+                                "y": 0.2413
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000610175a6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label '_BERR'",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.2573
+                            },
+                            "uuid": "8bd46048-cab7-4adf-af9a-bc2710c1894c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 22 [BERR, Input, Inverted]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.2573
+                            },
+                            "uuid": "0bade7ce-1a13-4feb-803c-c3f66baf92bf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C_Small]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.2413
+                            },
+                            "uuid": "00000000-0000-0000-0000-000061017e0c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0107 [+3.3V]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.4191
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f5c93e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C_Small]",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 0.2413
+                            },
+                            "uuid": "00000000-0000-0000-0000-000061018a27"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C_Small]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.2413
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006151ab58"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [C_Small]",
+                            "pos": {
+                                "x": 1.6764,
+                                "y": 0.2413
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006151b4cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Mechanical'",
+                    "items": [
+                        {
+                            "description": "Symbol FID2 [Fiducial]",
+                            "pos": {
+                                "x": 0.1651,
+                                "y": 1.778
+                            },
+                            "uuid": "5c0108ae-a553-44a8-ac9e-6b0fa2b727e9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C9 [C_Small]",
+                            "pos": {
+                                "x": 1.778,
+                                "y": 0.2413
+                            },
+                            "uuid": "ea40c012-b0e7-416c-8287-77c52a329d38"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CPLD_Xilinx'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [XC95144XL-TQ100]",
+                            "pos": {
+                                "x": 1.4478,
+                                "y": 1.1049
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f383c9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0109 [GND]",
+                            "pos": {
+                                "x": 0.635,
+                                "y": 1.7145
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f63025"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Mechanical'",
+                    "items": [
+                        {
+                            "description": "Symbol FID1 [Fiducial]",
+                            "pos": {
+                                "x": 0.1651,
+                                "y": 1.8288
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006100f603"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG0101 [PWR_FLAG]",
+                            "pos": {
+                                "x": 0.6604,
+                                "y": 1.7145
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f63fbd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Mechanical'",
+                    "items": [
+                        {
+                            "description": "Symbol H1 [MountingHole]",
+                            "pos": {
+                                "x": 0.1651,
+                                "y": 1.8796
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006102a214"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Mechanical'",
+                    "items": [
+                        {
+                            "description": "Symbol H2 [MountingHole]",
+                            "pos": {
+                                "x": 0.1651,
+                                "y": 1.9304
+                            },
+                            "uuid": "00000000-0000-0000-0000-000061027d73"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0111 [+5V]",
+                            "pos": {
+                                "x": 0.9779,
+                                "y": 1.8288
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f80612"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R_Small]",
+                            "pos": {
+                                "x": 0.9779,
+                                "y": 1.8542
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f8143b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [R_Small]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.8288
+                            },
+                            "uuid": "6e35888b-1e65-4a47-bf09-7a393cdde7a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0124 [GND]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.8542
+                            },
+                            "uuid": "5ff88181-a6b3-4a77-bc9a-57e4200747d5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0108 [GND]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 1.7907
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f5d7f9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0114 [+5V]",
+                            "pos": {
+                                "x": 2.2225,
+                                "y": 0.7493
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060fb9082"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0113 [+3.3V]",
+                            "pos": {
+                                "x": 2.0066,
+                                "y": 1.4859
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f92458"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0112 [GND]",
+                            "pos": {
+                                "x": 2.0066,
+                                "y": 1.5113
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f910f4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [Raspberry_Pi_2_3]",
+                            "pos": {
+                                "x": 2.2733,
+                                "y": 1.0795
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f9c7e5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [Conn_01x06]",
+                            "pos": {
+                                "x": 2.0574,
+                                "y": 1.5367
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060f8dd48"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0115 [GND]",
+                            "pos": {
+                                "x": 2.1717,
+                                "y": 1.4097
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060fbffe4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Jumper'",
+                    "items": [
+                        {
+                            "description": "Symbol JP2 [SolderJumper_2_Open]",
+                            "pos": {
+                                "x": 2.6543,
+                                "y": 1.4986
+                            },
+                            "uuid": "a4b14f87-405a-4b0e-9018-3c4a260f496e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [Conn_01x01]",
+                            "pos": {
+                                "x": 2.667,
+                                "y": 1.5748
+                            },
+                            "uuid": "afae0758-2600-4201-9c9c-38369c0aad81"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0122 [+5V]",
+                            "pos": {
+                                "x": 3.3528,
+                                "y": 0.4318
+                            },
+                            "uuid": "59ec1ef8-e4e2-478c-8300-2c62c49c39f7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C10 [C_Small]",
+                            "pos": {
+                                "x": 3.3528,
+                                "y": 0.4572
+                            },
+                            "uuid": "f387c773-49ac-4cad-b206-3052e7ceffbb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0123 [GND]",
+                            "pos": {
+                                "x": 3.3528,
+                                "y": 0.4826
+                            },
+                            "uuid": "616d72fd-4077-4f34-b0a4-991a675dbdb2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0118 [GND]",
+                            "pos": {
+                                "x": 3.2004,
+                                "y": 1.1811
+                            },
+                            "uuid": "8833bded-e3b5-488b-974b-8c2449a4a2a2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0121 [+5V]",
+                            "pos": {
+                                "x": 3.3528,
+                                "y": 0.6731
+                            },
+                            "uuid": "bc0ac1bf-baae-4d89-b635-41a624af2eb5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0120 [GND]",
+                            "pos": {
+                                "x": 3.2004,
+                                "y": 1.2319
+                            },
+                            "uuid": "9e3003d1-63e8-4ca3-8404-a756bfe3ee90"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0119 [+5V]",
+                            "pos": {
+                                "x": 3.2004,
+                                "y": 1.3335
+                            },
+                            "uuid": "83518982-3c4f-47cb-b743-0c0398ca6025"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Sassa'",
+                    "items": [
+                        {
+                            "description": "Symbol U4 [CY62177ESL-55ZXI]",
+                            "pos": {
+                                "x": 3.3528,
+                                "y": 1.0287
+                            },
+                            "uuid": "2d8a768f-ec18-462c-9b48-b2c2dff793bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0117 [GND]",
+                            "pos": {
+                                "x": 3.3274,
+                                "y": 1.4097
+                            },
+                            "uuid": "7a9a9052-fa02-41bf-bf4e-470aaadc6812"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "PistormX500_Relocator.kicad_sch"
+}

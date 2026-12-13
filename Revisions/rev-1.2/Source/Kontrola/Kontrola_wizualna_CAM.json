@@ -1,0 +1,15 @@
+{
+  "reviewed_utc": "2026-11-24T15:03:02.582555+00:00",
+  "reviewer": "root; exact Gerber-derived top/bottom views and new schematic power section",
+  "preview": "PiStormX500_Relocator_BETA_REV1_2_AMS1117_Podglad.png",
+  "preview_sha256": "2d673b3f9784bcb90ca8099a8a65bb71898afb45f68fe73dacc175dc568d1fac",
+  "observations": [
+    "AMS1117 SOT-223, C1, C2 positive marking and reference labels are legible.",
+    "U3 and obsolete regulator footprint removed.",
+    "Both copper-side artwork views have complete board outline and mounting holes.",
+    "Revision labels agree with this release.",
+    "A500 CPU pin1 bottom-right / GPIO pin1 upper-left, bar extends right."
+  ],
+  "scope": "Visual review supports, but does not replace, native DRC and independent geometry audit.",
+  "passed": true
+}

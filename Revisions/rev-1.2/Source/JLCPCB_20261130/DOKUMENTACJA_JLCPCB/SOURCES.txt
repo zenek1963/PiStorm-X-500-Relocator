@@ -1,0 +1,49 @@
+JLCPCB — OFFICIAL SOURCES / 2026-11-26
+
+1. Rigid PCB Capabilities
+https://jlcpcb.com/capabilities/pcb-capabilities
+Web refs: turn690404547view0, turn735199957view0, turn765219826view0.
+Relevant public table: 2/4-layer copper, thickness, drilling, PTH rings,
+hole-to-hole classes, routing, soldermask. Root must open the URL itself
+before using a child-agent web citation in a user-facing response.
+
+2. JLCPCB Gold Fingers
+https://jlcpcb.com/help/article/jlcpcb-gold-fingers
+Web ref: turn765219826view1. Updated 2026-11-10.
+ENIG, contact mask openings, bevel, >=50 mm single/panel dimensions.
+
+3. Copper setback definition — linked image in source 2
+https://rs.jlcpcb.com/static/image/blog/pcb/copper-setback-definition.png
+Web ref: turn312967181view0.
+Image fetched and visually inspected (local jlc_copper_setback.png).
+For 1.6 mm board: approximately 1.13 mm setback for 30° ±5°,
+approximately 0.74 mm for 45° ±5°. Values compared to native 0.840029 mm.
+Do not distribute the full publisher image unless needed; URL identifies
+the primary evidence used by this review.
+
+4. Instructions for Chamfering Gold Fingers
+https://jlcpcb.com/help/article/instructions-for-chamfering-gold-fingers
+Web ref: turn765219826view2. Updated 2025-04-24.
+Cutter access / geometric constraints.
+
+ADDITIONAL SOURCE REVIEWED BUT NOT USED FOR BEVEL APPROVAL
+https://jlcpcb.com/blog/pcb-gold-fingers-why-it-matters
+Refs: turn735199957view1, turn283219203view0.
+Blog gives both L=(D-T)/(2tan(alpha)) and ~0.6 mm at 1.6/0.5/30°, which
+are numerically inconsistent (formula result ~0.953 mm). The current help
+article drawing above is the basis for a conservative engineering hold;
+no bevel was automatically approved from either approximate statement.
+
+NATIVE EVIDENCE
+Input mapping: ../sources.json and ../../pistorm_ibom/jobs.json.
+Exact source hashes in JLCPCB_ORDER_CARDS.json and NATIVE_DIMENSIONS.json.
+All native input hashes checked before and after measurements.
+Documents inspected include 1K2 production report, 600 layer/order
+instructions, SMD2000 R06 mechanics/support instructions, source scripts,
+render_manifest.json and production PCB headers.
+
+AUDIT SCOPE
+No source changes, vendor upload, login, message, or order.
+Read-only script: native_dimension_audit.py.
+Order card builder: build_order_cards.py.
+CAM agent separately verified export equality and native DRC.

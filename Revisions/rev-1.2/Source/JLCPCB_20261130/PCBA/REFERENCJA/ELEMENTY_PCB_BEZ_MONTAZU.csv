@@ -1,0 +1,6 @@
+"Designator","Native Value","Native footprint","Assembly instruction","Notes"
+"FID1","Logo","PiStormX500_Local:FID1_PIC_PistormX_43x10mm","Nadruk; bez osobnego montażu","Pozycja graficzna, pominięta w liście montażowej."
+"FID2","License","PiStormX500_Local:FID2_CC_BY_NC_SA_square_silkscreen","Nadruk; bez osobnego montażu","Pozycja graficzna, pominięta w liście montażowej."
+"H1","MountingHole","PiStormX500_Local:H1_MountingHole_2.5mm","Element PCB; bez osobnej części","Wysokość dystansów i łączniki dobiera się do rzeczywistego montażu."
+"H2","MountingHole","PiStormX500_Local:H2_MountingHole_2.5mm","Element PCB; bez osobnej części","Wysokość dystansów i łączniki dobiera się do rzeczywistego montażu."
+"JP2","BGACK","PiStormX500_Local:JP2_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm","Pole PCB; bez osobnej części","Footprint otwartej zworki lutowanej. Stan połączenia dobiera się do użytej konfiguracji; nie jest to osobny element do obsadzenia."

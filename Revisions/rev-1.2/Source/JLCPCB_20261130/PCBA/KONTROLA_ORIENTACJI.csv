@@ -1,0 +1,8 @@
+"Designator","Layer","Native KiCad rotation deg","CPL rotation deg","Mid X mm","Mid Y mm","Pad number","Pad net","Pad X mm","Pad Y mm","Coordinate convention","JLC orientation status"
+"C2","Bottom","-90","270","219.7735","-115.2","1","+3.3V","219.7735","-113.8475","Top-view common coordinates; not mirrored for Bottom","UNVERIFIED: compare selected JLC part model and real pad/pin; do not treat red dot as pin 1"
+"U1","Bottom","-90","270","194.31","-113.03","1","/D13","188.31","-105.3675","Top-view common coordinates; not mirrored for Bottom","UNVERIFIED: compare selected JLC part model and real pad/pin; do not treat red dot as pin 1"
+"U2","Bottom","180","180","222.3","-109","1","GND","225.45","-106.7","Top-view common coordinates; not mirrored for Bottom","UNVERIFIED: compare selected JLC part model and real pad/pin; do not treat red dot as pin 1"
+"U2","Bottom","180","180","222.3","-109","2","+3.3V","225.45","-109","Top-view common coordinates; not mirrored for Bottom","UNVERIFIED: compare selected JLC part model and real pad/pin; do not treat red dot as pin 1"
+"U2","Bottom","180","180","222.3","-109","2","+3.3V","219.15","-109","Top-view common coordinates; not mirrored for Bottom","UNVERIFIED: compare selected JLC part model and real pad/pin; do not treat red dot as pin 1"
+"U2","Bottom","180","180","222.3","-109","3","+5V","225.45","-111.3","Top-view common coordinates; not mirrored for Bottom","UNVERIFIED: compare selected JLC part model and real pad/pin; do not treat red dot as pin 1"
+"U4","Top","180","180","170.18","-113.03","1","/A3","179.8675","-118.78","Top-view common coordinates; not mirrored for Bottom","UNVERIFIED: compare selected JLC part model and real pad/pin; do not treat red dot as pin 1"

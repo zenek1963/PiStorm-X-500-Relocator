@@ -1,0 +1,621 @@
+[
+  {
+    "project": "500",
+    "title": "PISTORM X 500",
+    "revision": "BETA REV.1.1 · AMS1117",
+    "date": "2026-11-26",
+    "source_sha256": "c6c15c4b95557991dfd389639c0838172b29dceeea5ed15cdf1ec8f6db4368c6",
+    "status": "BOM_CPL_IMPORT_FILES_VALIDATED_PART_MATCHING_AND_JLC_ROTATIONS_PENDING",
+    "default_smt_refs": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "R1",
+      "R2",
+      "U1",
+      "U2",
+      "U4"
+    ],
+    "default_smt_count": 15,
+    "top": 8,
+    "bottom": 7,
+    "verified_code_count": 11,
+    "blank_code_refs": [
+      "C1",
+      "R1",
+      "R2",
+      "U2"
+    ],
+    "manual_refs": [
+      "J1",
+      "J2",
+      "J3",
+      "J4"
+    ],
+    "pcb_only_refs": [
+      "FID1",
+      "FID2",
+      "H1",
+      "H2",
+      "JP2"
+    ],
+    "mechanical_without_footprint": [],
+    "native_position_command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--units",
+      "mm",
+      "--side",
+      "both",
+      "--output",
+      "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/pcba_work/500/NATIVE_KICAD_PLACEMENT_REFERENCE.csv",
+      "/workspace/scratch/4ef0d624887b/pistorm_ibom/sources/500/PistormX_500_REV1_1_AMS1117/KiCad/PistormX500.kicad_pcb"
+    ],
+    "coordinate_system": "absolute, KiCad X / negative KiCad Y, millimetres; common Top-view frame, no bottom X negation",
+    "rotation_changes": "Normalization to [0,360), no JLC part-specific correction",
+    "all_smt_origins_match_fab_outline_centers": true,
+    "minimum_smt_centroid_distance_mm": 0.635,
+    "bom_cpl_ref_sets_identical": true,
+    "source_sha_unchanged": true,
+    "component_catalog_sources": {
+      "XC95144XL-10TQG100C": {
+        "code": "C45126",
+        "manufacturer": "AMD/XILINX",
+        "url": "https://jlcpcb.com/partdetail/XC95144XL-10TQG100C/C45126",
+        "status": "Dokladne MPN i kod potwierdzone w katalogu JLCPCB; stock i model montazowy do kontroli w zamowieniu"
+      },
+      "CY62167ELL-45ZXI": {
+        "code": "C2950509",
+        "manufacturer": "Infineon/CYPRESS",
+        "url": "https://www.lcsc.com/product-detail/C2950509.html",
+        "status": "Dokladne MPN i kod potwierdzone w LCSC; dostepnosc/obsluga JLC PCBA niepotwierdzona"
+      },
+      "T491A226K010AT": {
+        "code": "C116575",
+        "manufacturer": "KEMET",
+        "url": "https://www.lcsc.com/product-detail/C116575.html",
+        "status": "Przyklad MPN z istniejacego BOM; kod potwierdzony w LCSC; dostepnosc/obsluga JLC PCBA niepotwierdzona"
+      },
+      "C0805C104K5RACTU": {
+        "code": "C3018562",
+        "manufacturer": "KEMET",
+        "url": "https://jlcpcb.com/partdetail/KEMET-C0805C104K5RACTU/C3018562",
+        "status": "Przyklad MPN z istniejacego BOM; dokladne MPN i kod potwierdzone w katalogu JLCPCB; stock do kontroli w zamowieniu"
+      }
+    },
+    "documentation": [
+      [
+        "JLCPCB BOM i CPL z KiCad (metoda eksportu natywnego)",
+        "https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad"
+      ],
+      [
+        "JLCPCB wymagania CPL: mm, Top/Bottom, kat dodatni CCW",
+        "https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly"
+      ],
+      [
+        "JLCPCB spojnosc BOM/CPL i obie strony w jednym pliku",
+        "https://jlcpcb.com/help/article/advice-for-bom-and-cpl-files-preparation"
+      ],
+      [
+        "JLCPCB roznica orientacji zerowej bibliotek i kontrola polaryzacji",
+        "https://jlcpcb.com/help/article/pcb-assembly-faqs-part-2"
+      ],
+      [
+        "KiCad 9.0 PCB Editor: pozycje, origin i opcjonalne odwracanie X Bottom",
+        "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+      ]
+    ]
+  },
+  {
+    "project": "600",
+    "title": "PISTORM X 600",
+    "revision": "BETA REV.1.2 · Pi4B",
+    "date": "2026-11-26",
+    "source_sha256": "319839ca80b3b6f11cdcd046cb5dc697599fd5a06e3ac2e48a56ef4c89839ed8",
+    "status": "BOM_CPL_IMPORT_FILES_VALIDATED_PART_MATCHING_AND_JLC_ROTATIONS_PENDING",
+    "default_smt_refs": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "U1",
+      "U2",
+      "U4"
+    ],
+    "default_smt_count": 13,
+    "top": 6,
+    "bottom": 7,
+    "verified_code_count": 11,
+    "blank_code_refs": [
+      "C1",
+      "U2"
+    ],
+    "manual_refs": [
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "J5"
+    ],
+    "pcb_only_refs": [
+      "FID1",
+      "FID2",
+      "H1",
+      "H2",
+      "JP1",
+      "JP2",
+      "JP3",
+      "JP4"
+    ],
+    "mechanical_without_footprint": [],
+    "native_position_command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--units",
+      "mm",
+      "--side",
+      "both",
+      "--output",
+      "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/pcba_work/600/NATIVE_KICAD_PLACEMENT_REFERENCE.csv",
+      "/workspace/scratch/4ef0d624887b/pistorm_ibom/sources/600/PISTORM_X_600_REV1_2/KiCad/PistormX600.kicad_pcb"
+    ],
+    "coordinate_system": "absolute, KiCad X / negative KiCad Y, millimetres; common Top-view frame, no bottom X negation",
+    "rotation_changes": "Normalization to [0,360), no JLC part-specific correction",
+    "all_smt_origins_match_fab_outline_centers": true,
+    "minimum_smt_centroid_distance_mm": 2.54,
+    "bom_cpl_ref_sets_identical": true,
+    "source_sha_unchanged": true,
+    "component_catalog_sources": {
+      "XC95144XL-10TQG100C": {
+        "code": "C45126",
+        "manufacturer": "AMD/XILINX",
+        "url": "https://jlcpcb.com/partdetail/XC95144XL-10TQG100C/C45126",
+        "status": "Dokladne MPN i kod potwierdzone w katalogu JLCPCB; stock i model montazowy do kontroli w zamowieniu"
+      },
+      "CY62167ELL-45ZXI": {
+        "code": "C2950509",
+        "manufacturer": "Infineon/CYPRESS",
+        "url": "https://www.lcsc.com/product-detail/C2950509.html",
+        "status": "Dokladne MPN i kod potwierdzone w LCSC; dostepnosc/obsluga JLC PCBA niepotwierdzona"
+      },
+      "T491A226K010AT": {
+        "code": "C116575",
+        "manufacturer": "KEMET",
+        "url": "https://www.lcsc.com/product-detail/C116575.html",
+        "status": "Przyklad MPN z istniejacego BOM; kod potwierdzony w LCSC; dostepnosc/obsluga JLC PCBA niepotwierdzona"
+      },
+      "C0805C104K5RACTU": {
+        "code": "C3018562",
+        "manufacturer": "KEMET",
+        "url": "https://jlcpcb.com/partdetail/KEMET-C0805C104K5RACTU/C3018562",
+        "status": "Przyklad MPN z istniejacego BOM; dokladne MPN i kod potwierdzone w katalogu JLCPCB; stock do kontroli w zamowieniu"
+      }
+    },
+    "documentation": [
+      [
+        "JLCPCB BOM i CPL z KiCad (metoda eksportu natywnego)",
+        "https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad"
+      ],
+      [
+        "JLCPCB wymagania CPL: mm, Top/Bottom, kat dodatni CCW",
+        "https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly"
+      ],
+      [
+        "JLCPCB spojnosc BOM/CPL i obie strony w jednym pliku",
+        "https://jlcpcb.com/help/article/advice-for-bom-and-cpl-files-preparation"
+      ],
+      [
+        "JLCPCB roznica orientacji zerowej bibliotek i kontrola polaryzacji",
+        "https://jlcpcb.com/help/article/pcb-assembly-faqs-part-2"
+      ],
+      [
+        "KiCad 9.0 PCB Editor: pozycje, origin i opcjonalne odwracanie X Bottom",
+        "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+      ]
+    ]
+  },
+  {
+    "project": "500_relocator",
+    "title": "PISTORM X 500 RELOKATOR",
+    "revision": "BETA REV.1.2 · AMS1117",
+    "date": "2026-11-26",
+    "source_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+    "status": "BOM_CPL_IMPORT_FILES_VALIDATED_PART_MATCHING_AND_JLC_ROTATIONS_PENDING",
+    "default_smt_refs": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "R1",
+      "R2",
+      "U1",
+      "U2",
+      "U4"
+    ],
+    "default_smt_count": 15,
+    "top": 8,
+    "bottom": 7,
+    "verified_code_count": 11,
+    "blank_code_refs": [
+      "C1",
+      "R1",
+      "R2",
+      "U2"
+    ],
+    "manual_refs": [
+      "J1",
+      "J2",
+      "J3",
+      "J4"
+    ],
+    "pcb_only_refs": [
+      "FID1",
+      "FID2",
+      "H1",
+      "H2",
+      "JP2"
+    ],
+    "mechanical_without_footprint": [
+      "M1",
+      "M2"
+    ],
+    "native_position_command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--units",
+      "mm",
+      "--side",
+      "both",
+      "--output",
+      "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/pcba_work/500_relocator/NATIVE_KICAD_PLACEMENT_REFERENCE.csv",
+      "/workspace/scratch/4ef0d624887b/pistorm_ibom/sources/500_relocator/KiCad/PistormX500_Relocator.kicad_pcb"
+    ],
+    "coordinate_system": "absolute, KiCad X / negative KiCad Y, millimetres; common Top-view frame, no bottom X negation",
+    "rotation_changes": "Normalization to [0,360), no JLC part-specific correction",
+    "all_smt_origins_match_fab_outline_centers": true,
+    "minimum_smt_centroid_distance_mm": 0.635,
+    "bom_cpl_ref_sets_identical": true,
+    "source_sha_unchanged": true,
+    "component_catalog_sources": {
+      "XC95144XL-10TQG100C": {
+        "code": "C45126",
+        "manufacturer": "AMD/XILINX",
+        "url": "https://jlcpcb.com/partdetail/XC95144XL-10TQG100C/C45126",
+        "status": "Dokladne MPN i kod potwierdzone w katalogu JLCPCB; stock i model montazowy do kontroli w zamowieniu"
+      },
+      "CY62167ELL-45ZXI": {
+        "code": "C2950509",
+        "manufacturer": "Infineon/CYPRESS",
+        "url": "https://www.lcsc.com/product-detail/C2950509.html",
+        "status": "Dokladne MPN i kod potwierdzone w LCSC; dostepnosc/obsluga JLC PCBA niepotwierdzona"
+      },
+      "T491A226K010AT": {
+        "code": "C116575",
+        "manufacturer": "KEMET",
+        "url": "https://www.lcsc.com/product-detail/C116575.html",
+        "status": "Przyklad MPN z istniejacego BOM; kod potwierdzony w LCSC; dostepnosc/obsluga JLC PCBA niepotwierdzona"
+      },
+      "C0805C104K5RACTU": {
+        "code": "C3018562",
+        "manufacturer": "KEMET",
+        "url": "https://jlcpcb.com/partdetail/KEMET-C0805C104K5RACTU/C3018562",
+        "status": "Przyklad MPN z istniejacego BOM; dokladne MPN i kod potwierdzone w katalogu JLCPCB; stock do kontroli w zamowieniu"
+      }
+    },
+    "documentation": [
+      [
+        "JLCPCB BOM i CPL z KiCad (metoda eksportu natywnego)",
+        "https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad"
+      ],
+      [
+        "JLCPCB wymagania CPL: mm, Top/Bottom, kat dodatni CCW",
+        "https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly"
+      ],
+      [
+        "JLCPCB spojnosc BOM/CPL i obie strony w jednym pliku",
+        "https://jlcpcb.com/help/article/advice-for-bom-and-cpl-files-preparation"
+      ],
+      [
+        "JLCPCB roznica orientacji zerowej bibliotek i kontrola polaryzacji",
+        "https://jlcpcb.com/help/article/pcb-assembly-faqs-part-2"
+      ],
+      [
+        "KiCad 9.0 PCB Editor: pozycje, origin i opcjonalne odwracanie X Bottom",
+        "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+      ]
+    ]
+  },
+  {
+    "project": "1k2",
+    "title": "PISTORM X 1K2",
+    "revision": "BETA REV.1.0",
+    "date": "2026-11-26",
+    "source_sha256": "a725c91d22f97a7418c16ceeb88a52d15e1678ca787877551f96217247605eba",
+    "status": "BOM_CPL_IMPORT_FILES_VALIDATED_PART_MATCHING_AND_JLC_ROTATIONS_PENDING",
+    "default_smt_refs": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "R1",
+      "R2",
+      "R3",
+      "U1",
+      "U9"
+    ],
+    "default_smt_count": 17,
+    "top": 17,
+    "bottom": 0,
+    "verified_code_count": 0,
+    "blank_code_refs": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "R1",
+      "R2",
+      "R3",
+      "U1",
+      "U9"
+    ],
+    "manual_refs": [
+      "CN1",
+      "J1",
+      "J2",
+      "J3",
+      "J4"
+    ],
+    "pcb_only_refs": [
+      "FID1",
+      "FID2",
+      "H1",
+      "H2",
+      "H3"
+    ],
+    "mechanical_without_footprint": [],
+    "native_position_command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--units",
+      "mm",
+      "--side",
+      "both",
+      "--output",
+      "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/pcba_work/1k2/NATIVE_KICAD_PLACEMENT_REFERENCE.csv",
+      "/workspace/scratch/4ef0d624887b/pistorm_ibom/sources/1k2/KiCad/PistormX1K2.kicad_pcb"
+    ],
+    "coordinate_system": "absolute, KiCad X / negative KiCad Y, millimetres; common Top-view frame, no bottom X negation",
+    "rotation_changes": "Normalization to [0,360), no JLC part-specific correction",
+    "all_smt_origins_match_fab_outline_centers": true,
+    "minimum_smt_centroid_distance_mm": 1.5875,
+    "bom_cpl_ref_sets_identical": true,
+    "source_sha_unchanged": true,
+    "component_catalog_sources": {
+      "XC95144XL-10TQG100C": {
+        "code": "C45126",
+        "manufacturer": "AMD/XILINX",
+        "url": "https://jlcpcb.com/partdetail/XC95144XL-10TQG100C/C45126",
+        "status": "Dokladne MPN i kod potwierdzone w katalogu JLCPCB; stock i model montazowy do kontroli w zamowieniu"
+      },
+      "CY62167ELL-45ZXI": {
+        "code": "C2950509",
+        "manufacturer": "Infineon/CYPRESS",
+        "url": "https://www.lcsc.com/product-detail/C2950509.html",
+        "status": "Dokladne MPN i kod potwierdzone w LCSC; dostepnosc/obsluga JLC PCBA niepotwierdzona"
+      },
+      "T491A226K010AT": {
+        "code": "C116575",
+        "manufacturer": "KEMET",
+        "url": "https://www.lcsc.com/product-detail/C116575.html",
+        "status": "Przyklad MPN z istniejacego BOM; kod potwierdzony w LCSC; dostepnosc/obsluga JLC PCBA niepotwierdzona"
+      },
+      "C0805C104K5RACTU": {
+        "code": "C3018562",
+        "manufacturer": "KEMET",
+        "url": "https://jlcpcb.com/partdetail/KEMET-C0805C104K5RACTU/C3018562",
+        "status": "Przyklad MPN z istniejacego BOM; dokladne MPN i kod potwierdzone w katalogu JLCPCB; stock do kontroli w zamowieniu"
+      }
+    },
+    "documentation": [
+      [
+        "JLCPCB BOM i CPL z KiCad (metoda eksportu natywnego)",
+        "https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad"
+      ],
+      [
+        "JLCPCB wymagania CPL: mm, Top/Bottom, kat dodatni CCW",
+        "https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly"
+      ],
+      [
+        "JLCPCB spojnosc BOM/CPL i obie strony w jednym pliku",
+        "https://jlcpcb.com/help/article/advice-for-bom-and-cpl-files-preparation"
+      ],
+      [
+        "JLCPCB roznica orientacji zerowej bibliotek i kontrola polaryzacji",
+        "https://jlcpcb.com/help/article/pcb-assembly-faqs-part-2"
+      ],
+      [
+        "KiCad 9.0 PCB Editor: pozycje, origin i opcjonalne odwracanie X Bottom",
+        "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+      ]
+    ]
+  },
+  {
+    "project": "smd2000",
+    "title": "PISTORM X SMD2000 SLIM",
+    "revision": "BETA 1.0 · mechanika R06 / 4 podpory Pi4B",
+    "date": "2026-11-26",
+    "source_sha256": "b2c4048860a4094cfb57f09698f90053963d59e00924460059ef392c866eaa8e",
+    "status": "BOM_CPL_IMPORT_FILES_VALIDATED_PART_MATCHING_AND_JLC_ROTATIONS_PENDING",
+    "default_smt_refs": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "R1",
+      "U1",
+      "U2"
+    ],
+    "default_smt_count": 11,
+    "top": 7,
+    "bottom": 4,
+    "verified_code_count": 0,
+    "blank_code_refs": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "R1",
+      "U1",
+      "U2"
+    ],
+    "manual_refs": [
+      "J2",
+      "J3",
+      "J5"
+    ],
+    "pcb_only_refs": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "J1",
+      "JP2",
+      "JP3",
+      "JP4",
+      "JP5",
+      "JP6",
+      "JP7",
+      "JP8",
+      "JP9"
+    ],
+    "mechanical_without_footprint": [],
+    "native_position_command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--units",
+      "mm",
+      "--side",
+      "both",
+      "--output",
+      "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/pcba_work/smd2000/NATIVE_KICAD_PLACEMENT_REFERENCE.csv",
+      "/workspace/scratch/4ef0d624887b/pistorm_ibom/sources/smd2000/PISTORM_X_SMD2000_R06_4P/KiCad/PISTORM_X_SMD2000_SLIM_ALFA_R01.kicad_pcb"
+    ],
+    "coordinate_system": "absolute, KiCad X / negative KiCad Y, millimetres; common Top-view frame, no bottom X negation",
+    "rotation_changes": "Normalization to [0,360), no JLC part-specific correction",
+    "all_smt_origins_match_fab_outline_centers": true,
+    "minimum_smt_centroid_distance_mm": 2.712721,
+    "bom_cpl_ref_sets_identical": true,
+    "source_sha_unchanged": true,
+    "component_catalog_sources": {
+      "XC95144XL-10TQG100C": {
+        "code": "C45126",
+        "manufacturer": "AMD/XILINX",
+        "url": "https://jlcpcb.com/partdetail/XC95144XL-10TQG100C/C45126",
+        "status": "Dokladne MPN i kod potwierdzone w katalogu JLCPCB; stock i model montazowy do kontroli w zamowieniu"
+      },
+      "CY62167ELL-45ZXI": {
+        "code": "C2950509",
+        "manufacturer": "Infineon/CYPRESS",
+        "url": "https://www.lcsc.com/product-detail/C2950509.html",
+        "status": "Dokladne MPN i kod potwierdzone w LCSC; dostepnosc/obsluga JLC PCBA niepotwierdzona"
+      },
+      "T491A226K010AT": {
+        "code": "C116575",
+        "manufacturer": "KEMET",
+        "url": "https://www.lcsc.com/product-detail/C116575.html",
+        "status": "Przyklad MPN z istniejacego BOM; kod potwierdzony w LCSC; dostepnosc/obsluga JLC PCBA niepotwierdzona"
+      },
+      "C0805C104K5RACTU": {
+        "code": "C3018562",
+        "manufacturer": "KEMET",
+        "url": "https://jlcpcb.com/partdetail/KEMET-C0805C104K5RACTU/C3018562",
+        "status": "Przyklad MPN z istniejacego BOM; dokladne MPN i kod potwierdzone w katalogu JLCPCB; stock do kontroli w zamowieniu"
+      }
+    },
+    "documentation": [
+      [
+        "JLCPCB BOM i CPL z KiCad (metoda eksportu natywnego)",
+        "https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad"
+      ],
+      [
+        "JLCPCB wymagania CPL: mm, Top/Bottom, kat dodatni CCW",
+        "https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly"
+      ],
+      [
+        "JLCPCB spojnosc BOM/CPL i obie strony w jednym pliku",
+        "https://jlcpcb.com/help/article/advice-for-bom-and-cpl-files-preparation"
+      ],
+      [
+        "JLCPCB roznica orientacji zerowej bibliotek i kontrola polaryzacji",
+        "https://jlcpcb.com/help/article/pcb-assembly-faqs-part-2"
+      ],
+      [
+        "KiCad 9.0 PCB Editor: pozycje, origin i opcjonalne odwracanie X Bottom",
+        "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+      ]
+    ]
+  }
+]

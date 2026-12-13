@@ -1,0 +1,25 @@
+{
+  "id": "relocator",
+  "removed": [
+    "14609461-3984-4973-953d-3a2b885bfec2",
+    "58f085d8-96e7-4921-84c5-b466cfe656e1",
+    "57d1fcba-c94e-4f02-ae4a-b130769593bc",
+    "a0b91a15-e670-4061-9ff3-1e9df16dfda9",
+    "a1878bf9-3ec2-4f2d-be54-a298b106be51"
+  ],
+  "moved": [],
+  "pcb": "KiCad/PistormX500_Relocator.kicad_pcb",
+  "native_nonsilkscreen_sha256": "a4acd66e19c22e7157ba9ac06a1fbcfe744e8dc52eb621b5614b301419b064c0",
+  "original_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "final_sha256": "f4e353083c1db6c79ee793b5e102323c3ab2cf17cdc36cba6441d804b5da5e7f",
+  "only_silkscreen_changed": true,
+  "website": "WWW.RETROZEN.PL",
+  "website_height_mm": 1.0,
+  "website_stroke_mm": 0.15,
+  "logo_width_mm": 40,
+  "logo_rectangles": 2978,
+  "date": "2026-11-30",
+  "cam_audit": "JLCPCB_20261130/KONTROLA/OPISOWKA_UPDATE_20261130.json",
+  "preview_3d_manifest": "Podglad/3D/render_manifest.json",
+  "visual_QA": "PASS; 5 model previews reviewed; 600/1200 tagline sizing corrected before release"
+}

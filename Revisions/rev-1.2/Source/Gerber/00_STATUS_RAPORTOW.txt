@@ -1,0 +1,4 @@
+Bieżące F.Silkscreen/B.Silkscreen: 30.11.2026.
+Pozostałe warstwy produkcyjne i wiercenia zachowano bajtowo.
+Raporty CAM_AUDIT i wcześniejsze kontrole są historyczne, sprzed zmiany opisówki.
+Zakres nowej kontroli: OPISOWKA_UPDATE_20261130.json.

@@ -1,0 +1,72 @@
+[
+  {
+    "board": "A500",
+    "source": "/workspace/scratch/d28ac902aa50/pistormx500_relocator/release_REV1_1/BOM/PiStormX500_Relocator_BETA_REV1_0_BOM.xlsx",
+    "output": "/workspace/scratch/d28ac902aa50/outputs/ams1117_bom/PiStormX500_Relocator_BETA_REV1_2_AMS1117_BOM.xlsx",
+    "sheets": [
+      "Zamówienie",
+      "Dobór części",
+      "Mocowanie"
+    ],
+    "sha256": "3e6c2e0ebfa09acc692cac08366768d131dbf704325aa3e124a58414bf034867",
+    "checks": [
+      {
+        "sheet": "Zamówienie",
+        "merged_ranges_preserved": true,
+        "freeze_panes_preserved": true,
+        "nonselector_validations_preserved": true,
+        "nonselector_conditional_rules_preserved": true,
+        "native_table_count_preserved": true,
+        "style_serialization_differences": []
+      },
+      {
+        "sheet": "Dobór części",
+        "merged_ranges_preserved": true,
+        "freeze_panes_preserved": true,
+        "nonselector_validations_preserved": true,
+        "nonselector_conditional_rules_preserved": true,
+        "native_table_count_preserved": true,
+        "style_serialization_differences": []
+      },
+      {
+        "sheet": "Mocowanie",
+        "merged_ranges_preserved": true,
+        "freeze_panes_preserved": true,
+        "nonselector_validations_preserved": true,
+        "nonselector_conditional_rules_preserved": true,
+        "native_table_count_preserved": true,
+        "style_serialization_differences": []
+      }
+    ]
+  },
+  {
+    "board": "A600",
+    "source": "/workspace/scratch/d28ac902aa50/pistorm_ams1117_shared/input/PiStormX600_BETA_REV1_0_BOM.xlsx",
+    "output": "/workspace/scratch/d28ac902aa50/outputs/ams1117_bom/PiStormX600_BETA_REV1_1_AMS1117_BOM.xlsx",
+    "sheets": [
+      "Zamówienie",
+      "Dobór części"
+    ],
+    "sha256": "ee1085ac416b67a45415b7df71565a4c2a3a81178d17827de47994ab352ec7c9",
+    "checks": [
+      {
+        "sheet": "Zamówienie",
+        "merged_ranges_preserved": true,
+        "freeze_panes_preserved": true,
+        "nonselector_validations_preserved": true,
+        "nonselector_conditional_rules_preserved": true,
+        "native_table_count_preserved": true,
+        "style_serialization_differences": []
+      },
+      {
+        "sheet": "Dobór części",
+        "merged_ranges_preserved": true,
+        "freeze_panes_preserved": true,
+        "nonselector_validations_preserved": true,
+        "nonselector_conditional_rules_preserved": true,
+        "native_table_count_preserved": true,
+        "style_serialization_differences": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,5514 @@
+{
+  "id": "500_relocator",
+  "title": "PISTORM X 500 RELOKATOR",
+  "revision": "BETA REV.1.2 · AMS1117",
+  "source_pcb": "/workspace/scratch/4ef0d624887b/pistorm_ibom/sources/500_relocator/KiCad/PistormX500_Relocator.kicad_pcb",
+  "source_sha256": "9b44bb81a52956406f6350e4dbd857f2d3641bf1eda57923ecc97ba59cb6a9f5",
+  "kicad_version": "9.0.2",
+  "native_position_command": [
+    "kicad-cli",
+    "pcb",
+    "export",
+    "pos",
+    "--format",
+    "csv",
+    "--units",
+    "mm",
+    "--side",
+    "both",
+    "--output",
+    "/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/pcba_work/500_relocator/NATIVE_KICAD_PLACEMENT_REFERENCE.csv",
+    "/workspace/scratch/4ef0d624887b/pistorm_ibom/sources/500_relocator/KiCad/PistormX500_Relocator.kicad_pcb"
+  ],
+  "native_position_log": "Wrote position data to '/workspace/scratch/4ef0d624887b/pistorm_jlcpcb_20261126/pcba_work/500_relocator/NATIVE_KICAD_PLACEMENT_REFERENCE.csv'.\n",
+  "coordinate_origin": "absolute, KiCad X / negative KiCad Y, millimetres; common Top-view frame, no bottom X negation",
+  "copper_layers": 2,
+  "aux_origin_mm": [
+    0,
+    0
+  ],
+  "footprints": [
+    {
+      "ref": "C1",
+      "value": "10u",
+      "footprint": "PiStormX500_Local:C1_C_0805_2012Metric",
+      "layer": "B.Cu",
+      "xy_mm": [
+        223.5835,
+        117.473836
+      ],
+      "rotation_deg": 180,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "xy_mm": [
+            224.5335,
+            117.473836
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            222.6335,
+            117.473836
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        223.5835,
+        117.473836
+      ],
+      "audited_assembly": {
+        "Część/BOM": "10 µF, 0805, X7R, 16 V, ±10%",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "10 µF / 16 V, X7R, ±10%, 0805. Kondensator wejściowy między +5 V i GND. Dobierz MPN spełniający tę specyfikację i sprawdź pojemność efektywną przy 5 V. W BOM pozostawiono jawne wymagania, bez przypisywania niezweryfikowanego MPN."
+      }
+    },
+    {
+      "ref": "C2",
+      "value": "22uF 10V",
+      "footprint": "PiStormX500_Local:C2_CP_EIA-3216-18_Kemet-A",
+      "layer": "B.Cu",
+      "xy_mm": [
+        219.7735,
+        115.2
+      ],
+      "rotation_deg": -90,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "xy_mm": [
+            219.7735,
+            113.8475
+          ],
+          "size_mm": [
+            1.415,
+            1.39
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            219.7735,
+            116.5525
+          ],
+          "size_mm": [
+            1.415,
+            1.39
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        219.7735,
+        115.2
+      ],
+      "audited_assembly": {
+        "Część/BOM": "T491A226K010AT (przykład z BOM)",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Status BOM: Podstawowy; kondensator spolaryzowany. 22 µF / 10 V, tantal MnO₂, ±10%, Case A / 3216-18. Kondensator wyjściowy: plus do +3,3 V, minus do GND. Nie zastępuj samym MLCC lub polimerem bez weryfikacji stabilności z posiadanym układem. KEMET podano jako przykład."
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "100n",
+      "footprint": "PiStormX500_Local:C3_C_0805_2012Metric",
+      "layer": "F.Cu",
+      "xy_mm": [
+        191.5795,
+        105.41
+      ],
+      "rotation_deg": 0,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "xy_mm": [
+            190.6295,
+            105.41
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            192.5295,
+            105.41
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        191.5795,
+        105.41
+      ],
+      "audited_assembly": {
+        "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+      }
+    },
+    {
+      "ref": "C4",
+      "value": "100n",
+      "footprint": "PiStormX500_Local:C4_C_0805_2012Metric",
+      "layer": "F.Cu",
+      "xy_mm": [
+        205.74,
+        105.41
+      ],
+      "rotation_deg": 0,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "xy_mm": [
+            204.79,
+            105.41
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            206.69,
+            105.41
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        205.74,
+        105.41
+      ],
+      "audited_assembly": {
+        "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+      }
+    },
+    {
+      "ref": "C5",
+      "value": "100n",
+      "footprint": "PiStormX500_Local:C5_C_0805_2012Metric",
+      "layer": "B.Cu",
+      "xy_mm": [
+        217.17,
+        114.3
+      ],
+      "rotation_deg": 90,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "xy_mm": [
+            217.17,
+            115.25
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            217.17,
+            113.35
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        217.17,
+        114.3
+      ],
+      "audited_assembly": {
+        "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+      }
+    },
+    {
+      "ref": "C6",
+      "value": "100n",
+      "footprint": "PiStormX500_Local:C6_C_0805_2012Metric",
+      "layer": "F.Cu",
+      "xy_mm": [
+        203.835,
+        120.65
+      ],
+      "rotation_deg": 0,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "xy_mm": [
+            202.885,
+            120.65
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            204.785,
+            120.65
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        203.835,
+        120.65
+      ],
+      "audited_assembly": {
+        "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+      }
+    },
+    {
+      "ref": "C7",
+      "value": "100n",
+      "footprint": "PiStormX500_Local:C7_C_0805_2012Metric",
+      "layer": "F.Cu",
+      "xy_mm": [
+        198.755,
+        120.65
+      ],
+      "rotation_deg": 180,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "xy_mm": [
+            199.705,
+            120.65
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            197.805,
+            120.65
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        198.755,
+        120.65
+      ],
+      "audited_assembly": {
+        "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+      }
+    },
+    {
+      "ref": "C8",
+      "value": "100n",
+      "footprint": "PiStormX500_Local:C8_C_0805_2012Metric",
+      "layer": "F.Cu",
+      "xy_mm": [
+        188.595,
+        115.57
+      ],
+      "rotation_deg": 180,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "xy_mm": [
+            189.545,
+            115.57
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            187.645,
+            115.57
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        188.595,
+        115.57
+      ],
+      "audited_assembly": {
+        "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+      }
+    },
+    {
+      "ref": "C9",
+      "value": "100n",
+      "footprint": "PiStormX500_Local:C9_C_0805_2012Metric",
+      "layer": "F.Cu",
+      "xy_mm": [
+        187.96,
+        105.41
+      ],
+      "rotation_deg": 180,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "xy_mm": [
+            188.91,
+            105.41
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            187.01,
+            105.41
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        187.96,
+        105.41
+      ],
+      "audited_assembly": {
+        "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+      }
+    },
+    {
+      "ref": "C10",
+      "value": "100n",
+      "footprint": "PiStormX500_Local:C10_C_0805_2012Metric",
+      "layer": "F.Cu",
+      "xy_mm": [
+        156.845,
+        112.715
+      ],
+      "rotation_deg": 90,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "xy_mm": [
+            156.845,
+            113.665
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            156.845,
+            111.765
+          ],
+          "size_mm": [
+            1,
+            1.45
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        156.845,
+        112.715
+      ],
+      "audited_assembly": {
+        "Część/BOM": "C0805C104K5RACTU (przykład z BOM)",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Osiem sztuk: C3–C10, wszystkie 0805. C5 jest na B.Cu, pozostałe na F.Cu. C3–C9 odsprzęgają +3,3 V, C10 +5 V. 50 V, X7R, ±10% to dobrany przykład zakupowy, a nie dodatkowy parametr narzucony w źródłowym schemacie."
+      }
+    },
+    {
+      "ref": "FID1",
+      "value": "Logo",
+      "footprint": "PiStormX500_Local:FID1_PIC_PistormX_43x10mm",
+      "layer": "F.Cu",
+      "xy_mm": [
+        203.510916,
+        114.028671
+      ],
+      "rotation_deg": 0,
+      "attribute": 1,
+      "pads": [],
+      "fab_outline_center_mm": null,
+      "audited_assembly": {
+        "Część/BOM": "Grafika PCB: Logo",
+        "Montaż": "Nadruk; bez osobnego montażu",
+        "Uwagi": "Pozycja graficzna, pominięta w liście montażowej."
+      }
+    },
+    {
+      "ref": "FID2",
+      "value": "License",
+      "footprint": "PiStormX500_Local:FID2_CC_BY_NC_SA_square_silkscreen",
+      "layer": "B.Cu",
+      "xy_mm": [
+        209.55,
+        114.3
+      ],
+      "rotation_deg": 180,
+      "attribute": 1,
+      "pads": [],
+      "fab_outline_center_mm": null,
+      "audited_assembly": {
+        "Część/BOM": "Grafika PCB: License",
+        "Montaż": "Nadruk; bez osobnego montażu",
+        "Uwagi": "Pozycja graficzna, pominięta w liście montażowej."
+      }
+    },
+    {
+      "ref": "H1",
+      "value": "MountingHole",
+      "footprint": "PiStormX500_Local:H1_MountingHole_2.5mm",
+      "layer": "F.Cu",
+      "xy_mm": [
+        239.705,
+        98.195
+      ],
+      "rotation_deg": 0,
+      "attribute": 4,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "xy_mm": [
+            239.705,
+            98.195
+          ],
+          "size_mm": [
+            2.75,
+            2.75
+          ],
+          "drill_mm": [
+            2.75,
+            2.75
+          ],
+          "attribute": 3
+        }
+      ],
+      "fab_outline_center_mm": null,
+      "audited_assembly": {
+        "Część/BOM": "Otwór mocujący",
+        "Montaż": "Element PCB; bez osobnej części",
+        "Uwagi": "Wysokość dystansów i łączniki dobiera się do rzeczywistego montażu."
+      }
+    },
+    {
+      "ref": "H2",
+      "value": "MountingHole",
+      "footprint": "PiStormX500_Local:H2_MountingHole_2.5mm",
+      "layer": "F.Cu",
+      "xy_mm": [
+        239.705,
+        156.195
+      ],
+      "rotation_deg": 0,
+      "attribute": 4,
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "xy_mm": [
+            239.705,
+            156.195
+          ],
+          "size_mm": [
+            2.75,
+            2.75
+          ],
+          "drill_mm": [
+            2.75,
+            2.75
+          ],
+          "attribute": 3
+        }
+      ],
+      "fab_outline_center_mm": null,
+      "audited_assembly": {
+        "Część/BOM": "Otwór mocujący",
+        "Montaż": "Element PCB; bez osobnej części",
+        "Uwagi": "Wysokość dystansów i łączniki dobiera się do rzeczywistego montażu."
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "68000D socket",
+      "footprint": "PiStormX500_Local:J1_DIP-64_W22.86mm_BigPads1.4",
+      "layer": "F.Cu",
+      "xy_mm": [
+        154.94,
+        124.46
+      ],
+      "rotation_deg": 90,
+      "attribute": 1,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/D4",
+          "xy_mm": [
+            154.94,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "2",
+          "net": "/D3",
+          "xy_mm": [
+            157.48,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "3",
+          "net": "/D2",
+          "xy_mm": [
+            160.02,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "4",
+          "net": "/D1",
+          "xy_mm": [
+            162.56,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "5",
+          "net": "/D0",
+          "xy_mm": [
+            165.1,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "6",
+          "net": "/_AS",
+          "xy_mm": [
+            167.64,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "7",
+          "net": "/_UDS",
+          "xy_mm": [
+            170.18,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "8",
+          "net": "/_LDS",
+          "xy_mm": [
+            172.72,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "9",
+          "net": "/RW",
+          "xy_mm": [
+            175.26,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "10",
+          "net": "/_DTACK",
+          "xy_mm": [
+            177.8,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "11",
+          "net": "/_BG",
+          "xy_mm": [
+            180.34,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "12",
+          "net": "/_BGACK",
+          "xy_mm": [
+            182.88,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "13",
+          "net": "/_BR",
+          "xy_mm": [
+            185.42,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "14",
+          "net": "+5V",
+          "xy_mm": [
+            187.96,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "15",
+          "net": "/CLK7",
+          "xy_mm": [
+            190.5,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "16",
+          "net": "GND",
+          "xy_mm": [
+            193.04,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "17",
+          "net": "/_HALT",
+          "xy_mm": [
+            195.58,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "18",
+          "net": "/_RST",
+          "xy_mm": [
+            198.12,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "19",
+          "net": "/_VMA",
+          "xy_mm": [
+            200.66,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "20",
+          "net": "/E",
+          "xy_mm": [
+            203.2,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "21",
+          "net": "/_VPA",
+          "xy_mm": [
+            205.74,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "22",
+          "net": "/_BERR",
+          "xy_mm": [
+            208.28,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "23",
+          "net": "/_IPL2",
+          "xy_mm": [
+            210.82,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "24",
+          "net": "/_IPL1",
+          "xy_mm": [
+            213.36,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "25",
+          "net": "/_IPL0",
+          "xy_mm": [
+            215.9,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "26",
+          "net": "unconnected-(J1-FC2-Pad26)",
+          "xy_mm": [
+            218.44,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "27",
+          "net": "unconnected-(J1-FC1-Pad27)",
+          "xy_mm": [
+            220.98,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "28",
+          "net": "unconnected-(J1-FC0-Pad28)",
+          "xy_mm": [
+            223.52,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "29",
+          "net": "/A1",
+          "xy_mm": [
+            226.06,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "30",
+          "net": "/A2",
+          "xy_mm": [
+            228.6,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "31",
+          "net": "/A3",
+          "xy_mm": [
+            231.14,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "32",
+          "net": "/A4",
+          "xy_mm": [
+            233.68,
+            124.46
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "33",
+          "net": "/A5",
+          "xy_mm": [
+            233.68,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "34",
+          "net": "/A6",
+          "xy_mm": [
+            231.14,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "35",
+          "net": "/A7",
+          "xy_mm": [
+            228.6,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "36",
+          "net": "/A8",
+          "xy_mm": [
+            226.06,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "37",
+          "net": "/A9",
+          "xy_mm": [
+            223.52,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "38",
+          "net": "/A10",
+          "xy_mm": [
+            220.98,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "39",
+          "net": "/A11",
+          "xy_mm": [
+            218.44,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "40",
+          "net": "/A12",
+          "xy_mm": [
+            215.9,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "41",
+          "net": "/A13",
+          "xy_mm": [
+            213.36,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "42",
+          "net": "/A14",
+          "xy_mm": [
+            210.82,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "43",
+          "net": "/A15",
+          "xy_mm": [
+            208.28,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "44",
+          "net": "/A16",
+          "xy_mm": [
+            205.74,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "45",
+          "net": "/A17",
+          "xy_mm": [
+            203.2,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "46",
+          "net": "/A18",
+          "xy_mm": [
+            200.66,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "47",
+          "net": "/A19",
+          "xy_mm": [
+            198.12,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "48",
+          "net": "/A20",
+          "xy_mm": [
+            195.58,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "49",
+          "net": "+5V",
+          "xy_mm": [
+            193.04,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "50",
+          "net": "/A21",
+          "xy_mm": [
+            190.5,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "51",
+          "net": "/A22",
+          "xy_mm": [
+            187.96,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "52",
+          "net": "/A23",
+          "xy_mm": [
+            185.42,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "53",
+          "net": "GND",
+          "xy_mm": [
+            182.88,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "54",
+          "net": "/D15",
+          "xy_mm": [
+            180.34,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "55",
+          "net": "/D14",
+          "xy_mm": [
+            177.8,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "56",
+          "net": "/D13",
+          "xy_mm": [
+            175.26,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "57",
+          "net": "/D12",
+          "xy_mm": [
+            172.72,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "58",
+          "net": "/D11",
+          "xy_mm": [
+            170.18,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "59",
+          "net": "/D10",
+          "xy_mm": [
+            167.64,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "60",
+          "net": "/D9",
+          "xy_mm": [
+            165.1,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "61",
+          "net": "/D8",
+          "xy_mm": [
+            162.56,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "62",
+          "net": "/D7",
+          "xy_mm": [
+            160.02,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "63",
+          "net": "/D6",
+          "xy_mm": [
+            157.48,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "64",
+          "net": "/D5",
+          "xy_mm": [
+            154.94,
+            101.6
+          ],
+          "size_mm": [
+            2.4,
+            1.6
+          ],
+          "drill_mm": [
+            1.4,
+            1.4
+          ],
+          "attribute": 0
+        }
+      ],
+      "fab_outline_center_mm": [
+        194.31,
+        113.03
+      ],
+      "audited_assembly": {
+        "Część/BOM": "Okrągły żeński styk precyzyjny do DIP68000 / podstawki A500; 64 styki albo 2 otwarte listwy 1×32 na PCB",
+        "Montaż": "64 styki na PCB lub 2 otwarte listwy 1×32 (1 footprint)",
+        "Uwagi": "Status BOM: Potwierdź wysokość i styki przed zakupem. 64 osobne styki albo 2 otwarte listwy 1×32 na PCB. Gniazda dla DIP68000 od góry, trzpienie do podstawki A500 od dołu. Poprawiony model J1 wymaga szerokości rzędu/styku ≤2,54 mm. Sprawdź dopasowanie tulejek do otworów Ø1,4 mm, zagłębienie i wysokość nad U4/C7. Zachowaj wszystkie 64 pozycje. Podstawka DIP64 z pełnym dnem nie jest potwierdzonym zamiennikiem."
+      }
+    },
+    {
+      "ref": "J2",
+      "value": "Raspberry_Pi_2_3",
+      "footprint": "PiStormX500_Local:J2_PinSocket_2x20_P2.54mm_Vertical",
+      "layer": "F.Cu",
+      "xy_mm": [
+        240.975,
+        103.065
+      ],
+      "rotation_deg": 0,
+      "attribute": 1,
+      "pads": [
+        {
+          "number": "1",
+          "net": "unconnected-(J2-3V3-Pad1)",
+          "xy_mm": [
+            240.975,
+            103.065
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "2",
+          "net": "+5V",
+          "xy_mm": [
+            238.435,
+            103.065
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "3",
+          "net": "/PI_A0",
+          "xy_mm": [
+            240.975,
+            105.605
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "4",
+          "net": "+5V",
+          "xy_mm": [
+            238.435,
+            105.605
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "5",
+          "net": "/PI_A1",
+          "xy_mm": [
+            240.975,
+            108.145
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "6",
+          "net": "GND",
+          "xy_mm": [
+            238.435,
+            108.145
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "7",
+          "net": "/PI_CLK",
+          "xy_mm": [
+            240.975,
+            110.685
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "8",
+          "net": "/SD6",
+          "xy_mm": [
+            238.435,
+            110.685
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "9",
+          "net": "GND",
+          "xy_mm": [
+            240.975,
+            113.225
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "10",
+          "net": "/SD7",
+          "xy_mm": [
+            238.435,
+            113.225
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "11",
+          "net": "/SD9",
+          "xy_mm": [
+            240.975,
+            115.765
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "12",
+          "net": "/SD10",
+          "xy_mm": [
+            238.435,
+            115.765
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "13",
+          "net": "/TDI",
+          "xy_mm": [
+            240.975,
+            118.305
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "14",
+          "net": "GND",
+          "xy_mm": [
+            238.435,
+            118.305
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "15",
+          "net": "/SD14",
+          "xy_mm": [
+            240.975,
+            120.845
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "16",
+          "net": "/SD15",
+          "xy_mm": [
+            238.435,
+            120.845
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "17",
+          "net": "unconnected-(J2-3V3-Pad17)",
+          "xy_mm": [
+            240.975,
+            123.385
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "18",
+          "net": "/TMS",
+          "xy_mm": [
+            238.435,
+            123.385
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "19",
+          "net": "/SD2",
+          "xy_mm": [
+            240.975,
+            125.925
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "20",
+          "net": "GND",
+          "xy_mm": [
+            238.435,
+            125.925
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "21",
+          "net": "/SD1",
+          "xy_mm": [
+            240.975,
+            128.465
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "22",
+          "net": "/TDO",
+          "xy_mm": [
+            238.435,
+            128.465
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "23",
+          "net": "/SD3",
+          "xy_mm": [
+            240.975,
+            131.005
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "24",
+          "net": "/SD0",
+          "xy_mm": [
+            238.435,
+            131.005
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "25",
+          "net": "GND",
+          "xy_mm": [
+            240.975,
+            133.545
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "26",
+          "net": "/PI_WR",
+          "xy_mm": [
+            238.435,
+            133.545
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "27",
+          "net": "/PI_TXN_IN_PROCESS",
+          "xy_mm": [
+            240.975,
+            136.085
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "28",
+          "net": "/PI_IPL_0",
+          "xy_mm": [
+            238.435,
+            136.085
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "29",
+          "net": "/PI_RESET",
+          "xy_mm": [
+            240.975,
+            138.625
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "30",
+          "net": "GND",
+          "xy_mm": [
+            238.435,
+            138.625
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "31",
+          "net": "/PI_RD",
+          "xy_mm": [
+            240.975,
+            141.165
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "32",
+          "net": "/SD4",
+          "xy_mm": [
+            238.435,
+            141.165
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "33",
+          "net": "/SD5",
+          "xy_mm": [
+            240.975,
+            143.705
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "34",
+          "net": "GND",
+          "xy_mm": [
+            238.435,
+            143.705
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "35",
+          "net": "/SD11",
+          "xy_mm": [
+            240.975,
+            146.245
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "36",
+          "net": "/SD8",
+          "xy_mm": [
+            238.435,
+            146.245
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "37",
+          "net": "/TCK",
+          "xy_mm": [
+            240.975,
+            148.785
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "38",
+          "net": "/SD12",
+          "xy_mm": [
+            238.435,
+            148.785
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "39",
+          "net": "GND",
+          "xy_mm": [
+            240.975,
+            151.325
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "40",
+          "net": "/SD13",
+          "xy_mm": [
+            238.435,
+            151.325
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        }
+      ],
+      "fab_outline_center_mm": [
+        239.705,
+        127.195
+      ],
+      "audited_assembly": {
+        "Część/BOM": "Gniazdo żeńskie 2x20, 2.54 mm, THT, proste",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Status BOM: Podstawowy; wysokość do doboru. Na F.Cu; 40 otworów Ø1 mm, odstęp rzędów 2,54 mm, rozstaw pierwszego i ostatniego pinu 48,26 mm. Wysokość dobierz do Pi, ROM i obudowy A500. Piny 1/17 (3,3 V Pi) są niepodłączone; w tym wariancie nie ma zwory JP1."
+      }
+    },
+    {
+      "ref": "J3",
+      "value": "PROG",
+      "footprint": "PiStormX500_Local:J3_PinHeader_1x06_P2.54mm_Vertical",
+      "layer": "F.Cu",
+      "xy_mm": [
+        232.41,
+        106.68
+      ],
+      "rotation_deg": 0,
+      "attribute": 1,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+3.3V",
+          "xy_mm": [
+            232.41,
+            106.68
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            232.41,
+            109.22
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "3",
+          "net": "/TDI",
+          "xy_mm": [
+            232.41,
+            111.76
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "4",
+          "net": "/TMS",
+          "xy_mm": [
+            232.41,
+            114.3
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "5",
+          "net": "/TCK",
+          "xy_mm": [
+            232.41,
+            116.84
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        },
+        {
+          "number": "6",
+          "net": "/TDO",
+          "xy_mm": [
+            232.41,
+            119.38
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        }
+      ],
+      "fab_outline_center_mm": [
+        232.41,
+        113.03
+      ],
+      "audited_assembly": {
+        "Część/BOM": "Listwa męska 1x6, 2.54 mm, THT, prosta",
+        "Montaż": "Opcjonalnie; domyślnie nie montować",
+        "Uwagi": "Status BOM: Opcjonalna, domyślnie nie montować. Pod istniejącym CPU może brakować miejsca na stałą listwę. Domyślnie 0 szt.: programowanie przez Pi lub chwilowy kontakt programatora. Jeśli listwa jest potrzebna, dodaj ilość w kolumnie zapasu po sprawdzeniu wysokości. Piny 1–6: +3,3 V, GND, TDI, TMS, TCK, TDO — inaczej niż A600."
+      }
+    },
+    {
+      "ref": "J4",
+      "value": "OVR",
+      "footprint": "PiStormX500_Local:J4_PinHeader_1x01_P2.54mm_Vertical",
+      "layer": "F.Cu",
+      "xy_mm": [
+        168.275,
+        130.175
+      ],
+      "rotation_deg": 0,
+      "attribute": 1,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/OPT_PIN",
+          "xy_mm": [
+            168.275,
+            130.175
+          ],
+          "size_mm": [
+            1.7,
+            1.7
+          ],
+          "drill_mm": [
+            1,
+            1
+          ],
+          "attribute": 0
+        }
+      ],
+      "fab_outline_center_mm": [
+        168.275,
+        130.175
+      ],
+      "audited_assembly": {
+        "Część/BOM": "Pin męski 1x1, 2.54 mm, THT",
+        "Montaż": "Opcjonalnie; domyślnie nie montować",
+        "Uwagi": "Status BOM: Opcjonalny, poza podstawowym zakupem. J4 jest połączony z /OPT_PIN, nie bezpośrednio z nazwą sieci /_OVR. Kod przypisuje temu pinowi OVR_n, ale w domyślnym RAM_AUTOCONFIG utrzymuje go w stanie wysokiej impedancji. Nie wymaga listwy w podstawowym wariancie. Ewentualny przewód/pin dobierz do użytej funkcji."
+      }
+    },
+    {
+      "ref": "JP2",
+      "value": "BGACK",
+      "footprint": "PiStormX500_Local:JP2_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "layer": "B.Cu",
+      "xy_mm": [
+        182.88,
+        123.19
+      ],
+      "rotation_deg": -90,
+      "attribute": 4,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/OPT_PIN",
+          "xy_mm": [
+            182.88,
+            122.54
+          ],
+          "size_mm": [
+            1,
+            0.5
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "/_BGACK",
+          "xy_mm": [
+            182.88,
+            123.84
+          ],
+          "size_mm": [
+            1,
+            0.5
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": null,
+      "audited_assembly": {
+        "Część/BOM": "Zworka lutowana BGACK",
+        "Montaż": "Pole PCB; bez osobnej części",
+        "Uwagi": "Footprint otwartej zworki lutowanej. Stan połączenia dobiera się do użytej konfiguracji; nie jest to osobny element do obsadzenia."
+      }
+    },
+    {
+      "ref": "R1",
+      "value": "10k",
+      "footprint": "PiStormX500_Local:R1_R_0805_2012Metric",
+      "layer": "B.Cu",
+      "xy_mm": [
+        203.835,
+        121.285
+      ],
+      "rotation_deg": 180,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "+5V",
+          "xy_mm": [
+            204.7475,
+            121.285
+          ],
+          "size_mm": [
+            1.025,
+            1.4
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "/E",
+          "xy_mm": [
+            202.9225,
+            121.285
+          ],
+          "size_mm": [
+            1.025,
+            1.4
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        203.835,
+        121.285
+      ],
+      "audited_assembly": {
+        "Część/BOM": "10 kΩ, 0805, ±1%, ≥0,125 W",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Oba na B.Cu i obecne w projekcie A500. R1 podciąga E do +5 V, R2 ściąga /BG do GND; uczestniczą w wykrywaniu CPU i sterowaniu magistralą. Projekt określa 10 kΩ/0805. ±1% i min. 0,125 W to specyfikacja zakupowa. Nie kopiuj oznaczenia DNP z A600."
+      }
+    },
+    {
+      "ref": "R2",
+      "value": "10k",
+      "footprint": "PiStormX500_Local:R2_R_0805_2012Metric",
+      "layer": "B.Cu",
+      "xy_mm": [
+        179.705,
+        121.285
+      ],
+      "rotation_deg": 180,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/_BG",
+          "xy_mm": [
+            180.6175,
+            121.285
+          ],
+          "size_mm": [
+            1.025,
+            1.4
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "xy_mm": [
+            178.7925,
+            121.285
+          ],
+          "size_mm": [
+            1.025,
+            1.4
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        179.705,
+        121.285
+      ],
+      "audited_assembly": {
+        "Część/BOM": "10 kΩ, 0805, ±1%, ≥0,125 W",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Oba na B.Cu i obecne w projekcie A500. R1 podciąga E do +5 V, R2 ściąga /BG do GND; uczestniczą w wykrywaniu CPU i sterowaniu magistralą. Projekt określa 10 kΩ/0805. ±1% i min. 0,125 W to specyfikacja zakupowa. Nie kopiuj oznaczenia DNP z A600."
+      }
+    },
+    {
+      "ref": "U1",
+      "value": "XC95144XL-TQ100",
+      "footprint": "PiStormX500_Local:U1_TQFP-100_14x14mm_P0.5mm",
+      "layer": "B.Cu",
+      "xy_mm": [
+        194.31,
+        113.03
+      ],
+      "rotation_deg": -90,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/D13",
+          "xy_mm": [
+            188.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "/D12",
+          "xy_mm": [
+            188.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "3",
+          "net": "/D14",
+          "xy_mm": [
+            189.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "4",
+          "net": "/D15",
+          "xy_mm": [
+            189.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "5",
+          "net": "+3.3V",
+          "xy_mm": [
+            190.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "6",
+          "net": "/A23",
+          "xy_mm": [
+            190.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "7",
+          "net": "/A22",
+          "xy_mm": [
+            191.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "8",
+          "net": "/A21",
+          "xy_mm": [
+            191.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "9",
+          "net": "/A17",
+          "xy_mm": [
+            192.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "10",
+          "net": "/A16",
+          "xy_mm": [
+            192.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "11",
+          "net": "/A15",
+          "xy_mm": [
+            193.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "12",
+          "net": "/A14",
+          "xy_mm": [
+            193.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "13",
+          "net": "/A13",
+          "xy_mm": [
+            194.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "14",
+          "net": "/A12",
+          "xy_mm": [
+            194.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "15",
+          "net": "/A20",
+          "xy_mm": [
+            195.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "16",
+          "net": "/A11",
+          "xy_mm": [
+            195.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "17",
+          "net": "/A10",
+          "xy_mm": [
+            196.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "18",
+          "net": "/A9",
+          "xy_mm": [
+            196.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "19",
+          "net": "/A8",
+          "xy_mm": [
+            197.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "20",
+          "net": "/A19",
+          "xy_mm": [
+            197.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "21",
+          "net": "GND",
+          "xy_mm": [
+            198.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "22",
+          "net": "/A7",
+          "xy_mm": [
+            198.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "23",
+          "net": "/A6",
+          "xy_mm": [
+            199.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "24",
+          "net": "/A5",
+          "xy_mm": [
+            199.81,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "25",
+          "net": "/A18",
+          "xy_mm": [
+            200.31,
+            105.3675
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "26",
+          "net": "+3.3V",
+          "xy_mm": [
+            201.9725,
+            107.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "27",
+          "net": "/CLK7",
+          "xy_mm": [
+            201.9725,
+            107.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "28",
+          "net": "/PI_A0",
+          "xy_mm": [
+            201.9725,
+            108.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "29",
+          "net": "/PI_A1",
+          "xy_mm": [
+            201.9725,
+            108.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "30",
+          "net": "/SD6",
+          "xy_mm": [
+            201.9725,
+            109.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "31",
+          "net": "GND",
+          "xy_mm": [
+            201.9725,
+            109.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "32",
+          "net": "/PI_CLK",
+          "xy_mm": [
+            201.9725,
+            110.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "33",
+          "net": "/_IPL0",
+          "xy_mm": [
+            201.9725,
+            110.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "34",
+          "net": "/SD7",
+          "xy_mm": [
+            201.9725,
+            111.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "35",
+          "net": "/_IPL1",
+          "xy_mm": [
+            201.9725,
+            111.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "36",
+          "net": "/SD10",
+          "xy_mm": [
+            201.9725,
+            112.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "37",
+          "net": "/SD9",
+          "xy_mm": [
+            201.9725,
+            112.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "38",
+          "net": "+3.3V",
+          "xy_mm": [
+            201.9725,
+            113.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "39",
+          "net": "/_IPL2",
+          "xy_mm": [
+            201.9725,
+            113.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "40",
+          "net": "/SD15",
+          "xy_mm": [
+            201.9725,
+            114.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "41",
+          "net": "/SD14",
+          "xy_mm": [
+            201.9725,
+            114.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "42",
+          "net": "/SD2",
+          "xy_mm": [
+            201.9725,
+            115.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "43",
+          "net": "/_VPA",
+          "xy_mm": [
+            201.9725,
+            115.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "44",
+          "net": "GND",
+          "xy_mm": [
+            201.9725,
+            116.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "45",
+          "net": "/TDI",
+          "xy_mm": [
+            201.9725,
+            116.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "46",
+          "net": "/A2",
+          "xy_mm": [
+            201.9725,
+            117.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "47",
+          "net": "/TMS",
+          "xy_mm": [
+            201.9725,
+            117.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "48",
+          "net": "/TCK",
+          "xy_mm": [
+            201.9725,
+            118.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "49",
+          "net": "/A1",
+          "xy_mm": [
+            201.9725,
+            118.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "50",
+          "net": "/E",
+          "xy_mm": [
+            201.9725,
+            119.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "51",
+          "net": "+3.3V",
+          "xy_mm": [
+            200.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "52",
+          "net": "/SD1",
+          "xy_mm": [
+            199.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "53",
+          "net": "/SD3",
+          "xy_mm": [
+            199.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "54",
+          "net": "/_VMA",
+          "xy_mm": [
+            198.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "55",
+          "net": "/SD0",
+          "xy_mm": [
+            198.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "56",
+          "net": "/PI_TXN_IN_PROCESS",
+          "xy_mm": [
+            197.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "57",
+          "net": "+3.3V",
+          "xy_mm": [
+            197.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "58",
+          "net": "/_RST",
+          "xy_mm": [
+            196.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "59",
+          "net": "/PI_WR",
+          "xy_mm": [
+            196.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "60",
+          "net": "/PI_RESET",
+          "xy_mm": [
+            195.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "61",
+          "net": "/_HALT",
+          "xy_mm": [
+            195.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "62",
+          "net": "GND",
+          "xy_mm": [
+            194.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "63",
+          "net": "/PI_IPL_0",
+          "xy_mm": [
+            194.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "64",
+          "net": "/PI_RD",
+          "xy_mm": [
+            193.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "65",
+          "net": "/A4",
+          "xy_mm": [
+            193.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "66",
+          "net": "/A3",
+          "xy_mm": [
+            192.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "67",
+          "net": "/SD4",
+          "xy_mm": [
+            192.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "68",
+          "net": "/SD5",
+          "xy_mm": [
+            191.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "69",
+          "net": "GND",
+          "xy_mm": [
+            191.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "70",
+          "net": "/SD11",
+          "xy_mm": [
+            190.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "71",
+          "net": "/SD8",
+          "xy_mm": [
+            190.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "72",
+          "net": "/SD12",
+          "xy_mm": [
+            189.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "73",
+          "net": "/SD13",
+          "xy_mm": [
+            189.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "74",
+          "net": "/_BR",
+          "xy_mm": [
+            188.81,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "75",
+          "net": "GND",
+          "xy_mm": [
+            188.31,
+            120.6925
+          ],
+          "size_mm": [
+            1.475,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "76",
+          "net": "/OPT_PIN",
+          "xy_mm": [
+            186.6475,
+            119.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "77",
+          "net": "/_BG",
+          "xy_mm": [
+            186.6475,
+            118.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "78",
+          "net": "/_DTACK",
+          "xy_mm": [
+            186.6475,
+            118.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "79",
+          "net": "/RW",
+          "xy_mm": [
+            186.6475,
+            117.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "80",
+          "net": "/_LDS",
+          "xy_mm": [
+            186.6475,
+            117.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "81",
+          "net": "/_UDS",
+          "xy_mm": [
+            186.6475,
+            116.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "82",
+          "net": "/_AS",
+          "xy_mm": [
+            186.6475,
+            116.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "83",
+          "net": "/TDO",
+          "xy_mm": [
+            186.6475,
+            115.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "84",
+          "net": "GND",
+          "xy_mm": [
+            186.6475,
+            115.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "85",
+          "net": "/D0",
+          "xy_mm": [
+            186.6475,
+            114.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "86",
+          "net": "/D1",
+          "xy_mm": [
+            186.6475,
+            114.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "87",
+          "net": "/RAMCE",
+          "xy_mm": [
+            186.6475,
+            113.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "88",
+          "net": "+3.3V",
+          "xy_mm": [
+            186.6475,
+            113.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "89",
+          "net": "/D2",
+          "xy_mm": [
+            186.6475,
+            112.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "90",
+          "net": "/D3",
+          "xy_mm": [
+            186.6475,
+            112.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "91",
+          "net": "/D4",
+          "xy_mm": [
+            186.6475,
+            111.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "92",
+          "net": "/D5",
+          "xy_mm": [
+            186.6475,
+            111.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "93",
+          "net": "/D6",
+          "xy_mm": [
+            186.6475,
+            110.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "94",
+          "net": "/D7",
+          "xy_mm": [
+            186.6475,
+            110.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "95",
+          "net": "/D8",
+          "xy_mm": [
+            186.6475,
+            109.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "96",
+          "net": "/D9",
+          "xy_mm": [
+            186.6475,
+            109.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "97",
+          "net": "/D10",
+          "xy_mm": [
+            186.6475,
+            108.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "98",
+          "net": "+3.3V",
+          "xy_mm": [
+            186.6475,
+            108.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "99",
+          "net": "/D11",
+          "xy_mm": [
+            186.6475,
+            107.53
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "100",
+          "net": "GND",
+          "xy_mm": [
+            186.6475,
+            107.03
+          ],
+          "size_mm": [
+            0.3,
+            1.475
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        194.31,
+        113.03
+      ],
+      "audited_assembly": {
+        "Część/BOM": "XC95144XL-10TQG100C",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Wersja XL, 3,3 V, 144 makrokomórki, 10 ns. Na spodzie PCB (B.Cu). Wymaga programu dla pinów PiStormX500 Beta; wsad A600 nie jest zamienny. Rodzina została wycofana przez AMD. Sprawdź dostępność dokładnego oznaczenia przed zakupem pozostałych części."
+      }
+    },
+    {
+      "ref": "U2",
+      "value": "AMS1117-3.3",
+      "footprint": "PiStormX500_Local:U2_SOT-223-3_TabPin2",
+      "layer": "B.Cu",
+      "xy_mm": [
+        222.3,
+        109
+      ],
+      "rotation_deg": 180,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "GND",
+          "xy_mm": [
+            225.45,
+            106.7
+          ],
+          "size_mm": [
+            2,
+            1.5
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "xy_mm": [
+            225.45,
+            109
+          ],
+          "size_mm": [
+            2,
+            1.5
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "+3.3V",
+          "xy_mm": [
+            219.15,
+            109
+          ],
+          "size_mm": [
+            2,
+            3.8
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "3",
+          "net": "+5V",
+          "xy_mm": [
+            225.45,
+            111.3
+          ],
+          "size_mm": [
+            2,
+            1.5
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        222.3,
+        109
+      ],
+      "audited_assembly": {
+        "Część/BOM": "AMS1117-3.3",
+        "Montaż": "1 szt./PCB; z własnego zapasu",
+        "Uwagi": "Status BOM: Podstawowy; własny zapas, zakup domyślnie 0. AMS1117-3.3, SOT-223, 1 szt./PCB z własnego zapasu. Pin 1 GND; pin 2 i tab +3,3 V; pin 3 +5 V. Footprint SOT-223-3_TabPin2. Domyślny zakup 0 szt.; dodatkowy zakup wpisz w kolumnie „Zapas”."
+      }
+    },
+    {
+      "ref": "U4",
+      "value": "CY62177ESL-55ZXI",
+      "footprint": "PiStormX500_Local:U4_TSOP-I-48_18.4x12mm_P0.5mm",
+      "layer": "F.Cu",
+      "xy_mm": [
+        170.18,
+        113.03
+      ],
+      "rotation_deg": 180,
+      "attribute": 2,
+      "pads": [
+        {
+          "number": "1",
+          "net": "/A3",
+          "xy_mm": [
+            179.8675,
+            118.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "2",
+          "net": "/A4",
+          "xy_mm": [
+            179.8675,
+            118.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "3",
+          "net": "/A5",
+          "xy_mm": [
+            179.8675,
+            117.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "4",
+          "net": "/A6",
+          "xy_mm": [
+            179.8675,
+            117.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "5",
+          "net": "/A7",
+          "xy_mm": [
+            179.8675,
+            116.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "6",
+          "net": "/A8",
+          "xy_mm": [
+            179.8675,
+            116.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "7",
+          "net": "/A9",
+          "xy_mm": [
+            179.8675,
+            115.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "8",
+          "net": "/A10",
+          "xy_mm": [
+            179.8675,
+            115.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "9",
+          "net": "/A11",
+          "xy_mm": [
+            179.8675,
+            114.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "10",
+          "net": "/A21",
+          "xy_mm": [
+            179.8675,
+            114.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "11",
+          "net": "/RW",
+          "xy_mm": [
+            179.8675,
+            113.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "12",
+          "net": "/RAMCE",
+          "xy_mm": [
+            179.8675,
+            113.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "13",
+          "net": "unconnected-(U4-NC-Pad13)",
+          "xy_mm": [
+            179.8675,
+            112.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "14",
+          "net": "/_LDS",
+          "xy_mm": [
+            179.8675,
+            112.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "15",
+          "net": "/_UDS",
+          "xy_mm": [
+            179.8675,
+            111.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "16",
+          "net": "/A12",
+          "xy_mm": [
+            179.8675,
+            111.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "17",
+          "net": "/A13",
+          "xy_mm": [
+            179.8675,
+            110.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "18",
+          "net": "/A14",
+          "xy_mm": [
+            179.8675,
+            110.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "19",
+          "net": "/A15",
+          "xy_mm": [
+            179.8675,
+            109.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "20",
+          "net": "/A16",
+          "xy_mm": [
+            179.8675,
+            109.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "21",
+          "net": "/A17",
+          "xy_mm": [
+            179.8675,
+            108.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "22",
+          "net": "/A18",
+          "xy_mm": [
+            179.8675,
+            108.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "23",
+          "net": "/A19",
+          "xy_mm": [
+            179.8675,
+            107.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "24",
+          "net": "/A20",
+          "xy_mm": [
+            179.8675,
+            107.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "25",
+          "net": "/A1",
+          "xy_mm": [
+            160.4925,
+            107.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "26",
+          "net": "GND",
+          "xy_mm": [
+            160.4925,
+            107.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "27",
+          "net": "GND",
+          "xy_mm": [
+            160.4925,
+            108.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "28",
+          "net": "GND",
+          "xy_mm": [
+            160.4925,
+            108.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "29",
+          "net": "/D8",
+          "xy_mm": [
+            160.4925,
+            109.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "30",
+          "net": "/D7",
+          "xy_mm": [
+            160.4925,
+            109.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "31",
+          "net": "/D9",
+          "xy_mm": [
+            160.4925,
+            110.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "32",
+          "net": "/D6",
+          "xy_mm": [
+            160.4925,
+            110.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "33",
+          "net": "/D10",
+          "xy_mm": [
+            160.4925,
+            111.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "34",
+          "net": "/D5",
+          "xy_mm": [
+            160.4925,
+            111.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "35",
+          "net": "/D11",
+          "xy_mm": [
+            160.4925,
+            112.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "36",
+          "net": "/D4",
+          "xy_mm": [
+            160.4925,
+            112.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "37",
+          "net": "+5V",
+          "xy_mm": [
+            160.4925,
+            113.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "38",
+          "net": "/D12",
+          "xy_mm": [
+            160.4925,
+            113.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "39",
+          "net": "/D3",
+          "xy_mm": [
+            160.4925,
+            114.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "40",
+          "net": "/D13",
+          "xy_mm": [
+            160.4925,
+            114.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "41",
+          "net": "/D2",
+          "xy_mm": [
+            160.4925,
+            115.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "42",
+          "net": "/D14",
+          "xy_mm": [
+            160.4925,
+            115.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "43",
+          "net": "/D1",
+          "xy_mm": [
+            160.4925,
+            116.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "44",
+          "net": "/D15",
+          "xy_mm": [
+            160.4925,
+            116.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "45",
+          "net": "/D0",
+          "xy_mm": [
+            160.4925,
+            117.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "46",
+          "net": "GND",
+          "xy_mm": [
+            160.4925,
+            117.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "47",
+          "net": "+5V",
+          "xy_mm": [
+            160.4925,
+            118.28
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        },
+        {
+          "number": "48",
+          "net": "/A2",
+          "xy_mm": [
+            160.4925,
+            118.78
+          ],
+          "size_mm": [
+            1.575,
+            0.3
+          ],
+          "drill_mm": [
+            0,
+            0
+          ],
+          "attribute": 1
+        }
+      ],
+      "fab_outline_center_mm": [
+        170.18,
+        113.03
+      ],
+      "audited_assembly": {
+        "Część/BOM": "CY62167ELL-45ZXI",
+        "Montaż": "1 szt./PCB",
+        "Uwagi": "Value PCB: CY62177ESL-55ZXI. Część do wariantu 2 MB według BOM: CY62167ELL-45ZXI. Status BOM: Podstawowy, wariant 2 MB. Dobór według uwagi autora: CY62167ELL jest wskazany jako sprawdzony typ pamięci. TSOP-I-48, zasilanie 5 V, montaż na F.Cu. Kod RAM_AUTOCONFIG z tego wariantu A500 deklaruje 2 MB. Nie oznacza to potwierdzenia testów całej płytki Beta."
+      }
+    }
+  ]
+}

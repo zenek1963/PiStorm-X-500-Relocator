@@ -1,0 +1,78 @@
+PISTORM X — WSPÓLNE ZASILANIE AMS1117-3.3
+Data: 24.11.2026
+
+Zakres
+PiStormX500 Relocator BETA REV.1.2 i PiStormX600 BETA REV.1.1.
+W obu projektach jest jeden stabilizator U2 AMS1117-3.3 w obudowie
+SOT-223. Alternatywnego U3 nie przewidziano do montażu ani zakupu.
+
+Obsada sekcji zasilania, na jedną płytkę
+U2: 1 szt. AMS1117-3.3, SOT-223, z zapasu użytkownika.
+C1: 1 szt. 10 µF, 16 V, X7R, ±10%, 0805 / 2012.
+C2: 1 szt. 22 µF, 10 V, tantal MnO₂, ±10%, Case A / 3216-18.
+    Zweryfikowany przykład: KEMET T491A226K010AT.
+C5: dotychczasowy kondensator 100 nF 0805; pozostaje w grupie C3–C10.
+
+Połączenia i dobór
+U2: pin 1 = GND, pin 2 = +3,3 V, pin 3 = +5 V.
+Szeroki tab obudowy jest połączony z pinem 2, czyli +3,3 V.
+C2: dodatnia końcówka do +3,3 V, ujemna do GND.
+Dokumentacja AMS zaleca 22 µF stałego tantalu dla stabilności w całym
+zakresie pracy. Nie podaje liczbowego przedziału ESR i nie potwierdza
+dowolnego kondensatora ceramicznego lub polimerowego jako zamiennika.
+C1 10 µF / 16 V / X7R jest przyjętą specyfikacją tej rewizji.
+Przed montażem należy porównać oznaczenie i dokumentację posiadanej
+partii AMS1117 z tym wariantem o stałym napięciu 3,3 V.
+
+Footprinty w lokalnych bibliotekach
+A500 U2: PiStormX500_Local:U2_SOT-223-3_TabPin2
+A500 C2: PiStormX500_Local:C2_CP_EIA-3216-18_Kemet-A
+A600 U2: PiStormX600_Local:U2_SOT-223-3_TabPin2
+A600 C2: PiStormX600_Local:C2_CP_EIA-3216-18_Kemet-A
+U2 korzysta ze standardowego układu padów SOT-223-3_TabPin2; dwa pady
+numeru 2 są wyjściem regulatora. C1 i C5 zachowują footprinty 0805.
+
+Obciążenie cieplne
+Moc strat można oszacować jako:
+P = (Vin − Vout) × Iout + Vin × Iq.
+Przy 5 V → 3,3 V i Iq = 11 mA z dokumentacji: P ≈ 1,7 × Iout + 0,055 W.
+Przykład rachunkowy dla Iout = 0,25 A daje 0,480 W. To nie jest pomiar
+poboru prądu PiStorma. Temperaturę należy ocenić dla rzeczywistego prądu,
+powierzchni miedzi, przepływu powietrza i temperatury w obudowie Amigi.
+Dokumentacja podaje maksymalny dropout 1,3 V przy 0,8 A. Nie należy
+utożsamiać znamionowej wydajności układu z dopuszczalnym ciągłym prądem
+na tej konkretnej płytce. Pole i przelotki połączone z tabem mają +3,3 V.
+
+Używanie BOM
+Żółte pole „Liczba płytek” skaluje ilości do zakupu. C1 i C2 są osobnymi
+wierszami. U2 ma zapotrzebowanie 1 szt./PCB, lecz domyślny zakup 0 szt.,
+ponieważ użytkownik ma stabilizatory. Ewentualny dodatkowy zakup U2
+wpisuje się ręcznie w kolumnie „Zapas / dodatki” lub „Zapas łącznie”.
+CSV opisuje obsadę jednej PCB, więc ilość U2 wynosi w nim 1.
+Pozostałe części, opcje montażowe i zawartość zakładki Mocowanie A500
+zachowano z bazowych zestawień. Nie ustalano nowych cen ani stanów sklepu.
+
+Źródła techniczne
+Advanced Monolithic Systems, AMS1117, dokument producenta (PDF):
+https://datasheet.lcsc.com/datasheet/pdf/e6935943fc6b1bbf350a1a0f3e90dc4a.pdf?productCode=C6186
+KEMET, T491A226K010AT, karta konkretnego elementu, kopia PDF:
+https://www.tme.eu/Document/50decdc74b79a59ad846c4a75f6fd46d/Datasheet-T491A226K010AT.pdf
+KiCad: symbol Regulator_Linear:AMS1117-3.3 i footprint
+Package_TO_SOT_SMD:SOT-223-3_TabPin2; lokalne biblioteki obu projektów.
+
+Pochodzenie zestawień
+A500: PiStormX500_Relocator_BETA_REV1_0_BOM.xlsx z release_REV1_1/BOM.
+SHA-256: c26729e2b1b81f5392c522d82ae272f0148e72dc3e81d32f7145702f8f0d6393
+A600: PiStormX600_BETA_REV1_0_BOM.xlsx z dostarczonego archiwum projektu.
+SHA-256: 042364c887d58f917895034ea066220547aaae4686b5eee397a7d78a3dde4cd3
+CSV bazowe: odpowiadające powyższym plikom warianty _BOM_1PCB_U2.csv.
+
+Sprawdzenie zestawień
+Edytowano istniejące XLSX przez Artifact Tool. Zachowano układ i zakładki.
+Usunięto wybór dwóch alternatywnych LDO oraz dotyczące go reguły.
+Sprawdzono przeliczenia dla 1 i 5 PCB, zerowej oraz pustej liczby PCB,
+z dodatkowym zapasem 2/3/4 szt. dla U2/C1/C2; przywrócono domyślnie 1 PCB.
+Porównano komórki z bazą: brak zmian poza zadeklarowanym zakresem.
+Przeszukanie formuł nie wykazało błędów. Podglądy obejmują zamówienia,
+sekcję nowych części oraz uaktualnione uwagi PCB. Nie wykonywano testu
+działania elektroniki na fizycznym prototypie.
